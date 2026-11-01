@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-10-047
+slug: launched-generally-available-azure-mcp-server-3-0
+title: '[Launched] Generally Available: Azure MCP Server 3.0'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578662
+announcement_url: https://azure.microsoft.com/updates?id=578662
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-10-29
+discovered_date: 2026-11-01
+date_confidence: exact
+date_precision: day
+content_hash: sha256:c52f06a8d0974a26b3f9d798c8ecabee731c6ee4148c383b1e3ed3af7fcbc9af
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:0644b13f3cb92c4a0024d460a56a844b67547f9e795fdc7a27903febbe3e87f7
+  discovered_at: '2026-11-01T12:10:21.816665+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-01T12-10-21Z
+url_hash: sha256:0644b13f3cb92c4a0024d460a56a844b67547f9e795fdc7a27903febbe3e87f7
+tier: 1
+learning_priority: low
+category: ai-machine-learning
+tags:
+- ga
+difficulty: advanced
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-01
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:c52f06a8d0974a26b3f9d798c8ecabee731c6ee4148c383b1e3ed3af7fcbc9af
+  title_snapshot: '[Launched] Generally Available: Azure MCP Server 3.0'
+  summary_snapshot: 'Azure MCP Server 3.0 is now generally available, expanding how AI agents
+    and developer tools interact with Azure through the open Model Context Protocol (MCP).This
+    release introduces new and expanded capabilities:Infrastructure as code: Azure Terraform
+    to'
+  run_id: run-2026-11-01T12-10-21Z
+generation: {}

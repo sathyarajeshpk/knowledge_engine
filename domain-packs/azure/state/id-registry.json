@@ -10,7 +10,7 @@
     "2026-07": 57,
     "2026-08": 53,
     "2026-09": 83,
-    "2026-10": 39
+    "2026-10": 50
   },
   "paths": {
     "AZ-2023-09-001": "2023/09/AZ-2023-09-001-retirement-transition-to-using-standard-tests-for-single",
@@ -391,6 +391,17 @@
     "AZ-2026-10-036": "2026/10/AZ-2026-10-036-announcing-choose-your-own-telephony-cyot-for-microsoft",
     "AZ-2026-10-037": "2026/10/AZ-2026-10-037-launched-generally-available-azure-cosmos-db-safe-key",
     "AZ-2026-10-038": "2026/10/AZ-2026-10-038-launched-generally-available-abfs-vectored-read-for-azure",
-    "AZ-2026-10-039": "2026/10/AZ-2026-10-039-launched-generally-available-item-level-recovery-for-azure"
+    "AZ-2026-10-039": "2026/10/AZ-2026-10-039-launched-generally-available-item-level-recovery-for-azure",
+    "AZ-2026-10-040": "2026/10/AZ-2026-10-040-launched-generally-available-network-watcher-vnet-flow-logs",
+    "AZ-2026-10-041": "2026/10/AZ-2026-10-041-launched-generally-available-azure-front-door-profile-and",
+    "AZ-2026-10-042": "2026/10/AZ-2026-10-042-launched-generally-available-higher-limit-of-azure-blob",
+    "AZ-2026-10-043": "2026/10/AZ-2026-10-043-launched-generally-available-cost-management-and-tagging",
+    "AZ-2026-10-044": "2026/10/AZ-2026-10-044-announcing-migrate-azure-container-apps-logging-destination",
+    "AZ-2026-10-045": "2026/10/AZ-2026-10-045-in-preview-public-preview-cross-tenant-restore-with-azure",
+    "AZ-2026-10-046": "2026/10/AZ-2026-10-046-launched-generally-available-marketplace-private-offer",
+    "AZ-2026-10-047": "2026/10/AZ-2026-10-047-launched-generally-available-azure-mcp-server-3-0",
+    "AZ-2026-10-048": "2026/10/AZ-2026-10-048-launched-generally-available-large-os-disk-encryption-for",
+    "AZ-2026-10-049": "2026/10/AZ-2026-10-049-launched-generally-available-http-ddos-ruleset-for-azure",
+    "AZ-2026-10-050": "2026/10/AZ-2026-10-050-in-preview-public-preview-support-database-level-managed"
   }
 }

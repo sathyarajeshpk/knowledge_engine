@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-10-048
+slug: launched-generally-available-large-os-disk-encryption-for
+title: '[Launched] Generally Available: Large OS Disk Encryption for Azure Confidential VM
+  migrations'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578850
+announcement_url: https://azure.microsoft.com/updates?id=578850
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-10-29
+discovered_date: 2026-11-01
+date_confidence: exact
+date_precision: day
+content_hash: sha256:970b23d6d8a8aa6fed203c73e16bce0f9c98a46a21fdc0460090cb90868ad710
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:843d1bd91e5b59cd7a3f4786806dc85cfda85e39cbfbe92d88164bdff3bda790
+  discovered_at: '2026-11-01T12:10:21.816493+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-01T12-10-21Z
+url_hash: sha256:843d1bd91e5b59cd7a3f4786806dc85cfda85e39cbfbe92d88164bdff3bda790
+tier: 1
+learning_priority: low
+category: compute
+tags:
+- ga
+difficulty: advanced
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-01
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:970b23d6d8a8aa6fed203c73e16bce0f9c98a46a21fdc0460090cb90868ad710
+  title_snapshot: '[Launched] Generally Available: Large OS Disk Encryption for Azure Confidential
+    VM migrations'
+  summary_snapshot: Large OS Disk Encryption (LOSDE) is now generally available for Azure
+    Confidential VM migration scenarios. Organizations can move larger, production-scale workloads
+    into confidential computing with the OS disk fully protected, instead of being held back
+    b
+  run_id: run-2026-11-01T12-10-21Z
+generation: {}

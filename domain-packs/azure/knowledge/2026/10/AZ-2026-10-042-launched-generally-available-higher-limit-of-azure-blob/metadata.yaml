@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-10-042
+slug: launched-generally-available-higher-limit-of-azure-blob
+title: '[Launched] Generally Available: Higher limit of Azure Blob Storage accounts per region
+  per subscription'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578358
+announcement_url: https://azure.microsoft.com/updates?id=578358
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-10-27
+discovered_date: 2026-11-01
+date_confidence: exact
+date_precision: day
+content_hash: sha256:54eba99b79f85497e3840a8f71171f3dd93a876a2e2d03025903165e463a286c
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:6a4e5f2f045d504baf94410b024acfe3d034cd9b2d5a3b43bd5b6c71fe6dfc14
+  discovered_at: '2026-11-01T12:10:21.816945+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-01T12-10-21Z
+url_hash: sha256:6a4e5f2f045d504baf94410b024acfe3d034cd9b2d5a3b43bd5b6c71fe6dfc14
+tier: 1
+learning_priority: medium
+category: storage
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-01
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:54eba99b79f85497e3840a8f71171f3dd93a876a2e2d03025903165e463a286c
+  title_snapshot: '[Launched] Generally Available: Higher limit of Azure Blob Storage accounts
+    per region per subscription'
+  summary_snapshot: Higher Azure Storage account resource quotas are now generally available,
+    supporting up to 1,000 storage accounts with standard endpoints per region, per subscription,
+    up from the default of 250. Manage more accounts in a single subscription, reducing the
+  run_id: run-2026-11-01T12-10-21Z
+generation: {}

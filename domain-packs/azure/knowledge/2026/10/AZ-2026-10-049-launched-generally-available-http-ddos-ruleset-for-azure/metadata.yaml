@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-10-049
+slug: launched-generally-available-http-ddos-ruleset-for-azure
+title: '[Launched] Generally Available: HTTP DDoS ruleset for Azure Front Door Premium WAF'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578681
+announcement_url: https://azure.microsoft.com/updates?id=578681
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-10-29
+discovered_date: 2026-11-01
+date_confidence: exact
+date_precision: day
+content_hash: sha256:ee1d264c90cf16595d689697fed92e2ab82cdbe99a7ec8f23938acb942ded58c
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:f584236ac1a6e512439b9fba083f94057afaf299c5332a14135f14b5d574302a
+  discovered_at: '2026-11-01T12:10:21.816589+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-01T12-10-21Z
+url_hash: sha256:f584236ac1a6e512439b9fba083f94057afaf299c5332a14135f14b5d574302a
+tier: 1
+learning_priority: low
+category: networking
+tags:
+- ga
+difficulty: beginner
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-01
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:ee1d264c90cf16595d689697fed92e2ab82cdbe99a7ec8f23938acb942ded58c
+  title_snapshot: '[Launched] Generally Available: HTTP DDoS ruleset for Azure Front Door
+    Premium WAF'
+  summary_snapshot: Announcing the general availability of the HTTP DDoS ruleset for Azure
+    Web Application Firewall (WAF) on Azure Front Door Premium. HTTP-layer DDoS attacks remain
+    a leading cause of application downtime, and static controls such as IP filters and fixed
+    rat
+  run_id: run-2026-11-01T12-10-21Z
+generation: {}

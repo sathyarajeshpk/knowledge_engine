@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-10-045
+slug: in-preview-public-preview-cross-tenant-restore-with-azure
+title: '[In preview] Public Preview: Cross Tenant Restore with Azure Backup'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577117
+announcement_url: https://azure.microsoft.com/updates?id=577117
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-10-28
+discovered_date: 2026-11-01
+date_confidence: exact
+date_precision: day
+content_hash: sha256:548306fa557574ec90cbf35cfe20780c94f7b95c6e0b7def7e3b833555d5c551
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:5460fd001793b05e5561dbec5933710fe438619f6be3db96bd6f2be586f30d2f
+  discovered_at: '2026-11-01T12:10:21.816802+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-01T12-10-21Z
+url_hash: sha256:5460fd001793b05e5561dbec5933710fe438619f6be3db96bd6f2be586f30d2f
+tier: 2
+learning_priority: low
+category: compute
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-01
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:548306fa557574ec90cbf35cfe20780c94f7b95c6e0b7def7e3b833555d5c551
+  title_snapshot: '[In preview] Public Preview: Cross Tenant Restore with Azure Backup'
+  summary_snapshot: Cross-Tenant Restore (CTR) helps organizations establish an independent
+    recovery path by enabling Azure VM backups to be restored into a separate Azure tenant.
+    It strengthens cyber resilience while using the existing backup copy, without requiring
+    custome
+  run_id: run-2026-11-01T12-10-21Z
+generation: {}

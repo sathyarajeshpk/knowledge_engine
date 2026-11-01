@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-10-050
+slug: in-preview-public-preview-support-database-level-managed
+title: '[In preview] Public Preview: Support database-level managed identity (including FIC)
+  in Create Database Scoped Credential T-SQL'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577491
+announcement_url: https://azure.microsoft.com/updates?id=577491
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-10-30
+discovered_date: 2026-11-01
+date_confidence: exact
+date_precision: day
+content_hash: sha256:4741e01309879fffa9e65dce631759e1c232f650a85494c30abd40d5b8ecdc01
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:3df329c9c3c86a259a81b3f8fdc578986648192005cd3d21585ee96a73568701
+  discovered_at: '2026-11-01T12:10:21.816407+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-01T12-10-21Z
+url_hash: sha256:3df329c9c3c86a259a81b3f8fdc578986648192005cd3d21585ee96a73568701
+tier: 2
+learning_priority: medium
+category: databases
+tags:
+- preview
+difficulty: advanced
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-01
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:4741e01309879fffa9e65dce631759e1c232f650a85494c30abd40d5b8ecdc01
+  title_snapshot: '[In preview] Public Preview: Support database-level managed identity (including
+    FIC) in Create Database Scoped Credential T-SQL'
+  summary_snapshot: With database-level managed identity in Azure SQL Database, you can use
+    a user-assigned managed identity for each database to query files in Azure Blob Storage
+    and Azure Data Lake Storage Gen2 through external tables and OPENROWSET. You can authenticate
+    t
+  run_id: run-2026-11-01T12-10-21Z
+generation: {}

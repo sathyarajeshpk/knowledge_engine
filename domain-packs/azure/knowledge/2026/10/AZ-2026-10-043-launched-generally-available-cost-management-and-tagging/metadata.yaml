@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-10-043
+slug: launched-generally-available-cost-management-and-tagging
+title: '[Launched] Generally Available: Cost management and tagging for Claude models in Microsoft
+  Foundry'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577260
+announcement_url: https://azure.microsoft.com/updates?id=577260
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-10-27
+discovered_date: 2026-11-01
+date_confidence: exact
+date_precision: day
+content_hash: sha256:d89433b2cb66ba47b0aad83a071b9fc4363ad0e7d7c31e85be95ecf6fba22bcb
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e57d2c76db7a7abab5b3f424fa4c29968c70c7cdb73aaf3e4b3e187d5085ed5a
+  discovered_at: '2026-11-01T12:10:21.817005+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-01T12-10-21Z
+url_hash: sha256:e57d2c76db7a7abab5b3f424fa4c29968c70c7cdb73aaf3e4b3e187d5085ed5a
+tier: 1
+learning_priority: low
+category: ai-machine-learning
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-01
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:d89433b2cb66ba47b0aad83a071b9fc4363ad0e7d7c31e85be95ecf6fba22bcb
+  title_snapshot: '[Launched] Generally Available: Cost management and tagging for Claude
+    models in Microsoft Foundry'
+  summary_snapshot: Microsoft Foundry now brings Claude models into Azure Cost Management
+    alongside the rest of your Foundry spend, generally available. Until now, Claude charges
+    appeared under SaaS rather than under the Foundry resource used to deploy them, and Claude
+    deplo
+  run_id: run-2026-11-01T12-10-21Z
+generation: {}
