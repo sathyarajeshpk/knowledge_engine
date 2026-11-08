@@ -1,6 +1,7 @@
 {
   "prefix": "AZ",
   "counters": {
+    "2023-05": 1,
     "2023-09": 1,
     "2025-05": 1,
     "2025-09": 1,
@@ -10,9 +11,11 @@
     "2026-07": 57,
     "2026-08": 53,
     "2026-09": 83,
-    "2026-10": 50
+    "2026-10": 50,
+    "2026-11": 20
   },
   "paths": {
+    "AZ-2023-05-001": "2023/05/AZ-2023-05-001-retirement-transition-to-entra-id-formerly-known-as-azure",
     "AZ-2023-09-001": "2023/09/AZ-2023-09-001-retirement-transition-to-using-standard-tests-for-single",
     "AZ-2025-05-001": "2025/05/AZ-2025-05-001-launched-generally-available-azure-backup-for-elastic-san",
     "AZ-2025-09-001": "2025/09/AZ-2025-09-001-retirement-azure-vmware-solution-av36-node-retirement-now",
@@ -402,6 +405,26 @@
     "AZ-2026-10-047": "2026/10/AZ-2026-10-047-launched-generally-available-azure-mcp-server-3-0",
     "AZ-2026-10-048": "2026/10/AZ-2026-10-048-launched-generally-available-large-os-disk-encryption-for",
     "AZ-2026-10-049": "2026/10/AZ-2026-10-049-launched-generally-available-http-ddos-ruleset-for-azure",
-    "AZ-2026-10-050": "2026/10/AZ-2026-10-050-in-preview-public-preview-support-database-level-managed"
+    "AZ-2026-10-050": "2026/10/AZ-2026-10-050-in-preview-public-preview-support-database-level-managed",
+    "AZ-2026-11-001": "2026/11/AZ-2026-11-001-retirement-azure-fluid-relay",
+    "AZ-2026-11-002": "2026/11/AZ-2026-11-002-in-preview-public-preview-on-prem-nas-share-discovery-and",
+    "AZ-2026-11-003": "2026/11/AZ-2026-11-003-retirement-ot-security-in-microsoft-defender-for-iot",
+    "AZ-2026-11-004": "2026/11/AZ-2026-11-004-launched-generally-available-azure-storage-actions-adds",
+    "AZ-2026-11-005": "2026/11/AZ-2026-11-005-launched-generally-available-change-from-virtual-network",
+    "AZ-2026-11-006": "2026/11/AZ-2026-11-006-launched-generally-available-geo-replication-on-partitioned",
+    "AZ-2026-11-007": "2026/11/AZ-2026-11-007-launched-generally-available-azure-site-recovery-for-azure",
+    "AZ-2026-11-008": "2026/11/AZ-2026-11-008-launched-generally-available-restart-databases-in-azure-sql",
+    "AZ-2026-11-009": "2026/11/AZ-2026-11-009-in-preview-public-preview-advanced-capacity-insights-are",
+    "AZ-2026-11-010": "2026/11/AZ-2026-11-010-in-preview-public-preview-jwt-validation-for-application",
+    "AZ-2026-11-011": "2026/11/AZ-2026-11-011-in-preview-public-preview-private-ingress-for-application",
+    "AZ-2026-11-012": "2026/11/AZ-2026-11-012-launched-generally-available-enhanced-azure-site-recovery",
+    "AZ-2026-11-013": "2026/11/AZ-2026-11-013-in-preview-public-preview-mcp-gateway-for-application",
+    "AZ-2026-11-014": "2026/11/AZ-2026-11-014-in-preview-public-preview-extend-immutability-for-pitr",
+    "AZ-2026-11-015": "2026/11/AZ-2026-11-015-generally-available-route-maps-for-azure-route-server",
+    "AZ-2026-11-016": "2026/11/AZ-2026-11-016-in-preview-public-preview-azure-firewall-ipv6-now-supports",
+    "AZ-2026-11-017": "2026/11/AZ-2026-11-017-launched-generally-available-azure-database-for-postgresql",
+    "AZ-2026-11-018": "2026/11/AZ-2026-11-018-in-preview-public-preview-multi-disk-crash-consistent-vm",
+    "AZ-2026-11-019": "2026/11/AZ-2026-11-019-launched-generally-available-azure-front-door-tls-key",
+    "AZ-2026-11-020": "2026/11/AZ-2026-11-020-launched-generally-available-waf-insights-for-azure"
   }
 }

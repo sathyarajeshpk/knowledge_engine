@@ -11,7 +11,7 @@ published_date: null
 discovered_date: 2026-08-23
 date_confidence: inferred
 date_precision: day
-content_hash: sha256:25a9ad5b75d79ecb6833a1f63ee453480e08e3710e22b4c03e9e7ddc17e232d1
+content_hash: sha256:ff209026e902d922b01aa2bb189c827be8bc3d16208dde8fe531424d32d86eba
 provenance:
   source_name: powerbi-whats-new
   source_representation: html
@@ -27,7 +27,7 @@ provenance:
 url_hash: sha256:efd5487ad3bced9156acffaf7f73e513c4a3ebb5b539d5eb78eaab7a1002d35b
 tier: 1
 learning_priority: low
-category: null
+category: power-bi
 tags:
 - ga
 difficulty: advanced
@@ -58,4 +58,17 @@ revisions:
     Space between categories at 0% to fully fill. For more information, see Customize x-axis
     and y-axis properties.
   run_id: run-2026-08-23T06-19-40Z
+- revision: 2
+  date: 2026-11-08
+  changed_fields:
+  - content_hash
+  summary: Source rewrote the summary
+  content_hash: sha256:ff209026e902d922b01aa2bb189c827be8bc3d16208dde8fe531424d32d86eba
+  title_snapshot: Customize x-axis and y-axis properties
+  summary_snapshot: Auto-expand hierarchy axis with field parameters (Generally Available)
+    Bar, column, and line charts can automatically expand hierarchy axes when multiple columns
+    are selected, including columns supplied by field parameters. Report viewers can switch
+    axis fields through a slicer or Personalize this visual. For more information, see Customize
+    x-axis and y-axis properties and Create field parameters.
+  run_id: run-2026-11-08T12-19-36Z
 generation: {}

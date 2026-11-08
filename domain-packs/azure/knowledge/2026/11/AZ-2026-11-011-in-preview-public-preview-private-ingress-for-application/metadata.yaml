@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-011
+slug: in-preview-public-preview-private-ingress-for-application
+title: '[In preview] Public Preview: Private ingress for Application Gateway for Containers'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=576393
+announcement_url: https://azure.microsoft.com/updates?id=576393
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-03
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:6ee14e6836f899660c100602f30444343f95da5bfb643f61acd515506429d686
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:32b17af220793a99b4891e7a03df60da3af1dfcfeaf6e1b29fa4eec35c921e3d
+  discovered_at: '2026-11-08T12:19:36.524532+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:32b17af220793a99b4891e7a03df60da3af1dfcfeaf6e1b29fa4eec35c921e3d
+tier: 2
+learning_priority: medium
+category: networking
+tags:
+- preview
+difficulty: advanced
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:6ee14e6836f899660c100602f30444343f95da5bfb643f61acd515506429d686
+  title_snapshot: '[In preview] Public Preview: Private ingress for Application Gateway for
+    Containers'
+  summary_snapshot: Application Gateway for Containers now supports private frontends that
+    are reachable only through approved Azure Private Link private endpoints. This enables
+    organizations to keep internal applications, shared services, and cross-cluster traffic
+    on privat
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

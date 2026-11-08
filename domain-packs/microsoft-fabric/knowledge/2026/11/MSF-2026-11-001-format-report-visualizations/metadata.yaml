@@ -1,0 +1,60 @@
+schema_version: 1
+id: MSF-2026-11-001
+slug: format-report-visualizations
+title: Format report visualizations
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualizations-format-visual
+announcement_url: https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualizations-format-visual
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-08
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:aee7883828ffbb9d34848989fbe0bf4eec0e7522b22f5ec28df8770a75770fb3
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:00cc9ce57ebb194fa5f474df61337d4a64d7001b53fa473a37b62eec32a85cd9
+  discovered_at: '2026-11-08T12:19:39.190900+00:00'
+  source_role: primary
+  selector: h2[Reporting] > table > tr (no date cell)
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:00cc9ce57ebb194fa5f474df61337d4a64d7001b53fa473a37b62eec32a85cd9
+tier: 1
+learning_priority: low
+category: power-bi
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:aee7883828ffbb9d34848989fbe0bf4eec0e7522b22f5ec28df8770a75770fb3
+  title_snapshot: Format report visualizations
+  summary_snapshot: Chart plot area background color (Generally Available) Bar, column, line,
+    area, combo, ribbon, waterfall, and scatter charts support a solid plot area fill and
+    conditional formatting based on a measure or field value. For more information, see Format
+    report visualizations.
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

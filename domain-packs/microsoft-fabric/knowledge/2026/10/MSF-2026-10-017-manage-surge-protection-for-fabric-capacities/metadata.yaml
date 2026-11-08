@@ -5,7 +5,7 @@ title: Manage surge protection for Fabric capacities
 source_name: fabric-whats-new
 source_url: https://learn.microsoft.com/en-us/fabric/enterprise/surge-protection
 announcement_url: https://learn.microsoft.com/en-us/fabric/enterprise/surge-protection
-identity_confidence: high
+identity_confidence: medium
 source_authority: official-microsoft
 published_date: null
 discovered_date: 2026-10-04

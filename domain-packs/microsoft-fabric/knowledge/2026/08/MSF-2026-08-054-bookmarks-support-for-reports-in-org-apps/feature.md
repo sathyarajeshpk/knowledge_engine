@@ -1,5 +1,5 @@
-# Bookmarks in the Power BI service
+# Personal bookmarks in Power BI
 
-Bookmarks support for reports in org apps Users can access both report bookmarks created by authors and personal bookmarks when viewing interactive reports in org apps, making it easy to return to saved report views with filters, selections, and visual state. For more information, see Bookmarks in the Power BI service.
+Personal bookmarks preserve column widths (Generally Available) Personal bookmarks now preserve resized and reordered columns in tables and matrices, so applying a bookmark restores your saved layout. For more information, see Personal bookmarks in Power BI.
 
 Source: [powerbi-whats-new-markdown](https://learn.microsoft.com/en-us/power-bi/explore-reports/end-user-bookmarks)

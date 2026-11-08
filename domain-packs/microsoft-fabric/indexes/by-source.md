@@ -342,7 +342,7 @@
 | [MSF-2026-08-104](../knowledge/2026/08/MSF-2026-08-104-folder-rest-api-preview) | workspace folders | — | fabric-whats-new-markdown |
 | [MSF-2026-08-106](../knowledge/2026/08/MSF-2026-08-106-upsert-to-delta-table-with-lakehouse-connector-preview) | Configure Lakehouse in a copy activity | — | fabric-whats-new-markdown |
 
-## powerbi-whats-new (15)
+## powerbi-whats-new (21)
 
 | ID | Title | Published | Source |
 |---|---|---|---|
@@ -361,6 +361,12 @@
 | [MSF-2026-08-138](../knowledge/2026/08/MSF-2026-08-138-comments-in-power-bi-reports) | Comments in Power BI reports | — | powerbi-whats-new |
 | [MSF-2026-08-139](../knowledge/2026/08/MSF-2026-08-139-use-onelake-file-urls-in-power-bi-reports) | Use OneLake file URLs in Power BI reports | — | powerbi-whats-new |
 | [MSF-2026-08-155](../knowledge/2026/08/MSF-2026-08-155-create-calculated-columns-in-power-bi-desktop) | Create calculated columns in Power BI Desktop | — | powerbi-whats-new |
+| [MSF-2026-11-001](../knowledge/2026/11/MSF-2026-11-001-format-report-visualizations) | Format report visualizations | — | powerbi-whats-new |
+| [MSF-2026-11-002](../knowledge/2026/11/MSF-2026-11-002-create-and-use-a-list-slicer) | Create and use a list slicer | — | powerbi-whats-new |
+| [MSF-2026-11-003](../knowledge/2026/11/MSF-2026-11-003-identify-report-pages-that-have-a-mobile-layout) | Identify report pages that have a mobile layout | — | powerbi-whats-new |
+| [MSF-2026-11-004](../knowledge/2026/11/MSF-2026-11-004-gantt-visual) | Gantt visual | — | powerbi-whats-new |
+| [MSF-2026-11-005](../knowledge/2026/11/MSF-2026-11-005-embed-power-bi-content-in-microsoft-teams) | Embed Power BI content in Microsoft Teams | — | powerbi-whats-new |
+| [MSF-2026-11-006](../knowledge/2026/11/MSF-2026-11-006-power-bi-report-skill) | Power BI Report skill | — | powerbi-whats-new |
 
 ## powerbi-whats-new-markdown (14)
 
@@ -373,7 +379,7 @@
 | [MSF-2026-08-040](../knowledge/2026/08/MSF-2026-08-040-org-app-audiences-are-now-in-mobile-apps) | View org apps in the Power BI mobile apps | — | powerbi-whats-new-markdown |
 | [MSF-2026-08-042](../knowledge/2026/08/MSF-2026-08-042-semantic-model-settings-pane-becomes-the-default-preview) | Edit semantic models in the Power BI Service | — | powerbi-whats-new-markdown |
 | [MSF-2026-08-045](../knowledge/2026/08/MSF-2026-08-045-enhancements-to-power-bi-embedding-in-sharepoint-online) | Add a Power BI report to SharePoint Online | — | powerbi-whats-new-markdown |
-| [MSF-2026-08-054](../knowledge/2026/08/MSF-2026-08-054-bookmarks-support-for-reports-in-org-apps) | Bookmarks in the Power BI service | — | powerbi-whats-new-markdown |
+| [MSF-2026-08-054](../knowledge/2026/08/MSF-2026-08-054-bookmarks-support-for-reports-in-org-apps) | Personal bookmarks in Power BI | — | powerbi-whats-new-markdown |
 | [MSF-2026-08-058](../knowledge/2026/08/MSF-2026-08-058-storytelling-support-for-reports-and-visuals-in-org-apps) | Add live Power BI data to PowerPoint | — | powerbi-whats-new-markdown |
 | [MSF-2026-08-083](../knowledge/2026/08/MSF-2026-08-083-org-apps-with-audiences-generally-available) | Get started with org apps | — | powerbi-whats-new-markdown |
 | [MSF-2026-08-089](../knowledge/2026/08/MSF-2026-08-089-model-options-now-available-in-power-bi-service) | Model options in the Power BI Service | — | powerbi-whats-new-markdown |

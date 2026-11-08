@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-018
+slug: in-preview-public-preview-multi-disk-crash-consistent-vm
+title: '[In preview] Public Preview: Multi-disk crash-consistent VM restore points for Premium
+  SSD v2 and Ultra Disks on VMs with SCSI disk controller'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579162
+announcement_url: https://azure.microsoft.com/updates?id=579162
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-04
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:cba777e0a561448bebc887d94b213a66fe9b3b4eb2321bfc4fe64d70b6f04f0b
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:c419a57a4679e09ca9813e4c33fc60fff28902918f33b6b516a96ffb4285079c
+  discovered_at: '2026-11-08T12:19:36.524340+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:c419a57a4679e09ca9813e4c33fc60fff28902918f33b6b516a96ffb4285079c
+tier: 2
+learning_priority: medium
+category: compute
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:cba777e0a561448bebc887d94b213a66fe9b3b4eb2321bfc4fe64d70b6f04f0b
+  title_snapshot: '[In preview] Public Preview: Multi-disk crash-consistent VM restore points
+    for Premium SSD v2 and Ultra Disks on VMs with SCSI disk controller'
+  summary_snapshot: Multi-disk crash-consistent restore points for Azure virtual machines
+    with Premium SSD v2 and Ultra data disks are now available in public preview on VMs with
+    SCSI disk controllers. You can use this to capture the agent-less crash consistent restore
+    point
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

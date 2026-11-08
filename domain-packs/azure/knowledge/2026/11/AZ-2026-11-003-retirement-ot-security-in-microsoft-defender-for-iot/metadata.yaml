@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-003
+slug: retirement-ot-security-in-microsoft-defender-for-iot
+title: 'Retirement: OT security in Microsoft Defender for IoT'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=576255
+announcement_url: https://azure.microsoft.com/updates?id=576255
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-02
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:7f961b36d85a5f7a516c87e56d0e2d84dfddbebbd5d138bc0e0dcc4f00efe771
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:486d044daea71dccf24b6b93384e1b8660b27c31531c0cd494762452dcdeba46
+  discovered_at: '2026-11-08T12:19:36.524814+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:486d044daea71dccf24b6b93384e1b8660b27c31531c0cd494762452dcdeba46
+tier: 1
+learning_priority: high
+category: identity-security
+tags:
+- retirement
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:7f961b36d85a5f7a516c87e56d0e2d84dfddbebbd5d138bc0e0dcc4f00efe771
+  title_snapshot: 'Retirement: OT security in Microsoft Defender for IoT'
+  summary_snapshot: This is the formal notice that Microsoft plans to deprecate the operational
+    technology (OT) security component of Microsoft Defender for IoT. The service will be
+    fully deprecated in October 2029, following a three-year transition period.This change
+    applie
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

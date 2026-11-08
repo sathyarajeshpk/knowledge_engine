@@ -1,0 +1,63 @@
+schema_version: 1
+id: AZ-2026-11-005
+slug: launched-generally-available-change-from-virtual-network
+title: '[Launched] Generally Available: Change from virtual network integration to a private
+  endpoint capable network configuration in Azure Database for PostgreSQL flexible server'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=574541
+announcement_url: https://azure.microsoft.com/updates?id=574541
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-02
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:358e3f366b06a99b7bf6bd754a6160fc7d9310acfd453402acb941e729c4b758
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:6b1e579669dd1ac9397c35e7d7e3c251fccee80b804b5319b06a35795371c670
+  discovered_at: '2026-11-08T12:19:36.524868+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:6b1e579669dd1ac9397c35e7d7e3c251fccee80b804b5319b06a35795371c670
+tier: 1
+learning_priority: high
+category: databases
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:358e3f366b06a99b7bf6bd754a6160fc7d9310acfd453402acb941e729c4b758
+  title_snapshot: '[Launched] Generally Available: Change from virtual network integration
+    to a private endpoint capable network configuration in Azure Database for PostgreSQL flexible
+    server'
+  summary_snapshot: You now have greater flexibility in network design for Azure Database
+    for PostgreSQL Flexible Server workloads. Now you can change existing VNet-integrated
+    servers from delegated-subnet networking to a private endpoint-capable configuration,
+    enabling secu
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

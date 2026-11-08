@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-012
+slug: launched-generally-available-enhanced-azure-site-recovery
+title: '[Launched] Generally Available: Enhanced Azure Site Recovery support for VMSS Flex'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578926
+announcement_url: https://azure.microsoft.com/updates?id=578926
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-03
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:c78c93d2e748ee967b0251de49d7657a07e977a95582eda695ad2a221469a8b6
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:66ec9c8ff1652b5aa53f1077ddf42ec1f155eac646e3fa97d71a331ef53b593f
+  discovered_at: '2026-11-08T12:19:36.524700+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:66ec9c8ff1652b5aa53f1077ddf42ec1f155eac646e3fa97d71a331ef53b593f
+tier: 1
+learning_priority: medium
+category: compute
+tags:
+- ga
+difficulty: intermediate
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:c78c93d2e748ee967b0251de49d7657a07e977a95582eda695ad2a221469a8b6
+  title_snapshot: '[Launched] Generally Available: Enhanced Azure Site Recovery support for
+    VMSS Flex'
+  summary_snapshot: Azure Site Recovery now offers an enhanced disaster recovery experience
+    for virtual machines in Virtual Machine Scale Sets with flexible orchestration. The update
+    improves target configuration and end-to-end recovery workflows, including failover, reprote
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

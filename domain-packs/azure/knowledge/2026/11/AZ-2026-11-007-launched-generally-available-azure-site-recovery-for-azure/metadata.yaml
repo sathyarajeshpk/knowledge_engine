@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-007
+slug: launched-generally-available-azure-site-recovery-for-azure
+title: '[Launched] Generally Available: Azure Site Recovery for Azure Local'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579111
+announcement_url: https://azure.microsoft.com/updates?id=579111
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-02
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:d4063273f5eb23b71f8718f4e627e6ca03ac04fb5549a813b0d729bbdcec524c
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:aa6dee3cf5cf503d997e5005e197f609a1075988f4a4976e2d568dfee9bef152
+  discovered_at: '2026-11-08T12:19:36.525123+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:aa6dee3cf5cf503d997e5005e197f609a1075988f4a4976e2d568dfee9bef152
+tier: 1
+learning_priority: medium
+category: compute
+tags:
+- ga
+difficulty: intermediate
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:d4063273f5eb23b71f8718f4e627e6ca03ac04fb5549a813b0d729bbdcec524c
+  title_snapshot: '[Launched] Generally Available: Azure Site Recovery for Azure Local'
+  summary_snapshot: Azure Site Recovery support for Azure Local is now generally available,
+    making enterprise-grade disaster recovery simpler, accessible, easier to setup and secure
+    than ever before. Customers can protect supported Windows and Linux virtual machines by
+    repli
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

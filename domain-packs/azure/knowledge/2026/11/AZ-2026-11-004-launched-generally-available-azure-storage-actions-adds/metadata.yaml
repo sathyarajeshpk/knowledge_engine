@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-004
+slug: launched-generally-available-azure-storage-actions-adds
+title: '[Launched] Generally Available: Azure Storage Actions adds automatic task updates,
+  execution controls, and case-sensitive matching'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578628
+announcement_url: https://azure.microsoft.com/updates?id=578628
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-02
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:b19c355db82e33b03c062fa5e30f102875061a556b475679bb27c32a1b3ba271
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:635b0cd5081eac8f6338f7c54dd2e983f575c0da2b17e37c888cd3f697d8eda5
+  discovered_at: '2026-11-08T12:19:36.524973+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:635b0cd5081eac8f6338f7c54dd2e983f575c0da2b17e37c888cd3f697d8eda5
+tier: 1
+learning_priority: medium
+category: storage
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:b19c355db82e33b03c062fa5e30f102875061a556b475679bb27c32a1b3ba271
+  title_snapshot: '[Launched] Generally Available: Azure Storage Actions adds automatic task
+    updates, execution controls, and case-sensitive matching'
+  summary_snapshot: 'Azure Storage Actions is introducing three enhancements to simplify task
+    management and give you more control over automated data operations across Azure Blob
+    and Data Lake Storage:Automatic propagation of task definition updates: When you update
+    a storag'
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

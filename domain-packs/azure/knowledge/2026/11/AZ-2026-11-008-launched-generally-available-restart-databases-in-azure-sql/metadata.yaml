@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-008
+slug: launched-generally-available-restart-databases-in-azure-sql
+title: '[Launched] Generally Available: Restart databases in Azure SQL DB via the Azure portal'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577992
+announcement_url: https://azure.microsoft.com/updates?id=577992
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-02
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:a20ffbe231ef0d252da26eeb86b8a5046bf02e9ff8862aea538cb0b041f9e1c2
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e8e51af56df2464173420347975a3c4f21d94189fa1d4785bcc9c64f98e10831
+  discovered_at: '2026-11-08T12:19:36.525022+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:e8e51af56df2464173420347975a3c4f21d94189fa1d4785bcc9c64f98e10831
+tier: 1
+learning_priority: medium
+category: databases
+tags:
+- ga
+difficulty: beginner
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:a20ffbe231ef0d252da26eeb86b8a5046bf02e9ff8862aea538cb0b041f9e1c2
+  title_snapshot: '[Launched] Generally Available: Restart databases in Azure SQL DB via the
+    Azure portal'
+  summary_snapshot: You can now restart or fail over databases directly from the Azure portal,
+    including single databases, Hyperscale databases, and databases in elastic pools, without
+    writing scripts against the Rest API or contacting support. Learn more.
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

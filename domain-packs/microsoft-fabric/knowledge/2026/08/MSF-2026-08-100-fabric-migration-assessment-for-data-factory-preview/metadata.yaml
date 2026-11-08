@@ -11,7 +11,7 @@ published_date: null
 discovered_date: 2026-08-01
 date_confidence: inferred
 date_precision: day
-content_hash: sha256:7d9f7472a0b55c0e5614ea85802e31bcf9ff89b3879786eed8c6df0334fdd8d7
+content_hash: sha256:cbc6362b922d2cb1b181f22697de2811f8f08d591345ea7eab221381bee4c52b
 provenance:
   source_name: fabric-whats-new-markdown
   source_representation: markdown
@@ -58,4 +58,16 @@ revisions:
     migrates supported pipelines into a Fabric workspace with connection mapping. For more
     information, see Migration planning for Azure Data Factory to Fabric Data Factory.
   run_id: run-2026-08-01T06-14-25Z
+- revision: 2
+  date: 2026-11-08
+  changed_fields:
+  - content_hash
+  summary: Source rewrote the summary
+  content_hash: sha256:cbc6362b922d2cb1b181f22697de2811f8f08d591345ea7eab221381bee4c52b
+  title_snapshot: Fabric Migration Assessment for Data Factory (Preview)
+  summary_snapshot: The new Fabric Migration Assessment for Data Factory (Preview) provides
+    a built-in assessment and migration experience that evaluates ADF pipeline readiness and
+    migrates supported pipelines into a Fabric workspace with connection mapping. For more
+    information, see Upgrade your Azure Data Factory pipelines to Fabric Data Factory.
+  run_id: run-2026-11-08T12-19-36Z
 generation: {}

@@ -1,0 +1,62 @@
+schema_version: 1
+id: MSF-2026-11-006
+slug: power-bi-report-skill
+title: Power BI Report skill
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/power-bi/developer/agentic/power-bi-report-skill-overview
+announcement_url: https://learn.microsoft.com/en-us/power-bi/developer/agentic/power-bi-report-skill-overview
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-08
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:fc5071cc9a24e48ff6aa88c21ec13fd4231c65f47f7c1803bd4438c8cf76b892
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:e92901f5f8ffaf4dfb204f346b8c9e0cc93aec2e9fb3fbfb87ad5df8da73413e
+  discovered_at: '2026-11-08T12:19:39.190682+00:00'
+  source_role: primary
+  selector: h2[Copilot and AI] > table > tr (no date cell)
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:e92901f5f8ffaf4dfb204f346b8c9e0cc93aec2e9fb3fbfb87ad5df8da73413e
+tier: 1
+learning_priority: low
+category: power-bi
+tags:
+- ga
+- power-bi
+difficulty: advanced
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:fc5071cc9a24e48ff6aa88c21ec13fd4231c65f47f7c1803bd4438c8cf76b892
+  title_snapshot: Power BI Report skill
+  summary_snapshot: Create reports with custom visuals using Skills for Fabric (Generally
+    Available) The Power BI Report skill can add supported custom visuals, bind them to report
+    data, apply formatting, and validate the result. It can use visuals already imported into
+    a report or help identify an AppSource visual. For more information, see Power BI Report
+    skill and Install Skills for Fabric.
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

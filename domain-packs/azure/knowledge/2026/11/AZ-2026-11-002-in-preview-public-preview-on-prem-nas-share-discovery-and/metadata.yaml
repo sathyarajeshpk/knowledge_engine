@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-002
+slug: in-preview-public-preview-on-prem-nas-share-discovery-and
+title: '[In preview] Public Preview: On-prem NAS share discovery and assessment are now available
+  using Azure Migrate'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577975
+announcement_url: https://azure.microsoft.com/updates?id=577975
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-02
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:3af4191c8be856ba7487abf0d9ba9468ca4f2227e61255f3e0a7ae364f93e6dc
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:0f0f674550119a1eacc2c31e16896d6d65806a0fdfa91ec65bd2b388a7ac3a70
+  discovered_at: '2026-11-08T12:19:36.524767+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:0f0f674550119a1eacc2c31e16896d6d65806a0fdfa91ec65bd2b388a7ac3a70
+tier: 2
+learning_priority: medium
+category: storage
+tags:
+- preview
+difficulty: advanced
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:3af4191c8be856ba7487abf0d9ba9468ca4f2227e61255f3e0a7ae364f93e6dc
+  title_snapshot: '[In preview] Public Preview: On-prem NAS share discovery and assessment
+    are now available using Azure Migrate'
+  summary_snapshot: Azure Migrate now supports discovery and assessment for network-attached
+    storage, allowing customers and partners to plan migrations of Dell PowerScale (OneFS)
+    and NetApp ONTAP storage to Azure. The Azure Migrate appliance connects directly to your
+    NAS cl
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

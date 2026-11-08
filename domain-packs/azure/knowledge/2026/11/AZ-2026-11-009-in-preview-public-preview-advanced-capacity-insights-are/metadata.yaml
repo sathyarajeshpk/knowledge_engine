@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-009
+slug: in-preview-public-preview-advanced-capacity-insights-are
+title: '[In preview] Public Preview: Advanced capacity insights are now available in Azure
+  Storage Discovery'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578655
+announcement_url: https://azure.microsoft.com/updates?id=578655
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-03
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:a4ae0db19d18a464111ba3b095b39f597f4d3341105437228dc7d15fad8cd69b
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:2006421bbadf2648506fc1e118f0367949f8f4b8e5d3b601df11d980d2d88911
+  discovered_at: '2026-11-08T12:19:36.524593+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:2006421bbadf2648506fc1e118f0367949f8f4b8e5d3b601df11d980d2d88911
+tier: 2
+learning_priority: medium
+category: storage
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:a4ae0db19d18a464111ba3b095b39f597f4d3341105437228dc7d15fad8cd69b
+  title_snapshot: '[In preview] Public Preview: Advanced capacity insights are now available
+    in Azure Storage Discovery'
+  summary_snapshot: Advanced capacity insights are now available for preview in Azure Storage
+    Discovery. Storage Discovery now provides greater visibility into storage usage through
+    insights such as access patterns, data age, storage tiers, object size distribution, retentio
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}

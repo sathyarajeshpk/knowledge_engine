@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2023-05-001
+slug: retirement-transition-to-entra-id-formerly-known-as-azure
+title: 'Retirement: Transition to Entra ID (formerly known as Azure AD) to query data from
+  Azure Monitor application insights by March 31, 2027'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=transition-to-azure-ad-to-query-data-from-azure-monitor-application-insights-by-31-march-2026
+announcement_url: https://azure.microsoft.com/updates?id=transition-to-azure-ad-to-query-data-from-azure-monitor-application-insights-by-31-march-2026
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2023-05-15
+discovered_date: 2026-11-08
+date_confidence: exact
+date_precision: day
+content_hash: sha256:6e41dd221f6d812411061250f8f5aa10aed0faf162f04432ff2a32908960c700
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:8ea590c24a94453162d5e0e8536d149c8e7d4bb65fc339dc6b7c9677952a52bb
+  discovered_at: '2026-11-08T12:19:36.524279+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-08T12-19-36Z
+url_hash: sha256:8ea590c24a94453162d5e0e8536d149c8e7d4bb65fc339dc6b7c9677952a52bb
+tier: 1
+learning_priority: high
+category: identity-security
+tags:
+- retirement
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-08
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:6e41dd221f6d812411061250f8f5aa10aed0faf162f04432ff2a32908960c700
+  title_snapshot: 'Retirement: Transition to Entra ID (formerly known as Azure AD) to query
+    data from Azure Monitor application insights by March 31, 2027'
+  summary_snapshot: '*Note: We have extended the retirement date to March 31, 2027.On March
+    31, 2027 API keys used query application insights will be retired. You''ll need to transition
+    to Microsoft Entra ID (formerly known as Azure AD) which provides all the functionality
+    of'
+  run_id: run-2026-11-08T12-19-36Z
+generation: {}
