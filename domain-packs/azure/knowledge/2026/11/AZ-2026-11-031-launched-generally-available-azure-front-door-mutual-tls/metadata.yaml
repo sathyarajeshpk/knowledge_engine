@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-031
+slug: launched-generally-available-azure-front-door-mutual-tls
+title: '[Launched] Generally Available: Azure Front Door mutual TLS authentication'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577678
+announcement_url: https://azure.microsoft.com/updates?id=577678
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-12
+discovered_date: 2026-11-15
+date_confidence: exact
+date_precision: day
+content_hash: sha256:8177f950d4689dc079f4df7232b8a3ccb2b1ed9ccebaaad6d0cf2fdbb02c4035
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:d219340e37d5fa04a2fd331e2e07f525f3966f00b5160d7e5bfcd0cebb270990
+  discovered_at: '2026-11-15T13:02:42.557853+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-15T13-02-42Z
+url_hash: sha256:d219340e37d5fa04a2fd331e2e07f525f3966f00b5160d7e5bfcd0cebb270990
+tier: 1
+learning_priority: low
+category: networking
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-15
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:8177f950d4689dc079f4df7232b8a3ccb2b1ed9ccebaaad6d0cf2fdbb02c4035
+  title_snapshot: '[Launched] Generally Available: Azure Front Door mutual TLS authentication'
+  summary_snapshot: Mutual TLS (mTLS), also known as client certificate authentication, is
+    now generally available on Azure Front Door Premium. Use X.509 client certificates to
+    help protect sensitive applications and APIs in business-to-business, Internet of Things,
+    financia
+  run_id: run-2026-11-15T13-02-42Z
+generation: {}

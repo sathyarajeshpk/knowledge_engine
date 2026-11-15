@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-033
+slug: retirement-azure-data-share-will-be-retired-on-november-12
+title: 'Retirement: Azure Data Share will be retired on November 12, 2029'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578818
+announcement_url: https://azure.microsoft.com/updates?id=578818
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-13
+discovered_date: 2026-11-15
+date_confidence: exact
+date_precision: day
+content_hash: sha256:023168e92558deb846b3698a15bf504f78a5916014fb979815e6f37c2fb5eff9
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e092ae5dec1023b2809d9c21f13ef5dc6e5d7a5b4d672ddc338c103db7963418
+  discovered_at: '2026-11-15T13:02:42.557649+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-15T13-02-42Z
+url_hash: sha256:e092ae5dec1023b2809d9c21f13ef5dc6e5d7a5b4d672ddc338c103db7963418
+tier: 1
+learning_priority: low
+category: null
+tags:
+- retirement
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-15
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:023168e92558deb846b3698a15bf504f78a5916014fb979815e6f37c2fb5eff9
+  title_snapshot: 'Retirement: Azure Data Share will be retired on November 12, 2029'
+  summary_snapshot: Azure Data Share will retire on November 12, 2029. Before that date, transition
+    your data sharing workloads to Microsoft Fabric, which offers External data sharing, Cross
+    tenant delegated shortcuts and IQ share or an appropriate data-source-specific shari
+  run_id: run-2026-11-15T13-02-42Z
+generation: {}

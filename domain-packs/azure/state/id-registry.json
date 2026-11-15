@@ -12,7 +12,7 @@
     "2026-08": 53,
     "2026-09": 83,
     "2026-10": 50,
-    "2026-11": 20
+    "2026-11": 33
   },
   "paths": {
     "AZ-2023-05-001": "2023/05/AZ-2023-05-001-retirement-transition-to-entra-id-formerly-known-as-azure",
@@ -425,6 +425,19 @@
     "AZ-2026-11-017": "2026/11/AZ-2026-11-017-launched-generally-available-azure-database-for-postgresql",
     "AZ-2026-11-018": "2026/11/AZ-2026-11-018-in-preview-public-preview-multi-disk-crash-consistent-vm",
     "AZ-2026-11-019": "2026/11/AZ-2026-11-019-launched-generally-available-azure-front-door-tls-key",
-    "AZ-2026-11-020": "2026/11/AZ-2026-11-020-launched-generally-available-waf-insights-for-azure"
+    "AZ-2026-11-020": "2026/11/AZ-2026-11-020-launched-generally-available-waf-insights-for-azure",
+    "AZ-2026-11-021": "2026/11/AZ-2026-11-021-in-preview-public-preview-modernize-arc-enabled-windows",
+    "AZ-2026-11-022": "2026/11/AZ-2026-11-022-retirement-support-for-net-8-and-net-9-on-static-web-apps",
+    "AZ-2026-11-023": "2026/11/AZ-2026-11-023-public-preview-azure-route-server-dual-stack-ipv4-ipv6",
+    "AZ-2026-11-024": "2026/11/AZ-2026-11-024-in-preview-public-preview-distributed-accelerator-for-cloud",
+    "AZ-2026-11-025": "2026/11/AZ-2026-11-025-in-preview-public-preview-azure-front-door-adds-native-grpc",
+    "AZ-2026-11-026": "2026/11/AZ-2026-11-026-launched-generally-available-azure-front-door-edge-actions",
+    "AZ-2026-11-027": "2026/11/AZ-2026-11-027-launched-generally-available-azure-functions-support-for",
+    "AZ-2026-11-028": "2026/11/AZ-2026-11-028-in-preview-public-preview-rate-limit-grouping-for-azure",
+    "AZ-2026-11-029": "2026/11/AZ-2026-11-029-in-preview-public-preview-jwt-validation-with-azure-front",
+    "AZ-2026-11-030": "2026/11/AZ-2026-11-030-in-preview-public-preview-sql-performance-monitoring-for",
+    "AZ-2026-11-031": "2026/11/AZ-2026-11-031-launched-generally-available-azure-front-door-mutual-tls",
+    "AZ-2026-11-032": "2026/11/AZ-2026-11-032-in-preview-public-preview-auto-scaling-of-ingestion-limits",
+    "AZ-2026-11-033": "2026/11/AZ-2026-11-033-retirement-azure-data-share-will-be-retired-on-november-12"
   }
 }

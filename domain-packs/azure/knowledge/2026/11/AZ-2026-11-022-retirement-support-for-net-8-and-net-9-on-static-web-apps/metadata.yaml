@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-022
+slug: retirement-support-for-net-8-and-net-9-on-static-web-apps
+title: 'Retirement: Support for .NET 8 and .NET 9 on Static Web Apps is ending November 10,
+  2026'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=575106
+announcement_url: https://azure.microsoft.com/updates?id=575106
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-09
+discovered_date: 2026-11-15
+date_confidence: exact
+date_precision: day
+content_hash: sha256:6fe3de49423e2279d41b50f0dc10f52141874ecddbf565592b7c4f98cb111bd0
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:c5796d2da6478778386476be357c7ba18083c0f9cae846ed9e7533a094486d4d
+  discovered_at: '2026-11-15T13:02:42.558426+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-15T13-02-42Z
+url_hash: sha256:c5796d2da6478778386476be357c7ba18083c0f9cae846ed9e7533a094486d4d
+tier: 1
+learning_priority: medium
+category: null
+tags:
+- retirement
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-15
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:6fe3de49423e2279d41b50f0dc10f52141874ecddbf565592b7c4f98cb111bd0
+  title_snapshot: 'Retirement: Support for .NET 8 and .NET 9 on Static Web Apps is ending
+    November 10, 2026'
+  summary_snapshot: Support for .NET 8 and .NET 9 will end on November 10, 2026. Please transition
+    your managed Functions APIs to .NET 10 by that date. Your apps will continue to operate,
+    but security updates will no longer be provided and support for .NET 8 and .NET 9 on Az
+  run_id: run-2026-11-15T13-02-42Z
+generation: {}

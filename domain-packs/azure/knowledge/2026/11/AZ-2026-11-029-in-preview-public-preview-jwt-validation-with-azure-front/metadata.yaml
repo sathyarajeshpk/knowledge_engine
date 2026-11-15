@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-029
+slug: in-preview-public-preview-jwt-validation-with-azure-front
+title: '[In preview] Public Preview: JWT validation with Azure Front Door Auth Policy'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577673
+announcement_url: https://azure.microsoft.com/updates?id=577673
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-12
+discovered_date: 2026-11-15
+date_confidence: exact
+date_precision: day
+content_hash: sha256:00c6f70dad94f3576a258a289b579b6cff2c780daff4aceb34c2593bd790b7b0
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:685b3ca722b880d31a3caec6531e54afa838fb5e1671f5fe372530893a71c5b7
+  discovered_at: '2026-11-15T13:02:42.557740+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-15T13-02-42Z
+url_hash: sha256:685b3ca722b880d31a3caec6531e54afa838fb5e1671f5fe372530893a71c5b7
+tier: 2
+learning_priority: high
+category: networking
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-15
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:00c6f70dad94f3576a258a289b579b6cff2c780daff4aceb34c2593bd790b7b0
+  title_snapshot: '[In preview] Public Preview: JWT validation with Azure Front Door Auth
+    Policy'
+  summary_snapshot: JSON Web Token (JWT) validation through Azure Front Door Auth Policy is
+    now in public preview on Azure Front Door Premium. Validate bearer tokens issued by Microsoft
+    Entra ID at the edge before requests reach your APIs or web applications, helping you
+    cen
+  run_id: run-2026-11-15T13-02-42Z
+generation: {}

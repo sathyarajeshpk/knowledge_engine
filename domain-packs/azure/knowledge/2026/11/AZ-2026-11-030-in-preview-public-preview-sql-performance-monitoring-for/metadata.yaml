@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-030
+slug: in-preview-public-preview-sql-performance-monitoring-for
+title: '[In preview] Public Preview: SQL performance monitoring for Azure SQL Managed Instance'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=574158
+announcement_url: https://azure.microsoft.com/updates?id=574158
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-12
+discovered_date: 2026-11-15
+date_confidence: exact
+date_precision: day
+content_hash: sha256:90dc51015f4d30686b2cfe300d9b7a6d87235aac407f75b5cdc6773c3944be73
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:b9691c0bacfa97c1f765f6ec8e8470a027dc6e9df599af15ca107abf0dba525b
+  discovered_at: '2026-11-15T13:02:42.558003+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-15T13-02-42Z
+url_hash: sha256:b9691c0bacfa97c1f765f6ec8e8470a027dc6e9df599af15ca107abf0dba525b
+tier: 2
+learning_priority: medium
+category: databases
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-15
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:90dc51015f4d30686b2cfe300d9b7a6d87235aac407f75b5cdc6773c3944be73
+  title_snapshot: '[In preview] Public Preview: SQL performance monitoring for Azure SQL Managed
+    Instance'
+  summary_snapshot: The public preview of Microsoft-managed performance monitoring for Azure
+    SQL Managed Instance is now available. Customers monitoring business-critical SQL Managed
+    Instance workloads often rely on custom scripts and disconnected monitoring tools. This
+    requ
+  run_id: run-2026-11-15T13-02-42Z
+generation: {}

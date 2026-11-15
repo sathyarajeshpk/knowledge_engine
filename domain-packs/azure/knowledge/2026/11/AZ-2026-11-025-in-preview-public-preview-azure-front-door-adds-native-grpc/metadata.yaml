@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-025
+slug: in-preview-public-preview-azure-front-door-adds-native-grpc
+title: '[In preview] Public Preview: Azure Front Door adds native gRPC support'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579383
+announcement_url: https://azure.microsoft.com/updates?id=579383
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-10
+discovered_date: 2026-11-15
+date_confidence: exact
+date_precision: day
+content_hash: sha256:cfb079c6f6decc9216b68b6c4cb4a6185f8c1531f52c2fa8f3a08aaa445980d2
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:ac315bc3c7d288eea9c3860d0ce22d3130fd4be319ba703737191a8bec32d666
+  discovered_at: '2026-11-15T13:02:42.558269+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-15T13-02-42Z
+url_hash: sha256:ac315bc3c7d288eea9c3860d0ce22d3130fd4be319ba703737191a8bec32d666
+tier: 2
+learning_priority: low
+category: networking
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-15
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:cfb079c6f6decc9216b68b6c4cb4a6185f8c1531f52c2fa8f3a08aaa445980d2
+  title_snapshot: '[In preview] Public Preview: Azure Front Door adds native gRPC support'
+  summary_snapshot: Announcing the public preview of gRPC support in Azure Front Door. Build
+    and deliver gRPC applications through Azure Front Door Standard and Premium. Now in preview,
+    gRPC support lets you route calls to specific services and methods, distribute traffic
+    ac
+  run_id: run-2026-11-15T13-02-42Z
+generation: {}

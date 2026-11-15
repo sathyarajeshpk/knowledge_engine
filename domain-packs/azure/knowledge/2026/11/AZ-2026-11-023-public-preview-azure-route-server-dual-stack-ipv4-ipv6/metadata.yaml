@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-023
+slug: public-preview-azure-route-server-dual-stack-ipv4-ipv6
+title: 'Public Preview: Azure Route Server dual-stack IPv4/IPv6 support'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579746
+announcement_url: https://azure.microsoft.com/updates?id=579746
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-10
+discovered_date: 2026-11-15
+date_confidence: exact
+date_precision: day
+content_hash: sha256:41a305f0815cf062b4db9795d1dce6e2f575da47f42737b8b23e9f286a68a244
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:147a6d7de4fd1c129c363eca231241550f800eef3dff0ebdbcf4f49693ff0142
+  discovered_at: '2026-11-15T13:02:42.558373+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-15T13-02-42Z
+url_hash: sha256:147a6d7de4fd1c129c363eca231241550f800eef3dff0ebdbcf4f49693ff0142
+tier: 2
+learning_priority: medium
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-15
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:41a305f0815cf062b4db9795d1dce6e2f575da47f42737b8b23e9f286a68a244
+  title_snapshot: 'Public Preview: Azure Route Server dual-stack IPv4/IPv6 support'
+  summary_snapshot: Azure Route Server now supports IPv4/IPv6 dual-stack mode in public preview,
+    enabling route exchange for both address families across supported hybrid networking connections.
+    Existing IPv4 connections remain unchanged, so organizations can adopt IPv6 rout
+  run_id: run-2026-11-15T13-02-42Z
+generation: {}
