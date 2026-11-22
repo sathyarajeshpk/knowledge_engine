@@ -1,0 +1,61 @@
+schema_version: 1
+id: MSF-2026-11-007
+slug: microsoft-fabric-roadmap
+title: Microsoft Fabric roadmap
+source_name: fabric-whats-new
+source_url: https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity&releaseItem=d327a257-51ad-f111-aaab-6045bd041d32
+announcement_url: https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity&releaseItem=d327a257-51ad-f111-aaab-6045bd041d32
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-01
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: month
+content_hash: sha256:fcac50a2158c90710fce2881031b6a94f0b2b1f80ea61975dcfebaebc83a51e6
+provenance:
+  source_name: fabric-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:b5001d7353bd5ec61226a3917f26c7707cd2054e5d6007c4084ba75bc9e535d0
+  discovered_at: '2026-11-22T13:41:21.724712+00:00'
+  source_role: primary
+  selector: h2[Generally available features] > table > tr (date from cell 0)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:b5001d7353bd5ec61226a3917f26c7707cd2054e5d6007c4084ba75bc9e535d0
+tier: 1
+learning_priority: high
+category: administration
+tags:
+- ga
+difficulty: intermediate
+workload: moderate
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:fcac50a2158c90710fce2881031b6a94f0b2b1f80ea61975dcfebaebc83a51e6
+  title_snapshot: Microsoft Fabric roadmap
+  summary_snapshot: Workspace-level surge protection (Generally Available) Workspace-level
+    surge protection lets capacity admins cap a workspace's compute consumption, automatically
+    or manually block excessive consumers, exempt mission-critical workspaces, and restore
+    blocked workspaces. For release status, see the Microsoft Fabric roadmap. For more information,
+    see Manage surge protection for Fabric capacities.
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

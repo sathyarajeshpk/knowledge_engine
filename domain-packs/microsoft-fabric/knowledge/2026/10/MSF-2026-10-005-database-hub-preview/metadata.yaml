@@ -1,17 +1,17 @@
 schema_version: 1
 id: MSF-2026-10-005
 slug: database-hub-preview
-title: Database Hub (Preview)
+title: Database Hub
 source_name: fabric-whats-new
 source_url: https://learn.microsoft.com/en-us/fabric/database/hub/overview
 announcement_url: https://learn.microsoft.com/en-us/fabric/database/hub/overview
 identity_confidence: high
 source_authority: official-microsoft
-published_date: null
+published_date: 2026-11-01
 discovered_date: 2026-10-04
-date_confidence: inferred
-date_precision: day
-content_hash: sha256:42fae3a3db635ff9f3076139bc0fc02528d565e80cfec4730fd85e2f79851178
+date_confidence: exact
+date_precision: month
+content_hash: sha256:f328120dce85330f2062867e8f065b812bf098dd9ba4fb27fea6dd071656ce44
 provenance:
   source_name: fabric-whats-new
   source_representation: html
@@ -56,4 +56,19 @@ revisions:
     database estates across Azure, Microsoft Fabric, on-premises environments, and supported
     multicloud environments.
   run_id: run-2026-10-04T11-25-25Z
+- revision: 2
+  date: 2026-11-22
+  changed_fields:
+  - content_hash
+  - date_confidence
+  - date_precision
+  - published_date
+  - title
+  summary: Source retitled and rewrote the summary
+  content_hash: sha256:f328120dce85330f2062867e8f065b812bf098dd9ba4fb27fea6dd071656ce44
+  title_snapshot: Database Hub
+  summary_snapshot: Database Hub provides a unified operational experience for managing database
+    estates across Azure, Microsoft Fabric, on-premises environments, and supported multicloud
+    environments.
+  run_id: run-2026-11-22T13-41-17Z
 generation: {}

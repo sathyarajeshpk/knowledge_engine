@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-145
+slug: in-preview-public-preview-ai-assisted-oracle-to-postgresql
+title: '[In preview] Public Preview: AI Assisted Oracle-to-PostgreSQL Application Code Migration'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579231
+announcement_url: https://azure.microsoft.com/updates?id=579231
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:21106e2901aeb543d9bb66edb6ac450ace25731e8177e51b4717438d3f833c56
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:c07b6df81945f8a1273a90189726ec14be8398cd1d67016603e859e171b4eff3
+  discovered_at: '2026-11-22T13:41:17.822221+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:c07b6df81945f8a1273a90189726ec14be8398cd1d67016603e859e171b4eff3
+tier: 2
+learning_priority: high
+category: ai-machine-learning
+tags:
+- ai
+- preview
+difficulty: advanced
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:21106e2901aeb543d9bb66edb6ac450ace25731e8177e51b4717438d3f833c56
+  title_snapshot: '[In preview] Public Preview: AI Assisted Oracle-to-PostgreSQL Application
+    Code Migration'
+  summary_snapshot: We provide a plugin with AI-assisted skills to help you convert application
+    code from Oracle to PostgreSQL, enabling applications to work with Azure Database for
+    PostgreSQL.The plugin can be consumed through GitHub Copilot CLI or Visual Studio Code.
+    Custo
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

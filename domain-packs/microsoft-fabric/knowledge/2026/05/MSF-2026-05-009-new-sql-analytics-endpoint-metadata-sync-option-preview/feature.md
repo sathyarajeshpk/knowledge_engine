@@ -1,5 +1,5 @@
-# new SQL analytics endpoint metadata sync option
+# New metadata sync on SQL analytics endpoint
 
-SQL analytics endpoint metadata sync option (preview) You can now opt in to the new SQL analytics endpoint metadata sync option, a preview feature. The new option, which is currently opt-in only and currently applies only to new SQL analytics endpoints, is faster, provides a new manual metadata sync option, and provides time travel querying.
+SQL analytics endpoint metadata sync New metadata sync on SQL analytics endpoint provides improved data freshness, and performance. For more information, see SQL analytics endpoint metadata sync
 
 Source: [fabric-whats-new-markdown](https://learn.microsoft.com/en-us/fabric/data-engineering/sql-analytics-endpoint-metadata-sync)

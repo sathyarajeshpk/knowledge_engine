@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-092
+slug: in-preview-public-preview-decision-actions-in-azure-logic
+title: '[In preview] Public Preview: Decision actions in Azure Logic Apps Automation'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580539
+announcement_url: https://azure.microsoft.com/updates?id=580539
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:64909dfbf2d36b566b7418ed897ca9ea74041970266e9bd3ab98606194af3ce0
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:620c7834f5d70a5cd37447d0350431b447e91412e6641737228f059b1a1e208e
+  discovered_at: '2026-11-22T13:41:17.821069+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:620c7834f5d70a5cd37447d0350431b447e91412e6641737228f059b1a1e208e
+tier: 2
+learning_priority: low
+category: ai-machine-learning
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:64909dfbf2d36b566b7418ed897ca9ea74041970266e9bd3ab98606194af3ce0
+  title_snapshot: '[In preview] Public Preview: Decision actions in Azure Logic Apps Automation'
+  summary_snapshot: Decision actions are now available in public preview in Azure Logic Apps
+    Automation, enabling developers to automate business decisions using AI without deploying
+    or managing models.Many business processes require judgment calls, such as classifying
+    custo
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

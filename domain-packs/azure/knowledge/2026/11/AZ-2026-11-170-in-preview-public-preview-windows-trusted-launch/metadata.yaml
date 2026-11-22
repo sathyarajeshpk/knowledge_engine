@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-170
+slug: in-preview-public-preview-windows-trusted-launch
+title: '[In preview] Public Preview: Windows Trusted Launch'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=572591
+announcement_url: https://azure.microsoft.com/updates?id=572591
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:0a1037dd00b204aa162d3e234ad65f80f84620deda53312a8478f95af3a64450
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e2b4f06d373ef9b956b5e3899b6887aca5b891f9b54384d82d7526c6063fd5f5
+  discovered_at: '2026-11-22T13:41:17.824460+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:e2b4f06d373ef9b956b5e3899b6887aca5b891f9b54384d82d7526c6063fd5f5
+tier: 2
+learning_priority: high
+category: compute
+tags:
+- kubernetes
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:0a1037dd00b204aa162d3e234ad65f80f84620deda53312a8478f95af3a64450
+  title_snapshot: '[In preview] Public Preview: Windows Trusted Launch'
+  summary_snapshot: Teams running Windows workloads on AKS often need stronger boot-chain
+    protection for regulated or security-sensitive environments, but Trusted Launch support
+    has historically stopped short of Windows node pools. With Windows Server 2025, AKS will
+    preview
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

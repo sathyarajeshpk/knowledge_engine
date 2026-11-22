@@ -1,5 +1,5 @@
-# [In preview] Public Preview: Network egress controls for hosted agents in Microsoft Foundry
+# [Launched] Generally Available: Network egress controls for hosted agents in Microsoft Foundry
 
-In public preview, Microsoft Foundry now lets customers govern the outbound connections a hosted agent can make. Customers author ordered rules matched on destination host, including FQDN with wildcards such as *.contoso.com, with actions to allow, deny,
+Network egress controls for hosted agents in Foundry Agent Service are now generally available.Create rules that allow or deny destinations, or rewrite destinations. Audit mode logs deny decisions without blocking them. Rewrite rules still take effect.Hea
 
 Source: [azure-updates](https://azure.microsoft.com/updates?id=571821)

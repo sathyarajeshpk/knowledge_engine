@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-036
+slug: in-development-private-preview-azure-confidential-vms-on
+title: '[In development] Private Preview: Azure confidential VMs on 5th Gen AMD EPYC processors
+  (DCasv7 and ECasv7 series)'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581199
+announcement_url: https://azure.microsoft.com/updates?id=581199
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:8bd26d028bb070a6a1f9ae53985f9e657e11003ea167abd97b6a286d8c4097ee
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:0419a0177a7b44619071bf78514d3c0f64aa44f5d9524ad80f5f084dd635c651
+  discovered_at: '2026-11-22T13:41:17.820235+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:0419a0177a7b44619071bf78514d3c0f64aa44f5d9524ad80f5f084dd635c651
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:8bd26d028bb070a6a1f9ae53985f9e657e11003ea167abd97b6a286d8c4097ee
+  title_snapshot: '[In development] Private Preview: Azure confidential VMs on 5th Gen AMD
+    EPYC processors (DCasv7 and ECasv7 series)'
+  summary_snapshot: Azure's next-generation confidential VMs, the DCasv7, DCadsv7, DCalsv7,
+    DCaldsv7, ECasv7 and ECadsv7 series, are now in private preview. Built on 5th Gen AMD
+    EPYC processors with AMD SEV-SNP, they protect data while it's being processed by isolating
+    each
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

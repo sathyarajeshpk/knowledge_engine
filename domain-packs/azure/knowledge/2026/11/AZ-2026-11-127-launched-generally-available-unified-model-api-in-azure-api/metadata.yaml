@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-127
+slug: launched-generally-available-unified-model-api-in-azure-api
+title: '[Launched] Generally Available: Unified Model API in Azure API Management'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580036
+announcement_url: https://azure.microsoft.com/updates?id=580036
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:05075ee02f62948a5b4609ed7cbdad4c2db4ca138c186aa1924ecf240ce88365
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:9bd6440e17770ad491b4ed55dc3db55e75feb88e1370c310150bf02939822775
+  discovered_at: '2026-11-22T13:41:17.821477+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:9bd6440e17770ad491b4ed55dc3db55e75feb88e1370c310150bf02939822775
+tier: 1
+learning_priority: high
+category: ai-machine-learning
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:05075ee02f62948a5b4609ed7cbdad4c2db4ca138c186aa1924ecf240ce88365
+  title_snapshot: '[Launched] Generally Available: Unified Model API in Azure API Management'
+  summary_snapshot: Azure API Management now offers the Unified Model API, a standardized
+    way to connect applications to AI models from multiple providers without managing different
+    API interfaces and integration requirements.Building applications with multiple AI models
+    oft
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

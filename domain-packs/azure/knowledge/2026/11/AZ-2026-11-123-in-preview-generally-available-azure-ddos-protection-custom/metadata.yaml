@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-123
+slug: in-preview-generally-available-azure-ddos-protection-custom
+title: '[In preview] Generally Available: Azure DDoS Protection custom policy'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580852
+announcement_url: https://azure.microsoft.com/updates?id=580852
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:1c1e4d67ab06e6ac2c6f6d77df88e409dd898518c52e24c7e2b9d87aacbbcc6d
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:8f2b9eb8c0be9bcec6f74303cd64c656a7f6028a801abf360e253003aa4c30d8
+  discovered_at: '2026-11-22T13:41:17.820729+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:8f2b9eb8c0be9bcec6f74303cd64c656a7f6028a801abf360e253003aa4c30d8
+tier: 2
+learning_priority: low
+category: null
+tags:
+- ga
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:1c1e4d67ab06e6ac2c6f6d77df88e409dd898518c52e24c7e2b9d87aacbbcc6d
+  title_snapshot: '[In preview] Generally Available: Azure DDoS Protection custom policy'
+  summary_snapshot: Azure DDoS Protection custom policy is now generally available, and it’s
+    one of our most requested features. By default, machine-learning auto-tuning sets detection
+    thresholds for each protected resource, which works well for most workloads. But latency-s
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

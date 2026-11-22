@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-112
+slug: in-preview-pulic-preview-azure-elastic-san-next-generation
+title: '[In preview] Pulic Preview: Azure Elastic SAN Next Generation'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581634
+announcement_url: https://azure.microsoft.com/updates?id=581634
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:ea4187515c335e8f14094c9979763beb93f3dd5d042d0d0fb783cd78d1172136
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:806d469ddb55d09ba202958281fbfb7d8aa5b5ad37ecdc8c7de1671986e6804b
+  discovered_at: '2026-11-22T13:41:17.819236+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:806d469ddb55d09ba202958281fbfb7d8aa5b5ad37ecdc8c7de1671986e6804b
+tier: 2
+learning_priority: medium
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:ea4187515c335e8f14094c9979763beb93f3dd5d042d0d0fb783cd78d1172136
+  title_snapshot: '[In preview] Pulic Preview: Azure Elastic SAN Next Generation'
+  summary_snapshot: 'Azure Elastic SAN Next Generation is now in public preview. Elastic SAN
+    Next Generation keeps the core benefits customers value in Elastic SAN today: a single
+    SAN resource hierarchy to consolidate block storage workloads and dynamically share performance,'
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-148
+slug: launched-generally-available-azure-sql-updates-for-mid
+title: '[Launched] Generally Available: Azure SQL updates for mid-November 2026'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578471
+announcement_url: https://azure.microsoft.com/updates?id=578471
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:b8d41150ad37b002e7ceedb9d073895d79318c4c7be89c3550fec53a4fbdbcdb
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:c2ac0dae934009748aac08186b65088c1743749dbace2d1ed7ff79ffb10c40a7
+  discovered_at: '2026-11-22T13:41:17.823417+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:c2ac0dae934009748aac08186b65088c1743749dbace2d1ed7ff79ffb10c40a7
+tier: 1
+learning_priority: medium
+category: null
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:b8d41150ad37b002e7ceedb9d073895d79318c4c7be89c3550fec53a4fbdbcdb
+  title_snapshot: '[Launched] Generally Available: Azure SQL updates for mid-November 2026'
+  summary_snapshot: 'In mid-November 2026, the following updates and enhancements were made
+    to Azure SQL: Fuzzy string matching enables you to compare strings based on similarity
+    rather than relying only on exact matches. Using built-in functions, you can m'
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

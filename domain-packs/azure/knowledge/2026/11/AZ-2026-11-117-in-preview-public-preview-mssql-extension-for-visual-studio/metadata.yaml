@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-117
+slug: in-preview-public-preview-mssql-extension-for-visual-studio
+title: '[In preview] Public Preview: MSSQL extension for Visual Studio Code - local-to-cloud
+  deployment wizard'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579014
+announcement_url: https://azure.microsoft.com/updates?id=579014
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:328e819f8658cfd73ad1644faab9483cb47e22a0981c983bbbaf3b290769360f
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:88f2a63278329d7da0943a5fddcd6fb116314bc63c1affe64a5535560412526a
+  discovered_at: '2026-11-22T13:41:17.822432+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:88f2a63278329d7da0943a5fddcd6fb116314bc63c1affe64a5535560412526a
+tier: 2
+learning_priority: medium
+category: databases
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:328e819f8658cfd73ad1644faab9483cb47e22a0981c983bbbaf3b290769360f
+  title_snapshot: '[In preview] Public Preview: MSSQL extension for Visual Studio Code - local-to-cloud
+    deployment wizard'
+  summary_snapshot: The MSSQL extension now provides a guided local-to-cloud deployment experience
+    for Azure SQL Database. You can move from a local Azure SQL Database container to the
+    cloud directly from Visual Studio Code. The wizard supports schema-only or schema-and-data
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

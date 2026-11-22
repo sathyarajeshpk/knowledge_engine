@@ -1,0 +1,5 @@
+# [Launched] Generally Available: Azure HorizonDB Generic Log Analytics Integration
+
+Azure HorizonDB now supports integration with Azure Monitor diagnostic settings, enabling you to send database logs and diagnostic data to Azure Log Analytics. This provides a centralized way to query and analyze database activity, troubleshoot issues, an
+
+Source: [azure-updates](https://azure.microsoft.com/updates?id=579574)

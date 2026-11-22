@@ -1,0 +1,61 @@
+schema_version: 1
+id: MSF-2026-11-011
+slug: view-power-bi-files-in-onedrive-and-sharepoint
+title: View Power BI files in OneDrive and SharePoint
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/power-bi/collaborate-share/office-integration/service-sharepoint-viewer
+announcement_url: https://learn.microsoft.com/en-us/power-bi/collaborate-share/office-integration/service-sharepoint-viewer
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:e9b5d7339c39de99aa54e5ad9fb3b95767886d68fec93c0abd7eaa24fe786157
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:1f89a71851177bf622cd1389df64436f47c605da1d10dd791677fa0b69156ea8
+  discovered_at: '2026-11-22T13:41:22.021564+00:00'
+  source_role: primary
+  selector: h2[Reporting] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:1f89a71851177bf622cd1389df64436f47c605da1d10dd791677fa0b69156ea8
+tier: 1
+learning_priority: low
+category: power-bi
+tags:
+- ga
+- power-bi
+difficulty: intermediate
+workload: moderate
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:e9b5d7339c39de99aa54e5ad9fb3b95767886d68fec93c0abd7eaa24fe786157
+  title_snapshot: View Power BI files in OneDrive and SharePoint
+  summary_snapshot: Power BI integration with OneDrive and SharePoint (Generally Available)
+    View PBIX files in a browser and open, save, and share them from Desktop with OneDrive
+    and SharePoint. For more information, see View Power BI files in OneDrive and SharePoint
+    and Power BI Desktop OneDrive and SharePoint integration.
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

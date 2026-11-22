@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-193
+slug: announcing-azure-boost-observability-for-nvme-disks
+title: 'Announcing: Azure Boost observability for NVMe disks'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581227
+announcement_url: https://azure.microsoft.com/updates?id=581227
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-18
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:07efa5b7e802a07b0cfe18ad34b8170f01a39da65f2edddd685d7763c782bb54
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:77eb6407842b2c599f3b7743607ecbd78f66ee039947fde022b26da841e3973a
+  discovered_at: '2026-11-22T13:41:17.818864+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:77eb6407842b2c599f3b7743607ecbd78f66ee039947fde022b26da841e3973a
+tier: 2
+learning_priority: low
+category: compute
+tags: []
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:07efa5b7e802a07b0cfe18ad34b8170f01a39da65f2edddd685d7763c782bb54
+  title_snapshot: 'Announcing: Azure Boost observability for NVMe disks'
+  summary_snapshot: Azure Boost observability for NVMe disks is an open-source command-line
+    tool that you run inside compatible Azure VMs. Backed by Azure Boost, the tool provides
+    remote disk I/O and latency metrics and maps each disk inside your VM to the corresponding
+    disk
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

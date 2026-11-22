@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-186
+slug: in-preview-public-preview-azure-network-watcher-connection
+title: '[In preview] Public Preview: Azure Network Watcher – Connection analyzer'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578617
+announcement_url: https://azure.microsoft.com/updates?id=578617
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:6087431c7e0d5b05c7591201bb04c15d794708dff6cb910ee983e49c80fb2f88
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:fbd264ec146291c8c63dac7452e3981a17285b2c70b0407f8d98df484693224c
+  discovered_at: '2026-11-22T13:41:17.823267+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:fbd264ec146291c8c63dac7452e3981a17285b2c70b0407f8d98df484693224c
+tier: 2
+learning_priority: low
+category: networking
+tags:
+- preview
+difficulty: advanced
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:6087431c7e0d5b05c7591201bb04c15d794708dff6cb910ee983e49c80fb2f88
+  title_snapshot: '[In preview] Public Preview: Azure Network Watcher – Connection analyzer'
+  summary_snapshot: Connection analyzer for ExpressRoute Circuit introduces a faster, evidence-based
+    way to find where packet loss occurs on an ExpressRoute circuit. When customers see packet
+    loss between Azure and on-premises today, it is often hard to tell whether the prob
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

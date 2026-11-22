@@ -1,0 +1,5 @@
+# [Launched] Generally Available: Azure SQL updates for mid-November 2026
+
+In mid-November 2026, the following updates and enhancements were made to Azure SQL: Fuzzy string matching enables you to compare strings based on similarity rather than relying only on exact matches. Using built-in functions, you can m
+
+Source: [azure-updates](https://azure.microsoft.com/updates?id=578471)

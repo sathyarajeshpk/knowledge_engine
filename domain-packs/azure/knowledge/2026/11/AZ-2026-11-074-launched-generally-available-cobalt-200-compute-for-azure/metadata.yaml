@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-074
+slug: launched-generally-available-cobalt-200-compute-for-azure
+title: '[Launched] Generally Available: Cobalt 200 compute for Azure Database for PostgreSQL'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579585
+announcement_url: https://azure.microsoft.com/updates?id=579585
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:605a6730f7322411ae3719ef0ffa515eb5171846524647a5faba81f87d6cd789
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:46ab484af293b02aba335401102ee5c93264a8141e628b715928ba2afaf9cb42
+  discovered_at: '2026-11-22T13:41:17.818967+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:46ab484af293b02aba335401102ee5c93264a8141e628b715928ba2afaf9cb42
+tier: 1
+learning_priority: high
+category: databases
+tags:
+- ga
+difficulty: beginner
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:605a6730f7322411ae3719ef0ffa515eb5171846524647a5faba81f87d6cd789
+  title_snapshot: '[Launched] Generally Available: Cobalt 200 compute for Azure Database for
+    PostgreSQL'
+  summary_snapshot: Azure Database for PostgreSQL Flexible Server is announcing the general
+    availability of Cobalt 200 ARM-based compute. Cobalt 200 expands the Flexible Server compute
+    portfolio with Microsoft-designed ARM64-based compute, giving you an additional architectu
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

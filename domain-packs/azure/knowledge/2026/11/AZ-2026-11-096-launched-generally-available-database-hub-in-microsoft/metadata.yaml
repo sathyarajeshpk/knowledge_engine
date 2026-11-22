@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-096
+slug: launched-generally-available-database-hub-in-microsoft
+title: '[Launched] Generally Available: Database Hub in Microsoft Fabric'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579216
+announcement_url: https://azure.microsoft.com/updates?id=579216
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:bbefd43b0a4518eb81298d4cce9befe75fb795bd6582939017f3e2b0fd7db69c
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:688286f85ce8eac92cc8b640c711c73a2ecbb8c7dfa68c38d13e3f24e7da306e
+  discovered_at: '2026-11-22T13:41:17.822292+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:688286f85ce8eac92cc8b640c711c73a2ecbb8c7dfa68c38d13e3f24e7da306e
+tier: 1
+learning_priority: high
+category: databases
+tags:
+- cosmos-db
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:bbefd43b0a4518eb81298d4cce9befe75fb795bd6582939017f3e2b0fd7db69c
+  title_snapshot: '[Launched] Generally Available: Database Hub in Microsoft Fabric'
+  summary_snapshot: Database Hub in Microsoft Fabric is a unified experience for discovering,
+    managing, monitoring, and optimizing databases across SQL Server, Azure SQL, PostgreSQL,
+    Azure Cosmos DB, and Fabric SQL. By bringing AI-powered insights and agents into a single
+    co
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

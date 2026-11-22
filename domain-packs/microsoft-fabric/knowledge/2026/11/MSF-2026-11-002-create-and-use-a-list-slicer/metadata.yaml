@@ -11,7 +11,7 @@ published_date: null
 discovered_date: 2026-11-08
 date_confidence: inferred
 date_precision: day
-content_hash: sha256:23739310f4ea3440b650440ab8f5a0b82a30f45f817d9f631979d9569930c837
+content_hash: sha256:60dcb66ba7297378897d75290ad494cb93003aa7c2bad67567dfde9f648133af
 provenance:
   source_name: powerbi-whats-new
   source_representation: html
@@ -57,4 +57,16 @@ revisions:
     Use Show selected first in list and button slicers to pin active selections to the top.
     For more information, see Create and use a list slicer. ✔️
   run_id: run-2026-11-08T12-19-36Z
+- revision: 2
+  date: 2026-11-22
+  changed_fields:
+  - content_hash
+  summary: Source rewrote the summary
+  content_hash: sha256:60dcb66ba7297378897d75290ad494cb93003aa7c2bad67567dfde9f648133af
+  title_snapshot: Create and use a list slicer
+  summary_snapshot: List slicer with multi-line selection box and dropdown (Generally Available)
+    List slicers support formatted dropdowns, selection pills, and multi-line selection display.
+    Use Show selected first to keep active selections at the top. For more information, see
+    Create and use a list slicer.
+  run_id: run-2026-11-22T13-41-17Z
 generation: {}

@@ -1,0 +1,58 @@
+schema_version: 1
+id: MSF-2026-11-012
+slug: apps-page-updates
+title: Apps page updates
+source_name: powerbi-whats-new
+source_url: https://aka.ms/oa-nov26-new-apps-page
+announcement_url: https://aka.ms/oa-nov26-new-apps-page
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:1212c7472875ba6bdb353c4d6609689fa820c632ee3bdf2c4bef212a25a81ec4
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:43e05356f401e0d3175b89544501b870da598ab06cd06ec4c02c0b81c547aab1
+  discovered_at: '2026-11-22T13:41:22.022106+00:00'
+  source_role: primary
+  selector: h2[Reporting] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:43e05356f401e0d3175b89544501b870da598ab06cd06ec4c02c0b81c547aab1
+tier: 2
+learning_priority: low
+category: platform
+tags: []
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:1212c7472875ba6bdb353c4d6609689fa820c632ee3bdf2c4bef212a25a81ec4
+  title_snapshot: Apps page updates
+  summary_snapshot: Apps page updates (Coming soon) The updated Apps page adds Fabric Apps,
+    revised app names, sorting, and pivots, and is also available in Fabric. The experience
+    is rolling out progressively. For more information, see Apps page updates.
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-208
+slug: launched-generally-available-governance-policy-guidance-in
+title: '[Launched] Generally Available: Governance policy guidance in Foundry Canvas and VS
+  Code'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581463
+announcement_url: https://azure.microsoft.com/updates?id=581463
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-21
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:45fb4580daf0280e2cca0b59cf29b3c1d1fb7dda460550a61f0903196bdb6c6d
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:9a9ea28d8ff080569360d2b43a2d56865386d4fb194273e6ff71d53bc80bf74d
+  discovered_at: '2026-11-22T13:41:17.818012+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:9a9ea28d8ff080569360d2b43a2d56865386d4fb194273e6ff71d53bc80bf74d
+tier: 1
+learning_priority: low
+category: ai-machine-learning
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:45fb4580daf0280e2cca0b59cf29b3c1d1fb7dda460550a61f0903196bdb6c6d
+  title_snapshot: '[Launched] Generally Available: Governance policy guidance in Foundry Canvas
+    and VS Code'
+  summary_snapshot: Microsoft Foundry governance guidance is now available in Foundry Canvas
+    and the Foundry Toolkit for Visual Studio Code. As developers build agents, both experiences
+    surface relevant policies for agent types, models, toolboxes, and guardrails, with warnin
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

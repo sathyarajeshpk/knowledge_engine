@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-078
+slug: launched-generally-available-symmetric-keys-on-azure-key
+title: '[Launched] Generally Available: Symmetric keys on Azure Key Vault Premium'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579374
+announcement_url: https://azure.microsoft.com/updates?id=579374
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:11c2749c9bdf25ff6eb3079a8834fce2af4703c1076c015dd20ecd24064ecd7f
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:4e05534324f3d5961a157220ecf7fd1f6e77a0823cf0d01980cf4032cf7c5637
+  discovered_at: '2026-11-22T13:41:17.822041+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:4e05534324f3d5961a157220ecf7fd1f6e77a0823cf0d01980cf4032cf7c5637
+tier: 2
+learning_priority: low
+category: identity-security
+tags:
+- ga
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:11c2749c9bdf25ff6eb3079a8834fce2af4703c1076c015dd20ecd24064ecd7f
+  title_snapshot: '[Launched] Generally Available: Symmetric keys on Azure Key Vault Premium'
+  summary_snapshot: Building on the public preview introduced in July 2026, this release enables
+    customers and partners to use symmetric encryption capabilities with the oct-HSM key type
+    and the Advanced Encryption Standard (AES) algorithm directly within Azure Key Vault Pre
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-168
+slug: launched-generally-available-azure-documentdb-elasticity
+title: '[Launched] Generally Available: Azure DocumentDB elasticity—query from any node'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579354
+announcement_url: https://azure.microsoft.com/updates?id=579354
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:65f8bb623f70bce199ed37c02fd0dabac92fa9079c4521eecc341750aff961d5
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e107956ca2eba6cc3e9d62c263ff0d720ba8e9bfb02643f2a71987f4eeab842c
+  discovered_at: '2026-11-22T13:41:17.822152+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:e107956ca2eba6cc3e9d62c263ff0d720ba8e9bfb02643f2a71987f4eeab842c
+tier: 1
+learning_priority: low
+category: databases
+tags:
+- cosmos-db
+- ga
+difficulty: intermediate
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:65f8bb623f70bce199ed37c02fd0dabac92fa9079c4521eecc341750aff961d5
+  title_snapshot: '[Launched] Generally Available: Azure DocumentDB elasticity—query from
+    any node'
+  summary_snapshot: You can now send a query to any node in a multi-shard Azure DocumentDB
+    cluster. The node can handle the query locally or route it to the shard or shards that
+    contain the data. In effect, the nodes in a multi-shard cluster function as a router,
+    being fully
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,5 @@
+# [In preview] Generally Available: Customize backup retention from 1 to 35 days in Azure HorizonDB
+
+You can now configure backup retention for your Azure HorizonDB deployments from 1 to 35 days, giving you greater flexibility to align backup retention with your application and data protection requirements. Choose the retention period that best fits you
+
+Source: [azure-updates](https://azure.microsoft.com/updates?id=574163)

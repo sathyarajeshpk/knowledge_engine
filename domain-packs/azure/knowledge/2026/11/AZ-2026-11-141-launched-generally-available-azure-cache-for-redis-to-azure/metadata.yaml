@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-141
+slug: launched-generally-available-azure-cache-for-redis-to-azure
+title: '[Launched] Generally Available: Azure Cache for Redis to Azure Managed Redis migration
+  tooling'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577579
+announcement_url: https://azure.microsoft.com/updates?id=577579
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:e11eff999f8128b22e6da5186295e02dfd8d6aaaedb8bf96fed1cfb9617aaed3
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:b537c7d66320778ad66ff95976bfa20eaee615ba3f81929afd62b327015e939d
+  discovered_at: '2026-11-22T13:41:17.824172+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:b537c7d66320778ad66ff95976bfa20eaee615ba3f81929afd62b327015e939d
+tier: 1
+learning_priority: low
+category: databases
+tags:
+- ga
+difficulty: advanced
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:e11eff999f8128b22e6da5186295e02dfd8d6aaaedb8bf96fed1cfb9617aaed3
+  title_snapshot: '[Launched] Generally Available: Azure Cache for Redis to Azure Managed
+    Redis migration tooling'
+  summary_snapshot: The general availability of built-in DNS migration tooling simplifies
+    endpoint migration from Azure Cache for Redis Basic, Standard, and Premium tiers to Azure
+    Managed Redis. The tooling lets you redirect the existing cache hostname to an existing
+    Azure M
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

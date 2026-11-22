@@ -11,7 +11,7 @@
     "2026-08": 166,
     "2026-09": 20,
     "2026-10": 18,
-    "2026-11": 6
+    "2026-11": 29
   },
   "paths": {
     "MSF-2025-11-001": "2025/11/MSF-2025-11-001-cosmos-db-in-microsoft-fabric-ga",
@@ -373,6 +373,29 @@
     "MSF-2026-11-003": "2026/11/MSF-2026-11-003-identify-report-pages-that-have-a-mobile-layout",
     "MSF-2026-11-004": "2026/11/MSF-2026-11-004-gantt-visual",
     "MSF-2026-11-005": "2026/11/MSF-2026-11-005-embed-power-bi-content-in-microsoft-teams",
-    "MSF-2026-11-006": "2026/11/MSF-2026-11-006-power-bi-report-skill"
+    "MSF-2026-11-006": "2026/11/MSF-2026-11-006-power-bi-report-skill",
+    "MSF-2026-11-007": "2026/11/MSF-2026-11-007-microsoft-fabric-roadmap",
+    "MSF-2026-11-008": "2026/11/MSF-2026-11-008-publish-business-events-from-an-eventstream",
+    "MSF-2026-11-009": "2026/11/MSF-2026-11-009-embed-power-bi-content-in-sharepoint-online",
+    "MSF-2026-11-010": "2026/11/MSF-2026-11-010-org-app-multitasking",
+    "MSF-2026-11-011": "2026/11/MSF-2026-11-011-view-power-bi-files-in-onedrive-and-sharepoint",
+    "MSF-2026-11-012": "2026/11/MSF-2026-11-012-apps-page-updates",
+    "MSF-2026-11-013": "2026/11/MSF-2026-11-013-visual-style-presets",
+    "MSF-2026-11-014": "2026/11/MSF-2026-11-014-semantic-views",
+    "MSF-2026-11-015": "2026/11/MSF-2026-11-015-card-visuals",
+    "MSF-2026-11-016": "2026/11/MSF-2026-11-016-org-app-audience-conversion",
+    "MSF-2026-11-017": "2026/11/MSF-2026-11-017-install-the-power-bi-add-in-for-powerpoint",
+    "MSF-2026-11-018": "2026/11/MSF-2026-11-018-visual-action-buttons",
+    "MSF-2026-11-019": "2026/11/MSF-2026-11-019-create-deployment-rules",
+    "MSF-2026-11-020": "2026/11/MSF-2026-11-020-fabric-horizondb-preview",
+    "MSF-2026-11-021": "2026/11/MSF-2026-11-021-copilot-for-power-bi-apps",
+    "MSF-2026-11-022": "2026/11/MSF-2026-11-022-interact-with-a-report-in-editing-view",
+    "MSF-2026-11-023": "2026/11/MSF-2026-11-023-org-app-navigation-ordering",
+    "MSF-2026-11-024": "2026/11/MSF-2026-11-024-create-accessible-reports",
+    "MSF-2026-11-025": "2026/11/MSF-2026-11-025-create-custom-report-themes",
+    "MSF-2026-11-026": "2026/11/MSF-2026-11-026-get-started-with-azure-maps-in-power-bi",
+    "MSF-2026-11-027": "2026/11/MSF-2026-11-027-new-power-query-experience-limitations",
+    "MSF-2026-11-028": "2026/11/MSF-2026-11-028-copilot-in-power-bi-and-fabric",
+    "MSF-2026-11-029": "2026/11/MSF-2026-11-029-slicers-in-power-bi"
   }
 }

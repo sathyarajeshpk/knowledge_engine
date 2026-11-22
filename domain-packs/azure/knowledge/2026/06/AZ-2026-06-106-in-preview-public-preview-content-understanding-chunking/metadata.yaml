@@ -1,8 +1,8 @@
 schema_version: 1
 id: AZ-2026-06-106
 slug: in-preview-public-preview-content-understanding-chunking
-title: '[In preview] Public Preview: Content Understanding chunking and image verbalization
-  in Azure AI Search'
+title: '[Launched] Generally Available: Semantic chunking and image descriptions with Azure
+  Content Understanding in Foundry IQ'
 source_name: azure-updates
 source_url: https://azure.microsoft.com/updates?id=563661
 announcement_url: https://azure.microsoft.com/updates?id=563661
@@ -12,7 +12,7 @@ published_date: 2026-06-04
 discovered_date: 2026-08-01
 date_confidence: exact
 date_precision: day
-content_hash: sha256:f55fa3c77aa1ccf221fc69dacf57dbb0f8651844d324821b3222a5c74f12da25
+content_hash: sha256:b83698d68e390b3c3357572c46813f8ecb9f7f8bb8f7a6f59c9dced54f470acc
 provenance:
   source_name: azure-updates
   source_representation: rss
@@ -59,4 +59,17 @@ revisions:
     during indexing. Indexers can split documents into semantically meaningful chunks and
     generate t
   run_id: run-2026-08-01T21-26-58Z
+- revision: 2
+  date: 2026-11-22
+  changed_fields:
+  - content_hash
+  - title
+  summary: Source retitled and rewrote the summary
+  content_hash: sha256:b83698d68e390b3c3357572c46813f8ecb9f7f8bb8f7a6f59c9dced54f470acc
+  title_snapshot: '[Launched] Generally Available: Semantic chunking and image descriptions
+    with Azure Content Understanding in Foundry IQ'
+  summary_snapshot: Foundry IQ—formerly Azure AI Search—now offers generally available semantic
+    chunking and optional AI-generated image descriptions through the Azure Content Understanding
+    skill.The skill uses document structure to create chunks with Markdown and location m
+  run_id: run-2026-11-22T13-41-17Z
 generation: {}

@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-132
+slug: in-preview-public-preview-scale-expressroute-direct
+title: '[In preview] Public Preview: Scale ExpressRoute Direct connectivity with link groups'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580926
+announcement_url: https://azure.microsoft.com/updates?id=580926
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:9d5452711a68415d87fc7d6a9fec4b899bd76d497dfbe05b45e784eb7b262dc2
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:a33be2dfc2ebdb124fa4c65764854dd29707e56e9fe648e640e96b6c81d540f0
+  discovered_at: '2026-11-22T13:41:17.819980+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:a33be2dfc2ebdb124fa4c65764854dd29707e56e9fe648e640e96b6c81d540f0
+tier: 2
+learning_priority: low
+category: networking
+tags:
+- preview
+difficulty: advanced
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:9d5452711a68415d87fc7d6a9fec4b899bd76d497dfbe05b45e784eb7b262dc2
+  title_snapshot: '[In preview] Public Preview: Scale ExpressRoute Direct connectivity with
+    link groups'
+  summary_snapshot: Azure ExpressRoute is introducing link groups for ExpressRoute Direct,
+    enabling high-throughput workloads to scale network connectivity while reducing operational
+    complexity. Instead of managing multiple independent ExpressRoute connections, you can
+    aggre
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

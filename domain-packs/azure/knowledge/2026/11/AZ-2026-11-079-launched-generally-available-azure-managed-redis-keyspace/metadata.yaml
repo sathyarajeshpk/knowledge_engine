@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-079
+slug: launched-generally-available-azure-managed-redis-keyspace
+title: '[Launched] Generally Available: Azure Managed Redis keyspace notifications'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577558
+announcement_url: https://azure.microsoft.com/updates?id=577558
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:2f06c0a2e9f8db3a7492c2f5bb8ab98f2abe7bd1df5db810efadecc32dafc647
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:4ebec599a7303b1f26038fe081975c812005f7c8fa2593f34eeff7cc2d9f2774
+  discovered_at: '2026-11-22T13:41:17.824244+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:4ebec599a7303b1f26038fe081975c812005f7c8fa2593f34eeff7cc2d9f2774
+tier: 1
+learning_priority: low
+category: databases
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:2f06c0a2e9f8db3a7492c2f5bb8ab98f2abe7bd1df5db810efadecc32dafc647
+  title_snapshot: '[Launched] Generally Available: Azure Managed Redis keyspace notifications'
+  summary_snapshot: Keyspace notifications are now generally available for Azure Managed Redis,
+    enabling your applications to receive events through pub/sub when data in your cache changes.
+    You can configure the event types that matter to your application and subscribe to no
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

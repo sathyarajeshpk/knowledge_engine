@@ -395,6 +395,18 @@
       "confidence": "medium",
       "reason": "identity rests on normalised-title-hash, which does not survive rewording; no announcement URL could be resolved",
       "lifecycle": "queued"
+    },
+    "sha256:f855d86580b3e74d36bad00e5c4402c02fd74cd91c2de41c8f8cc8721a7610d3": {
+      "identity_key": "sha256:f855d86580b3e74d36bad00e5c4402c02fd74cd91c2de41c8f8cc8721a7610d3",
+      "title": "An upcoming Desktop experience lets you build interactive Fabric apps from a semantic model with AI-assisted authoring, direct text editing, a Design pane, and local preview.",
+      "summary": "Power BI Desktop for Apps (Preview) ✔️",
+      "source_name": "powerbi-whats-new",
+      "source_url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new",
+      "announcement_url": null,
+      "first_discovered_date": "2026-11-22",
+      "confidence": "medium",
+      "reason": "identity rests on normalised-title-hash, which does not survive rewording; no announcement URL could be resolved",
+      "lifecycle": "queued"
     }
   }
 }

@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-125
+slug: in-preview-limited-preview-ai-model-management-in-azure
+title: '[In preview] Limited Preview: AI model management in Azure HorizonDB'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=563097
+announcement_url: https://azure.microsoft.com/updates?id=563097
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:2ec3d83261c3684e6d9e0034b6c48b82e9075e452b143e3dda3621b06bbe2e14
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:950d3db2175b8496a957b4d099e2e42f15bf6d044c54af07d921f05b8703fc89
+  discovered_at: '2026-11-22T13:41:17.819121+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:950d3db2175b8496a957b4d099e2e42f15bf6d044c54af07d921f05b8703fc89
+tier: 2
+learning_priority: low
+category: ai-machine-learning
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:2ec3d83261c3684e6d9e0034b6c48b82e9075e452b143e3dda3621b06bbe2e14
+  title_snapshot: '[In preview] Limited Preview: AI model management in Azure HorizonDB'
+  summary_snapshot: AI model management in Azure HorizonDB is now in limited preview, designed
+    to simplify how you bring AI into your database. With just a single step, you can provision
+    fully managed AI models for embeddings, semantic ranking, and generation through Microso
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

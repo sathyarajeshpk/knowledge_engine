@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-040
+slug: launched-generally-available-azure-cosmos-db-full-text
+title: '[Launched] Generally Available: Azure Cosmos DB full-text search BM25 score projection'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577531
+announcement_url: https://azure.microsoft.com/updates?id=577531
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:7b3ee96c1f99d7ad013fe473fa3f2363a86402af0025814a72ba43db9a264a0b
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:168f3715d91b79fd84671b7bf75c383e078b7e0243be242803aaf0876946e778
+  discovered_at: '2026-11-22T13:41:17.824315+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:168f3715d91b79fd84671b7bf75c383e078b7e0243be242803aaf0876946e778
+tier: 1
+learning_priority: high
+category: databases
+tags:
+- cosmos-db
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:7b3ee96c1f99d7ad013fe473fa3f2363a86402af0025814a72ba43db9a264a0b
+  title_snapshot: '[Launched] Generally Available: Azure Cosmos DB full-text search BM25 score
+    projection'
+  summary_snapshot: Azure Cosmos DB full-text search now includes BM25 score projection, giving
+    you clear visibility into why results appear in the order they do. Your app can now access
+    the relevance score for each result directly, making search ranking more transparent.Thi
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

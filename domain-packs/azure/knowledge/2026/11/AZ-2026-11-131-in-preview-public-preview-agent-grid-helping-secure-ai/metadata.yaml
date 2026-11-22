@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-131
+slug: in-preview-public-preview-agent-grid-helping-secure-ai
+title: '[In preview] Public Preview: Agent Grid helping secure AI agent communications'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580684
+announcement_url: https://azure.microsoft.com/updates?id=580684
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:1dff8791ec9b6b4d964b62537d83b4e174aa68ca8fe642e08b754651fa1d2fc3
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:a2bc5591048515b0f8ac5c9c215eb2dec0536b39a07fd3a049608298002d617f
+  discovered_at: '2026-11-22T13:41:17.819817+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:a2bc5591048515b0f8ac5c9c215eb2dec0536b39a07fd3a049608298002d617f
+tier: 2
+learning_priority: high
+category: ai-machine-learning
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:1dff8791ec9b6b4d964b62537d83b4e174aa68ca8fe642e08b754651fa1d2fc3
+  title_snapshot: '[In preview] Public Preview: Agent Grid helping secure AI agent communications'
+  summary_snapshot: Agent Grid is now in public preview, bringing identity-based Zero Trust
+    network security to AI agents on supported Azure environments. Security teams can govern
+    communications among agents, models, tools, and external services through centrally managed
+    po
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

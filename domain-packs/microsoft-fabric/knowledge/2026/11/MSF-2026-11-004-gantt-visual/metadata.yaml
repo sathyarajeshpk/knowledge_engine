@@ -11,7 +11,7 @@ published_date: null
 discovered_date: 2026-11-08
 date_confidence: inferred
 date_precision: day
-content_hash: sha256:0474f6d3452fed118a7c3c007f7bb42f336d19c0ff52f7c39e84ce5d6a3758c3
+content_hash: sha256:ad75c3ac9f1717cc8a66910ccbc693bd04f1748bf8dd14ee6b229af1bbaa53b2
 provenance:
   source_name: powerbi-whats-new
   source_representation: html
@@ -57,4 +57,15 @@ revisions:
     columns, and a zoom axis; enable the visual under Preview features in Desktop and restart
     Desktop to try it. For more information, see Gantt visual. ✔️
   run_id: run-2026-11-08T12-19-36Z
+- revision: 2
+  date: 2026-11-22
+  changed_fields:
+  - content_hash
+  summary: Source rewrote the summary
+  content_hash: sha256:ad75c3ac9f1717cc8a66910ccbc693bd04f1748bf8dd14ee6b229af1bbaa53b2
+  title_snapshot: Gantt visual
+  summary_snapshot: Gantt chart updates (Preview) Format column totals and row data labels
+    in Gantt charts. Updates also address progress-bar formatting and keyboard navigation
+    and provide wider default columns. For more information, see Gantt visual. ✔️
+  run_id: run-2026-11-22T13-41-17Z
 generation: {}

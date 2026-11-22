@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-094
+slug: launched-generally-available-azure-sql-managed-instance
+title: '[Launched] Generally Available: Azure SQL Managed Instance updates for mid-November
+  2026'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578465
+announcement_url: https://azure.microsoft.com/updates?id=578465
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:b2618736f954676a84bf503597db4bc693b98d8b9d6d2ed2324ebd135c1eb4db
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:6586b1ada2760c72eba8b2468f89e3d8d271877e4872e30b3d0cd666f215f794
+  discovered_at: '2026-11-22T13:41:17.823454+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:6586b1ada2760c72eba8b2468f89e3d8d271877e4872e30b3d0cd666f215f794
+tier: 1
+learning_priority: medium
+category: databases
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:b2618736f954676a84bf503597db4bc693b98d8b9d6d2ed2324ebd135c1eb4db
+  title_snapshot: '[Launched] Generally Available: Azure SQL Managed Instance updates for
+    mid-November 2026'
+  summary_snapshot: 'In mid-November 2026, the following updates and enhancements were made
+    to Azure SQL Managed Instance: Boost transaction throughput in Next-gen General Purpose
+    Azure SQL Managed Instance with increased log rates of up to 220 MiB/s and higher pe'
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

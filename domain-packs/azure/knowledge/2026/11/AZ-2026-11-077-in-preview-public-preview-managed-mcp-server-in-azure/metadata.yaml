@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-077
+slug: in-preview-public-preview-managed-mcp-server-in-azure
+title: '[In preview] Public Preview: Managed MCP Server in Azure Cosmos DB'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578434
+announcement_url: https://azure.microsoft.com/updates?id=578434
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:055a7badf0b4f49e9f33ebb897c611f84d1c18dfb01b030f9287239087c8c3d0
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:4a08dfe82f5c3051c4e2f5c698889cbd52697ee53d45ad74ca0112ee2bb10bb3
+  discovered_at: '2026-11-22T13:41:17.823575+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:4a08dfe82f5c3051c4e2f5c698889cbd52697ee53d45ad74ca0112ee2bb10bb3
+tier: 2
+learning_priority: high
+category: databases
+tags:
+- cosmos-db
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:055a7badf0b4f49e9f33ebb897c611f84d1c18dfb01b030f9287239087c8c3d0
+  title_snapshot: '[In preview] Public Preview: Managed MCP Server in Azure Cosmos DB'
+  summary_snapshot: We’re announcing the preview of the Azure Cosmos DB hosted MCP experience,
+    enabling enterprise AI agents to securely connect to business data through a standard,
+    managed MCP endpoint. Agents can discover schemas, retrieve documents, and use full-text,
+    vec
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

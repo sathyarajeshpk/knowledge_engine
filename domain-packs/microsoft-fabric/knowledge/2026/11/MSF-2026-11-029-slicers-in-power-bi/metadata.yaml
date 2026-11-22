@@ -1,0 +1,60 @@
+schema_version: 1
+id: MSF-2026-11-029
+slug: slicers-in-power-bi
+title: Slicers in Power BI
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicer-visual
+announcement_url: https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicer-visual
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:0dbd5b91483212edcd59268dedabbb148ca491a2e42652c438521da8497d7fe4
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:ffcdcb202bff57fd4bbad417f8871d80c9a98bb5f74619fd754882f09d37b9ae
+  discovered_at: '2026-11-22T13:41:22.021827+00:00'
+  source_role: primary
+  selector: h2[Reporting] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:ffcdcb202bff57fd4bbad417f8871d80c9a98bb5f74619fd754882f09d37b9ae
+tier: 1
+learning_priority: low
+category: power-bi
+tags:
+- ga
+- power-bi
+difficulty: intermediate
+workload: moderate
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:0dbd5b91483212edcd59268dedabbb148ca491a2e42652c438521da8497d7fe4
+  title_snapshot: Slicers in Power BI
+  summary_snapshot: Date picker as the default date slicer mode (Generally Available) Date
+    columns added to a slicer now default to Date picker mode. You can still choose another
+    slicer style in the Format pane. For more information, see Slicers in Power BI.
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-192
+slug: in-preview-public-preview-immutable-snapshots-for-azure
+title: '[In preview] Public Preview: Immutable snapshots for Azure Disk Storage'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581503
+announcement_url: https://azure.microsoft.com/updates?id=581503
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-18
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:926a1c0d2bc35081d76b61d9ceee80e6617d2e40eb664317a3072f68a5bfd939
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:281a1fc42a0dc813b0d8297579e4b269df94def1fb6aa4b2f4a34bf1f41d6de2
+  discovered_at: '2026-11-22T13:41:17.818831+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:281a1fc42a0dc813b0d8297579e4b269df94def1fb6aa4b2f4a34bf1f41d6de2
+tier: 2
+learning_priority: medium
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:926a1c0d2bc35081d76b61d9ceee80e6617d2e40eb664317a3072f68a5bfd939
+  title_snapshot: '[In preview] Public Preview: Immutable snapshots for Azure Disk Storage'
+  summary_snapshot: Immutable snapshots for Azure Disk Storage are now available in public
+    preview. You can now apply an immutability policy to snapshots of any Azure disk type
+    to prevent deletion for up to 90 days. While the policy is active, no one can delete the
+    snapshot,
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

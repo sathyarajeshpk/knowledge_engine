@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-089
+slug: launched-generally-available-intel-and-amd-v5-diskless-tier
+title: '[Launched] Generally Available: Intel and AMD v5 diskless tier for Azure Database
+  for PostgreSQL'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579595
+announcement_url: https://azure.microsoft.com/updates?id=579595
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:8cf070d945ccf802c714be991587f115db3cf719ecaa1e63a664dc1160bafaf5
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:5945f9e1e042f60cbaee5fdb6a954a74b5e8cb9a4a545a028ded3c1ced0cf8b8
+  discovered_at: '2026-11-22T13:41:17.818935+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:5945f9e1e042f60cbaee5fdb6a954a74b5e8cb9a4a545a028ded3c1ced0cf8b8
+tier: 1
+learning_priority: high
+category: databases
+tags:
+- ga
+difficulty: beginner
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:8cf070d945ccf802c714be991587f115db3cf719ecaa1e63a664dc1160bafaf5
+  title_snapshot: '[Launched] Generally Available: Intel and AMD v5 diskless tier for Azure
+    Database for PostgreSQL'
+  summary_snapshot: Azure Database for PostgreSQL Flexible Server is announcing the general
+    availability of Intel and AMD V5 diskless compute. These new options expand the v5 compute
+    portfolio with General Purpose and Memory Optimized SKUs that do not include local temporary
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-100
+slug: in-preview-public-preview-azure-files-nfs-shares-on-hdd
+title: '[In preview] Public Preview: Azure Files NFS shares on HDD'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579369
+announcement_url: https://azure.microsoft.com/updates?id=579369
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:7bbd3839713cd4e90541dadcd065d73739c6b0e6539ab36263c018e5eccdcde2
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:6d8ce3429b32e82d459ce66fcff11d4630cc4c5f329e8af60caefc1a6288d49d
+  discovered_at: '2026-11-22T13:41:17.822073+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:6d8ce3429b32e82d459ce66fcff11d4630cc4c5f329e8af60caefc1a6288d49d
+tier: 2
+learning_priority: low
+category: storage
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:7bbd3839713cd4e90541dadcd065d73739c6b0e6539ab36263c018e5eccdcde2
+  title_snapshot: '[In preview] Public Preview: Azure Files NFS shares on HDD'
+  summary_snapshot: Azure Files now supports NFS shares on HDD in public preview, expanding
+    beyond the existing SSD offering with a cost-effective, fully managed option for Linux
+    workloads such as general-purpose applications, shared datasets, and backups where cost
+    efficien
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-038
+slug: launched-generally-available-zone-redundant-next-gen-gp
+title: '[Launched] Generally Available: Zone-redundant Next-gen GP tier in Azure SQL Managed
+  Instance'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578033
+announcement_url: https://azure.microsoft.com/updates?id=578033
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:6a17a806c4571f2a8e7bfe2adcfdb1c6f27ee4b75c5cc570aeb5adf5e81cc9cc
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:0b1b2caeeefe1d7c98e2c968278f027d7c676a4dbfc9c55eac0e36992b637402
+  discovered_at: '2026-11-22T13:41:17.823979+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:0b1b2caeeefe1d7c98e2c968278f027d7c676a4dbfc9c55eac0e36992b637402
+tier: 1
+learning_priority: medium
+category: databases
+tags:
+- ga
+- regional-availability
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:6a17a806c4571f2a8e7bfe2adcfdb1c6f27ee4b75c5cc570aeb5adf5e81cc9cc
+  title_snapshot: '[Launched] Generally Available: Zone-redundant Next-gen GP tier in Azure
+    SQL Managed Instance'
+  summary_snapshot: Zone redundancy for the Next-gen General Purpose service tier helps improve
+    the resiliency of Azure SQL Managed Instance by distributing critical service components
+    across availability zones. This update helps you protect applications against zonal failur
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

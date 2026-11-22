@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-116
+slug: in-preview-public-preview-pod-snapshot-cluster-extension
+title: '[In preview] Public Preview: Pod snapshot cluster extension'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580921
+announcement_url: https://azure.microsoft.com/updates?id=580921
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:255de44ccf23a773382b3654abde1c44debbdea1a5126f79f05284362d345d52
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:87b4ce7099a39853e2ac30d8d2ff2857ea1be96f1c3bfe5468f27c9a5b47f0e4
+  discovered_at: '2026-11-22T13:41:17.820660+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:87b4ce7099a39853e2ac30d8d2ff2857ea1be96f1c3bfe5468f27c9a5b47f0e4
+tier: 2
+learning_priority: medium
+category: ai-machine-learning
+tags:
+- preview
+difficulty: intermediate
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:255de44ccf23a773382b3654abde1c44debbdea1a5126f79f05284362d345d52
+  title_snapshot: '[In preview] Public Preview: Pod snapshot cluster extension'
+  summary_snapshot: Restarting a sandboxed workload means losing in-memory state and repeating
+    costly initialization. AI environments must reload models and rebuild runtime context;
+    other sandboxed applications must repeat Java Virtual Machine (JVM) warmup or repopulate
+    cach
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

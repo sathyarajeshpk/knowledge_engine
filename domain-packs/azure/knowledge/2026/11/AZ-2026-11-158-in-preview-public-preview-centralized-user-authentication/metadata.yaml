@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-158
+slug: in-preview-public-preview-centralized-user-authentication
+title: '[In preview] Public Preview: Centralized user authentication + JWT validation for
+  Azure Application Gateway'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580418
+announcement_url: https://azure.microsoft.com/updates?id=580418
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:01830c2fbaa243f23fa2aa26090fc89b918b22951b4cdded51701af50d7d963f
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:ce93432d6e1fa43fed73bf16e62df528c8cb3be899db19d3ebb7dd52be54a01f
+  discovered_at: '2026-11-22T13:41:17.821180+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:ce93432d6e1fa43fed73bf16e62df528c8cb3be899db19d3ebb7dd52be54a01f
+tier: 2
+learning_priority: high
+category: networking
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:01830c2fbaa243f23fa2aa26090fc89b918b22951b4cdded51701af50d7d963f
+  title_snapshot: '[In preview] Public Preview: Centralized user authentication + JWT validation
+    for Azure Application Gateway'
+  summary_snapshot: Announcing the public preview of centralized user authentication for Azure
+    Application Gateway, along with an updated JWT validation experience. User authentication
+    enables Application Gateway to sign users in with OpenID Connect before traffic reaches
+    a
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

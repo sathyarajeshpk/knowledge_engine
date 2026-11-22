@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-097
+slug: launched-generally-available-discover-data-guardian-from
+title: '[Launched] Generally Available: Discover Data Guardian from Sovereign Control Panel'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581226
+announcement_url: https://azure.microsoft.com/updates?id=581226
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:64721f2feaf7d94f856e780eff3562cfa66b66b12a53791213ee0ca3343cff9d
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:68bf898ce675cf81a5a3ce1b63d227d499e0ba6e42868f463803ceb844b5f1df
+  discovered_at: '2026-11-22T13:41:17.820143+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:68bf898ce675cf81a5a3ce1b63d227d499e0ba6e42868f463803ceb844b5f1df
+tier: 2
+learning_priority: low
+category: null
+tags:
+- ga
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:64721f2feaf7d94f856e780eff3562cfa66b66b12a53791213ee0ca3343cff9d
+  title_snapshot: '[Launched] Generally Available: Discover Data Guardian from Sovereign Control
+    Panel'
+  summary_snapshot: Customers can now discover Data Guardian directly from the Sovereign Control
+    Panel, now in Public Preview. Data Guardian provides enhanced operational oversight of
+    qualifying remote access by Microsoft engineers to in-scope production systems in the
+    EU da
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

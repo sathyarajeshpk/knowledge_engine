@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-179
+slug: launched-generally-available-improved-apache-age-graph
+title: '[Launched] Generally Available: Improved Apache AGE graph query and ingestion performance
+  on Azure HorizonDB'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579660
+announcement_url: https://azure.microsoft.com/updates?id=579660
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:94aec90ba807916691e2ee73403ce68fac1effcc2c7735f038970c55392ae10f
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:ee8cd6ea02f2a54821223ad56e054a6ff995558ff0324a71140b2d806def93b4
+  discovered_at: '2026-11-22T13:41:17.821702+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:ee8cd6ea02f2a54821223ad56e054a6ff995558ff0324a71140b2d806def93b4
+tier: 1
+learning_priority: low
+category: databases
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:94aec90ba807916691e2ee73403ce68fac1effcc2c7735f038970c55392ae10f
+  title_snapshot: '[Launched] Generally Available: Improved Apache AGE graph query and ingestion
+    performance on Azure HorizonDB'
+  summary_snapshot: Azure HorizonDB introduces substantial Apache AGE performance improvements
+    for querying and building knowledge graphs. Enhanced query planning and optimized graph
+    joins accelerate eligible read queries, while faster duplicate detection and improved
+    memory
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

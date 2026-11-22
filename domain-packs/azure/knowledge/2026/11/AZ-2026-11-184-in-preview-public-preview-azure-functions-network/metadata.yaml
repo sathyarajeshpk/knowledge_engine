@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-184
+slug: in-preview-public-preview-azure-functions-network
+title: '[In preview] Public Preview: Azure Functions Network Troubleshooter v2'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578980
+announcement_url: https://azure.microsoft.com/updates?id=578980
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:7c367705d1333a7d6edc0008573922aef1425eba6e1f32dfdde2d3b4e861a15c
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:f8e76f3aa114566c32eb28a8d63c69098a4e7fa8f44b9cdb097750cab6f1dc77
+  discovered_at: '2026-11-22T13:41:17.822596+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:f8e76f3aa114566c32eb28a8d63c69098a4e7fa8f44b9cdb097750cab6f1dc77
+tier: 2
+learning_priority: medium
+category: compute
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:7c367705d1333a7d6edc0008573922aef1425eba6e1f32dfdde2d3b4e861a15c
+  title_snapshot: '[In preview] Public Preview: Azure Functions Network Troubleshooter v2'
+  summary_snapshot: Azure Functions Network Troubleshooter v2 is now in Public Preview. Network
+    Troubleshooter v2 gives customers a top-down view of Function App dependencies across
+    Storage, Service Bus, and Azure Files. For each supported dependency, customers can inspect
+    c
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

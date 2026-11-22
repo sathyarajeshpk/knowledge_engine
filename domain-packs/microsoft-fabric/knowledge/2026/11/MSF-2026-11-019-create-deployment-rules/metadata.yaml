@@ -1,0 +1,63 @@
+schema_version: 1
+id: MSF-2026-11-019
+slug: create-deployment-rules
+title: Create deployment rules
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/create-rules?tabs=new-ui
+announcement_url: https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/create-rules?tabs=new-ui
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:7f609b59f176f19442bc16b5b1000119ff9336dadfd03e11fa4a0ac2aa3cc545
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:6ff6a7a6a66de783e977853bb85b8634b05162e80703ffa3547977b1284622bf
+  discovered_at: '2026-11-22T13:41:22.022239+00:00'
+  source_role: primary
+  selector: h2[Modeling] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:6ff6a7a6a66de783e977853bb85b8634b05162e80703ffa3547977b1284622bf
+tier: 2
+learning_priority: high
+category: data-factory
+tags:
+- direct-lake
+- onelake
+- pipeline
+- preview
+difficulty: intermediate
+workload: moderate
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:7f609b59f176f19442bc16b5b1000119ff9336dadfd03e11fa4a0ac2aa3cc545
+  title_snapshot: Create deployment rules
+  summary_snapshot: M parameter support for Direct Lake on OneLake models (Preview) Use M
+    parameters and deployment-pipeline parameter rules to point development, test, and production
+    stages at different OneLake sources without manually rewriting source expressions. For
+    more information, see Create deployment rules. ✔️
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

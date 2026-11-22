@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-157
+slug: announcing-production-touch-ledger-ptl-assessment-report
+title: 'Announcing: Production Touch Ledger (PTL) Assessment Report'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581221
+announcement_url: https://azure.microsoft.com/updates?id=581221
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:1f5934ac8c9373ecdee632ae29c71e725ffaa4091507dbb41479bb0f88c24fe7
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:ce277a6a7c664d9d0351f76e0d2201739e7d20f386c8723811c4fa9562e644dc
+  discovered_at: '2026-11-22T13:41:17.820174+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:ce277a6a7c664d9d0351f76e0d2201739e7d20f386c8723811c4fa9562e644dc
+tier: 1
+learning_priority: low
+category: null
+tags: []
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:1f5934ac8c9373ecdee632ae29c71e725ffaa4091507dbb41479bb0f88c24fe7
+  title_snapshot: 'Announcing: Production Touch Ledger (PTL) Assessment Report'
+  summary_snapshot: The Production Touch Ledger (PTL) Assessment Report is now available.
+    Capgemini, an independent third party, has validated the design of PTL for its ability
+    to preserve the completeness, tamper-evidence, and non-repudiation of production-access
+    records. T
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

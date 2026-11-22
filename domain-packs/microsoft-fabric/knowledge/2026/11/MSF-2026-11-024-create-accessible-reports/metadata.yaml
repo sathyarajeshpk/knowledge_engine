@@ -1,0 +1,59 @@
+schema_version: 1
+id: MSF-2026-11-024
+slug: create-accessible-reports
+title: Create accessible reports
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-creating-reports
+announcement_url: https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-creating-reports
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:f5c5373f77d2fdab0d0328bddd5b55185f68823ba1a02c1bb883a5b60f29738b
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:bc3442ceff5149e1daa775315958bbfa2ff01c614dd1ddb4f390451fb984ea72
+  discovered_at: '2026-11-22T13:41:22.021861+00:00'
+  source_role: primary
+  selector: h2[Reporting] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:bc3442ceff5149e1daa775315958bbfa2ff01c614dd1ddb4f390451fb984ea72
+tier: 1
+learning_priority: low
+category: power-bi
+tags:
+- ga
+difficulty: intermediate
+workload: moderate
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:f5c5373f77d2fdab0d0328bddd5b55185f68823ba1a02c1bb883a5b60f29738b
+  title_snapshot: Create accessible reports
+  summary_snapshot: Conditional-formatting icons in high-contrast mode (Generally Available)
+    Conditional-formatting icons adjust to high-contrast mode so you can distinguish them
+    more easily. For more information, see Create accessible reports.
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-055
+slug: in-preview-public-preview-mssql-extension-for-visual-studio
+title: '[In preview] Public Preview: MSSQL extension for Visual Studio Code- Azure SQL Database
+  container provisioning'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579009
+announcement_url: https://azure.microsoft.com/updates?id=579009
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:4f3b459a48299af9193053b6ed7b6897e10ebe4f0e77c93c571fa38376729b45
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:2e43313172e8f20bdd5182402a57b34263d07da8e957812b3be6cfc895b960ff
+  discovered_at: '2026-11-22T13:41:17.822464+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:2e43313172e8f20bdd5182402a57b34263d07da8e957812b3be6cfc895b960ff
+tier: 2
+learning_priority: medium
+category: databases
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:4f3b459a48299af9193053b6ed7b6897e10ebe4f0e77c93c571fa38376729b45
+  title_snapshot: '[In preview] Public Preview: MSSQL extension for Visual Studio Code- Azure
+    SQL Database container provisioning'
+  summary_snapshot: The MSSQL extension now supports the Azure SQL Database container, making
+    it easy to create and manage a cloud-aligned local database environment directly in Visual
+    Studio Code. With automatic runtime detection across Docker, WSL, Apple containers, Podman
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

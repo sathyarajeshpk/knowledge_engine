@@ -1,0 +1,63 @@
+schema_version: 1
+id: AZ-2026-11-122
+slug: in-preview-public-preview-bring-your-own-image-and-cosmos
+title: '[In preview] Public Preview: Bring-your-own image and Cosmos DB MCP server in Azure
+  Connector Namespace hosted MCP​'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579435
+announcement_url: https://azure.microsoft.com/updates?id=579435
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:0f304e24cc0200e5cc74d42e536194df675e2ff86592c5a640eb5fe4670fae7a
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:8f1dce65d82591053c6957a4355232305efaaf947e162f21a41cacf863388ae8
+  discovered_at: '2026-11-22T13:41:17.821978+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:8f1dce65d82591053c6957a4355232305efaaf947e162f21a41cacf863388ae8
+tier: 2
+learning_priority: high
+category: databases
+tags:
+- cosmos-db
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:0f304e24cc0200e5cc74d42e536194df675e2ff86592c5a640eb5fe4670fae7a
+  title_snapshot: '[In preview] Public Preview: Bring-your-own image and Cosmos DB MCP server
+    in Azure Connector Namespace hosted MCP​'
+  summary_snapshot: Azure Connector Namespace’s hosted MCP server capability gives AI agents
+    access to tools without requiring developers to build and operate a separate hosting stack.
+    The platform provisions and manages the hosting infrastructure and provides Microsoft
+    Entr
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

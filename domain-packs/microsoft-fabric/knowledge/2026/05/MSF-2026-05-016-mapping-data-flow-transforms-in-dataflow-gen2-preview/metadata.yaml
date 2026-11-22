@@ -1,17 +1,17 @@
 schema_version: 1
 id: MSF-2026-05-016
 slug: mapping-data-flow-transforms-in-dataflow-gen2-preview
-title: Mapping data flow transforms in Dataflow Gen2 (Preview)
+title: Mapping data flow transforms in Dataflow Gen2
 source_name: fabric-whats-new-markdown
 source_url: https://learn.microsoft.com/en-us/fabric/data-factory/dataflow-gen2-mapping-data-flows-transforms
 announcement_url: https://learn.microsoft.com/en-us/fabric/data-factory/dataflow-gen2-mapping-data-flows-transforms
 identity_confidence: high
 source_authority: official-microsoft
-published_date: null
+published_date: 2026-11-01
 discovered_date: 2026-08-01
-date_confidence: inferred
-date_precision: day
-content_hash: sha256:7e6ca47b95dd16741985d9498c8d3c8cffae7cc02e6794032cf5bef85cb4c6d0
+date_confidence: exact
+date_precision: month
+content_hash: sha256:65b1709f27bde5609b9be26e46c5a5ca8d42294002938b7e1ef88370d9851726
 provenance:
   source_name: fabric-whats-new-markdown
   source_representation: markdown
@@ -240,4 +240,22 @@ revisions:
     with Spark compute and migration of mapping data flows to Fabric. For pricing details,
     see Dataflow Gen2 pricing.
   run_id: run-2026-08-08T06-51-09Z
+- revision: 14
+  date: 2026-11-22
+  changed_fields:
+  - content_hash
+  - date_confidence
+  - date_precision
+  - published_date
+  - title
+  summary: Source retitled and rewrote the summary
+  content_hash: sha256:65b1709f27bde5609b9be26e46c5a5ca8d42294002938b7e1ef88370d9851726
+  title_snapshot: Mapping data flow transforms in Dataflow Gen2
+  summary_snapshot: Mapping Data Flow transforms in Dataflow Gen2 (Generally Available) Mapping
+    data flow transforms in Dataflow Gen2 and the built-in Mapping Data Flow migration experience
+    are generally available. Author, execute, and monitor Spark-based transformations in Fabric,
+    or upgrade eligible Azure Data Factory and Azure Synapse Analytics pipelines containing
+    Mapping Data Flows. For networking restrictions, see MDF transform limitations. For pricing
+    details, see Dataflow Gen2 pricing.
+  run_id: run-2026-11-22T13-41-17Z
 generation: {}

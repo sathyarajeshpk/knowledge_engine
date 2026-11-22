@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-075
+slug: launched-generally-available-documentdb-extension-for-vs
+title: '[Launched] Generally Available: DocumentDB extension for VS Code'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578237
+announcement_url: https://azure.microsoft.com/updates?id=578237
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:edcb6c09484ee31be187637e4752d069b0907d0ea0cfee48994665c85aa84002
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:47bf29fbe17438158686f6a57b84eb6b2d89ed1b46c3aa3125aaf86dc0708988
+  discovered_at: '2026-11-22T13:41:17.823766+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:47bf29fbe17438158686f6a57b84eb6b2d89ed1b46c3aa3125aaf86dc0708988
+tier: 1
+learning_priority: low
+category: databases
+tags:
+- cosmos-db
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:edcb6c09484ee31be187637e4752d069b0907d0ea0cfee48994665c85aa84002
+  title_snapshot: '[Launched] Generally Available: DocumentDB extension for VS Code'
+  summary_snapshot: DocumentDB for VS Code is now generally available. This free, open-source
+    extension brings Azure DocumentDB and the open-source DocumentDB project into Visual Studio
+    Code, supporting any MongoDB API-compatible workload. You can connect to Azure DocumentDB
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,7 +1,7 @@
 schema_version: 1
 id: AZ-2026-09-030
 slug: in-preview-public-preview-network-egress-controls-for
-title: '[In preview] Public Preview: Network egress controls for hosted agents in Microsoft
+title: '[Launched] Generally Available: Network egress controls for hosted agents in Microsoft
   Foundry'
 source_name: azure-updates
 source_url: https://azure.microsoft.com/updates?id=571821
@@ -12,7 +12,7 @@ published_date: 2026-09-18
 discovered_date: 2026-09-20
 date_confidence: exact
 date_precision: day
-content_hash: sha256:a55651a55d0366057795eb234e260706bdab32a15699a3683581904573a5443f
+content_hash: sha256:2121905d410347c6827a295b0c75d0005037b7ad27400c3c952df199f3f39908
 provenance:
   source_name: azure-updates
   source_representation: rss
@@ -58,4 +58,17 @@ revisions:
     connections a hosted agent can make. Customers author ordered rules matched on destination
     host, including FQDN with wildcards such as *.contoso.com, with actions to allow, deny,
   run_id: run-2026-09-20T10-11-51Z
+- revision: 2
+  date: 2026-11-22
+  changed_fields:
+  - content_hash
+  - title
+  summary: Source retitled and rewrote the summary
+  content_hash: sha256:2121905d410347c6827a295b0c75d0005037b7ad27400c3c952df199f3f39908
+  title_snapshot: '[Launched] Generally Available: Network egress controls for hosted agents
+    in Microsoft Foundry'
+  summary_snapshot: Network egress controls for hosted agents in Foundry Agent Service are
+    now generally available.Create rules that allow or deny destinations, or rewrite destinations.
+    Audit mode logs deny decisions without blocking them. Rewrite rules still take effect.Hea
+  run_id: run-2026-11-22T13-41-17Z
 generation: {}

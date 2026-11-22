@@ -1,0 +1,60 @@
+schema_version: 1
+id: MSF-2026-11-027
+slug: new-power-query-experience-limitations
+title: New Power Query experience limitations
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/power-bi/transform-model/power-query-new-experience-limitations
+announcement_url: https://learn.microsoft.com/en-us/power-bi/transform-model/power-query-new-experience-limitations
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:f8f67fa23a28f5850cc21974387c8d638e5649dcc3f293409ffeb434448542cd
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:f6d659f6788f320581b3712c29deb88711e232af129ca2b3919b1ef0c74d76ae
+  discovered_at: '2026-11-22T13:41:22.022307+00:00'
+  source_role: primary
+  selector: h2[Data connectivity] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:f6d659f6788f320581b3712c29deb88711e232af129ca2b3919b1ef0c74d76ae
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: moderate
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:f8f67fa23a28f5850cc21974387c8d638e5649dcc3f293409ffeb434448542cd
+  title_snapshot: New Power Query experience limitations
+  summary_snapshot: Switch Power Query experiences from Get Data Turn the new Power Query
+    experience (Preview) on or off from Home > Get Data, without opening settings or restarting
+    Desktop. Your selection persists across sessions. For more information, see New Power
+    Query experience limitations. ✔️
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

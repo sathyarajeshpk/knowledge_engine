@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-098
+slug: in-preview-public-preview-azure-artifact-validation-for-vm
+title: '[In preview] Public Preview: Azure Artifact Validation for VM images'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581249
+announcement_url: https://azure.microsoft.com/updates?id=581249
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:26877ac29c21b11e40100b5634bfad16c0781b3bf6ea4685dc9dcb938074fda6
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:6936f01903c1d7611792c11d1f65cbcc3bb1c1ef6eee251edcdf224252f4a4ae
+  discovered_at: '2026-11-22T13:41:17.820071+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:6936f01903c1d7611792c11d1f65cbcc3bb1c1ef6eee251edcdf224252f4a4ae
+tier: 2
+learning_priority: low
+category: compute
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:26877ac29c21b11e40100b5634bfad16c0781b3bf6ea4685dc9dcb938074fda6
+  title_snapshot: '[In preview] Public Preview: Azure Artifact Validation for VM images'
+  summary_snapshot: Azure Artifact Validation, in public preview, lets VM image publishers
+    and enterprise platform teams run Azure's certification-grade quality and security checks
+    on their images in their own Azure subscriptions, at any point in the build process.Previously
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

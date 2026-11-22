@@ -1,0 +1,63 @@
+schema_version: 1
+id: AZ-2026-11-034
+slug: launched-generally-available-azure-multicloud-interconnect
+title: '[Launched] Generally Available: Azure Multicloud Interconnect new cloud service provider
+  support'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579766
+announcement_url: https://azure.microsoft.com/updates?id=579766
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:a1aac329cbb6c3e361df31a0a4226c950792b9be0f450ac9a76ab654e1c23abc
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:02fc25a1355e0a551887224bdd2e3a7781bbdc22d5b95e2a186336e52106243a
+  discovered_at: '2026-11-22T13:41:17.821601+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:02fc25a1355e0a551887224bdd2e3a7781bbdc22d5b95e2a186336e52106243a
+tier: 2
+learning_priority: low
+category: null
+tags:
+- ga
+- preview
+difficulty: beginner
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:a1aac329cbb6c3e361df31a0a4226c950792b9be0f450ac9a76ab654e1c23abc
+  title_snapshot: '[Launched] Generally Available: Azure Multicloud Interconnect new cloud
+    service provider support'
+  summary_snapshot: Announcing the general availability of Azure Multicloud Interconnect,
+    a managed service that provides private connectivity between Azure and supported cloud
+    providers, with Google Cloud Platform now available in public preview and Amazon Web Services
+    in g
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

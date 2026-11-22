@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-128
+slug: in-preview-public-preview-microsoft-entra-agent-id-and
+title: '[In preview] Public Preview: Microsoft Entra Agent ID and Agent 365 for Azure SRE
+  Agent'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580763
+announcement_url: https://azure.microsoft.com/updates?id=580763
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:08a8fbc11f4190ff1c2a559152dc30995027673b28eaddbdd1827e7c182a939b
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:9e83bdeccf4a762a9804606f2c401d3fda0ba969a134ec5037aa31064bce300e
+  discovered_at: '2026-11-22T13:41:17.820790+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:9e83bdeccf4a762a9804606f2c401d3fda0ba969a134ec5037aa31064bce300e
+tier: 2
+learning_priority: high
+category: identity-security
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:08a8fbc11f4190ff1c2a559152dc30995027673b28eaddbdd1827e7c182a939b
+  title_snapshot: '[In preview] Public Preview: Microsoft Entra Agent ID and Agent 365 for
+    Azure SRE Agent'
+  summary_snapshot: Azure SRE Agent now supports Microsoft Entra Agent ID and Microsoft Agent
+    365 in public preview, so security and IT teams can see and govern SRE agents alongside
+    other agents in the organization. Each agent can have its own Agent ID in addition to
+    its man
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

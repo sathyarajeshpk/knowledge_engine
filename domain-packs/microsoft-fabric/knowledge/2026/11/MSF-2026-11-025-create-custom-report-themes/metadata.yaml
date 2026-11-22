@@ -1,0 +1,59 @@
+schema_version: 1
+id: MSF-2026-11-025
+slug: create-custom-report-themes
+title: Create custom report themes
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/power-bi/create-reports/report-themes-create-custom
+announcement_url: https://learn.microsoft.com/en-us/power-bi/create-reports/report-themes-create-custom
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:2303c63e1038dd327e0f18680a1b036ca11d870868ac1293cdf4e3208c6674b3
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:bdabf0133b4b46cd25b382927b598771abca89ae9f52d21527b0f000197114b2
+  discovered_at: '2026-11-22T13:41:22.021792+00:00'
+  source_role: primary
+  selector: h2[Reporting] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:bdabf0133b4b46cd25b382927b598771abca89ae9f52d21527b0f000197114b2
+tier: 1
+learning_priority: low
+category: power-bi
+tags:
+- ga
+difficulty: advanced
+workload: moderate
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:2303c63e1038dd327e0f18680a1b036ca11d870868ac1293cdf4e3208c6674b3
+  title_snapshot: Create custom report themes
+  summary_snapshot: Slicer mode in custom themes (Generally Available) Set a slicer's mode,
+    such as date picker, dropdown, or list, in a custom report theme to apply consistent defaults
+    across reports. For more information, see Create custom report themes.
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

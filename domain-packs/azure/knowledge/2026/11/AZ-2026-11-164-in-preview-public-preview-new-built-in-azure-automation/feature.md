@@ -1,0 +1,5 @@
+# [In preview] Public Preview: New built-in Azure automation connectors in Logic Apps Automation
+
+New built-in connectors for Azure automation are now available in public preview in Azure Logic Apps Automation, enabling developers to automate workflows across GitHub, Azure DevOps, and Azure management services.Automating development and cloud operatio
+
+Source: [azure-updates](https://azure.microsoft.com/updates?id=580544)

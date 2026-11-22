@@ -1,0 +1,63 @@
+schema_version: 1
+id: AZ-2026-11-076
+slug: in-preview-limited-preview-azure-workload-center-for-oracle
+title: '[In preview] Limited Preview: Azure Workload Center for Oracle and Azure Copilot Run
+  Oracle Agent'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581214
+announcement_url: https://azure.microsoft.com/updates?id=581214
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:2ae366249d81897de7be157577ea04fc89c5ede332d9334aaf3c8b8b95a2cd08
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:487d38e80d26920d83d7ffe7722fb14db9b1ac4b65167e9695fccc89d8f7f8f7
+  discovered_at: '2026-11-22T13:41:17.819302+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:487d38e80d26920d83d7ffe7722fb14db9b1ac4b65167e9695fccc89d8f7f8f7
+tier: 2
+learning_priority: high
+category: ai-machine-learning
+tags:
+- ai
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:2ae366249d81897de7be157577ea04fc89c5ede332d9334aaf3c8b8b95a2cd08
+  title_snapshot: '[In preview] Limited Preview: Azure Workload Center for Oracle and Azure
+    Copilot Run Oracle Agent'
+  summary_snapshot: Azure Workload Center for Oracle, together with the Azure Copilot Run
+    Oracle Agent, is a workload-aware experience, powered by Workload Virtual Instance (WVI)
+    for operating Oracle workloads on Azure. Azure Workload Center for Oracle helps teams
+    understand
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

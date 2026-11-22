@@ -1,0 +1,64 @@
+schema_version: 1
+id: MSF-2026-11-028
+slug: copilot-in-power-bi-and-fabric
+title: Copilot in Power BI and Fabric
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric
+announcement_url: https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:92c01a78420c72a51402933bd99fbcfd36c1a923014e01654b6f1e1cc6e0857c
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:ff59408070b7da9c8e604cbf03f3f42c99460d84c81df8e82230c657ae3cc7a7
+  discovered_at: '2026-11-22T13:41:22.021368+00:00'
+  source_role: primary
+  selector: h2[General] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:ff59408070b7da9c8e604cbf03f3f42c99460d84c81df8e82230c657ae3cc7a7
+tier: 1
+learning_priority: low
+category: power-bi
+tags:
+- ai
+- deprecation
+- power-bi
+- preview
+difficulty: intermediate
+workload: moderate
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:92c01a78420c72a51402933bd99fbcfd36c1a923014e01654b6f1e1cc6e0857c
+  title_snapshot: Copilot in Power BI and Fabric
+  summary_snapshot: Standalone Power BI Copilot retirement (Preview) Support for standalone
+    Power BI Copilot on the web, in Teams, and in Power BI mobile is planned to end by the
+    end of January 2027. Copilot within reports remains supported. For replacement experiences
+    and eligibility, see Copilot in Power BI and Fabric and Fabric IQ in Microsoft 365 Copilot
+    Chat. ✔️
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

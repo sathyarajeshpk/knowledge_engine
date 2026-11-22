@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-106
+slug: in-preview-public-preview-service-tags-for-inbound-rules-in
+title: '[In preview] Public Preview: Service tags for inbound rules in network security perimeter'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579201
+announcement_url: https://azure.microsoft.com/updates?id=579201
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:cf47d60680b395e38ca6fddf7dfca10ef84e948a0c290e7f576bdb0b42085554
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:77340a27bedd2ef9c86fbefda07742a80274c193fc50600020ee25540fda3c8f
+  discovered_at: '2026-11-22T13:41:17.819752+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:77340a27bedd2ef9c86fbefda07742a80274c193fc50600020ee25540fda3c8f
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:cf47d60680b395e38ca6fddf7dfca10ef84e948a0c290e7f576bdb0b42085554
+  title_snapshot: '[In preview] Public Preview: Service tags for inbound rules in network
+    security perimeter'
+  summary_snapshot: Announcing the public preview of 'service tags as inbound rules' support
+    for third-party customers in network security perimeter. This new capability simplifies
+    how customers manage access to in network security perimeter-protected resources by allowing
+    t
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-150
+slug: in-preview-public-preview-migrate-azure-database-for
+title: '[In preview] Public Preview: Migrate Azure Database for PostgreSQL to Azure HorizonDB
+  with Azure Database Migration Service (DMS)'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579612
+announcement_url: https://azure.microsoft.com/updates?id=579612
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:48a74d69b899ade7ed67733f95e8b4655aa44b6d4577d522b43dc82ab98ad915
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:c3d9b2299f012eda8eaa432e5a1ec5093b3f8b8b46d37e0c0151b5c6da9a5eb0
+  discovered_at: '2026-11-22T13:41:17.824535+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:c3d9b2299f012eda8eaa432e5a1ec5093b3f8b8b46d37e0c0151b5c6da9a5eb0
+tier: 2
+learning_priority: high
+category: databases
+tags:
+- preview
+difficulty: advanced
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:48a74d69b899ade7ed67733f95e8b4655aa44b6d4577d522b43dc82ab98ad915
+  title_snapshot: '[In preview] Public Preview: Migrate Azure Database for PostgreSQL to Azure
+    HorizonDB with Azure Database Migration Service (DMS)'
+  summary_snapshot: Now you can migrate existing Azure Database for PostgreSQL workloads to
+    Azure HorizonDB through a seamless, managed experience powered by Azure Database Migration
+    Service (DMS). With this update, you can extend the DMS V2 architecture with HorizonDB
+    as a
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

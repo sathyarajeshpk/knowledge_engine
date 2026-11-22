@@ -1,0 +1,5 @@
+# [Launched] Generally Available: Cobalt 200 compute for Azure Database for PostgreSQL
+
+Azure Database for PostgreSQL Flexible Server is announcing the general availability of Cobalt 200 ARM-based compute. Cobalt 200 expands the Flexible Server compute portfolio with Microsoft-designed ARM64-based compute, giving you an additional architectu
+
+Source: [azure-updates](https://azure.microsoft.com/updates?id=579585)

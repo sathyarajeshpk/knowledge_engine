@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-120
+slug: in-preview-public-preview-agent-to-agent-a2a-protocol
+title: '[In preview] Public Preview: Agent-to-Agent (A2A) protocol support in Azure SRE Agent'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580758
+announcement_url: https://azure.microsoft.com/updates?id=580758
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:db1ee7743704b3dc3b8bc2d26a802948e0f036b78fd9bf5dfd76bd9986a5a50b
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:8dc2a43ea9f52883a7bb717fbf0f24f0255c2233d5b3e28a41518470ab6b3bdf
+  discovered_at: '2026-11-22T13:41:17.820824+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:8dc2a43ea9f52883a7bb717fbf0f24f0255c2233d5b3e28a41518470ab6b3bdf
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:db1ee7743704b3dc3b8bc2d26a802948e0f036b78fd9bf5dfd76bd9986a5a50b
+  title_snapshot: '[In preview] Public Preview: Agent-to-Agent (A2A) protocol support in Azure
+    SRE Agent'
+  summary_snapshot: Azure SRE Agent now supports the open Agent-to-Agent (A2A) protocol in
+    public preview. SRE agents can hand tasks to other agents and accept tasks from them while
+    each agent retains its own team’s permissions. For example, an application team’s agent
+    inves
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

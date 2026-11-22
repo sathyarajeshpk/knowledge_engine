@@ -1,0 +1,5 @@
+# [In development] Private Preview: Project Nova
+
+Project NOVA enables independent verification of specific claims without revealing the underlying data. Across regulated industries, organizations need to establish trust while protecting confidential information. Project Nova explores how zero-knowledge
+
+Source: [azure-updates](https://azure.microsoft.com/updates?id=581193)

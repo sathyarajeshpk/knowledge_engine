@@ -1,5 +1,5 @@
-# [In preview] Public Preview: Content Understanding chunking and image verbalization in Azure AI Search
+# [Launched] Generally Available: Semantic chunking and image descriptions with Azure Content Understanding in Foundry IQ
 
-Azure AI Search now supports Content Understanding chunking and image verbalization in public preview, expanding the built-in skill that parses rich documents during indexing. Indexers can split documents into semantically meaningful chunks and generate t
+Foundry IQ—formerly Azure AI Search—now offers generally available semantic chunking and optional AI-generated image descriptions through the Azure Content Understanding skill.The skill uses document structure to create chunks with Markdown and location m
 
 Source: [azure-updates](https://azure.microsoft.com/updates?id=563661)

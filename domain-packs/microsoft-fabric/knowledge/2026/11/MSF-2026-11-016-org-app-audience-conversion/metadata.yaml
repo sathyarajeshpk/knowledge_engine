@@ -1,0 +1,59 @@
+schema_version: 1
+id: MSF-2026-11-016
+slug: org-app-audience-conversion
+title: Org app audience conversion
+source_name: powerbi-whats-new
+source_url: https://aka.ms/oa-nov-blog-audiences-conv
+announcement_url: https://aka.ms/oa-nov-blog-audiences-conv
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:dd54125b039558e5dba58b1bcb975d7070015e16b53068e4aaaa3d059c96413e
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:5fc13b3117c90a92885e184b314972d7ad1d3392ce292063923cc96a7edc7987
+  discovered_at: '2026-11-22T13:41:22.022071+00:00'
+  source_role: primary
+  selector: h2[Reporting] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:5fc13b3117c90a92885e184b314972d7ad1d3392ce292063923cc96a7edc7987
+tier: 1
+learning_priority: low
+category: null
+tags: []
+difficulty: beginner
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:dd54125b039558e5dba58b1bcb975d7070015e16b53068e4aaaa3d059c96413e
+  title_snapshot: Org app audience conversion
+  summary_snapshot: Convert existing org apps to use audiences Convert org apps created before
+    audiences were available so you can tailor content for different groups within one app.
+    For more information, see Org app audience conversion and the Org apps general availability
+    announcement.
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-205
+slug: retirement-support-for-azure-functions-openai-extension
+title: 'Retirement: Support for Azure Functions OpenAI Extension ends on April 20, 2027'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579952
+announcement_url: https://azure.microsoft.com/updates?id=579952
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-20
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:b182352278e390bb30d97ba7ca43fe5b5ee8c1060b7e09253d4fb40aa2050984
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:82a923cd1deb92c44799494a7f8600450a7c8c36b9a1e7c2b29f718a219bb954
+  discovered_at: '2026-11-22T13:41:17.818173+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:82a923cd1deb92c44799494a7f8600450a7c8c36b9a1e7c2b29f718a219bb954
+tier: 1
+learning_priority: high
+category: ai-machine-learning
+tags:
+- ai
+- retirement
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:b182352278e390bb30d97ba7ca43fe5b5ee8c1060b7e09253d4fb40aa2050984
+  title_snapshot: 'Retirement: Support for Azure Functions OpenAI Extension ends on April
+    20, 2027'
+  summary_snapshot: Support for Azure Functions OpenAI extension will end on April 20, 2027.
+    Please migrate to OpenAI, Microsoft Foundry, or Azure AI Search SDKs directly, depending
+    on your scenario, by that date. Until you migrate to the appropriate scenario SDK, .NET
+    app
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

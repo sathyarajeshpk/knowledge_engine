@@ -1,0 +1,5 @@
+# [Launched] Generally Available: Symmetric keys on Azure Key Vault Premium
+
+Building on the public preview introduced in July 2026, this release enables customers and partners to use symmetric encryption capabilities with the oct-HSM key type and the Advanced Encryption Standard (AES) algorithm directly within Azure Key Vault Pre
+
+Source: [azure-updates](https://azure.microsoft.com/updates?id=579374)

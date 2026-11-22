@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-119
+slug: in-preview-public-preview-encryption-at-rest-with-customer
+title: '[In preview] Public Preview: Encryption at rest with customer-managed keys in Azure
+  HorizonDB'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579540
+announcement_url: https://azure.microsoft.com/updates?id=579540
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:c110d6cafd8f04556013d75efdd653deadc8c285252fbc5a5201db4d92814280
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:8bfce6737d47bf3552840046f15545e9ffd70b48f55d24a3008c5c9b7ea45c38
+  discovered_at: '2026-11-22T13:41:17.821874+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:8bfce6737d47bf3552840046f15545e9ffd70b48f55d24a3008c5c9b7ea45c38
+tier: 2
+learning_priority: low
+category: databases
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:c110d6cafd8f04556013d75efdd653deadc8c285252fbc5a5201db4d92814280
+  title_snapshot: '[In preview] Public Preview: Encryption at rest with customer-managed keys
+    in Azure HorizonDB'
+  summary_snapshot: Customer-managed keys (CMK) for encryption at rest are now available in
+    public preview for Azure HorizonDB. By default, Azure HorizonDB uses service\-managed
+    keys (SMK) to encrypt data at rest, with Azure managing the encryption keys on your behalf.
+    Wit
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

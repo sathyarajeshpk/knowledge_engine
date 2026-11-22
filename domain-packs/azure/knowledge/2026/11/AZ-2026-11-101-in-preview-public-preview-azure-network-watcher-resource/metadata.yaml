@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-101
+slug: in-preview-public-preview-azure-network-watcher-resource
+title: '[In preview] Public Preview: Azure Network Watcher – Resource health and topology
+  in connection monitor tests'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578623
+announcement_url: https://azure.microsoft.com/updates?id=578623
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:519dccc470d39d270919a01db07ed545764e04b798563edd9da4c69539cdf8d1
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:7065a5e843eeb40ea41072fdb55b615ad2f2c850c694e649f7b720e1b6b29884
+  discovered_at: '2026-11-22T13:41:17.823226+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:7065a5e843eeb40ea41072fdb55b615ad2f2c850c694e649f7b720e1b6b29884
+tier: 2
+learning_priority: medium
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:519dccc470d39d270919a01db07ed545764e04b798563edd9da4c69539cdf8d1
+  title_snapshot: '[In preview] Public Preview: Azure Network Watcher – Resource health and
+    topology in connection monitor tests'
+  summary_snapshot: Resource health metrics in connection monitor brings resource health and
+    key performance metrics into the Connection Monitor test topology, powered by Network
+    Watcher topology. Until now, the topology showed the path between source and destination,
+    but it
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

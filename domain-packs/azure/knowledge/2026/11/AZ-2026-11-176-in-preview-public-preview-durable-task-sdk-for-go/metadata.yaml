@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-176
+slug: in-preview-public-preview-durable-task-sdk-for-go
+title: '[In preview] Public Preview: Durable Task SDK for Go'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578748
+announcement_url: https://azure.microsoft.com/updates?id=578748
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:90c230c59c88b015f8705e0cde0a94c1a47f9ffd9d2538724a7f977a64702d6e
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e828d15244e66c15a598b54cd733bb102e4d928cdc4f3a7e17a26857a2e4ee30
+  discovered_at: '2026-11-22T13:41:17.823184+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:e828d15244e66c15a598b54cd733bb102e4d928cdc4f3a7e17a26857a2e4ee30
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:90c230c59c88b015f8705e0cde0a94c1a47f9ffd9d2538724a7f977a64702d6e
+  title_snapshot: '[In preview] Public Preview: Durable Task SDK for Go'
+  summary_snapshot: The Durable Task SDK for Go is available in public preview. Developers
+    can write orchestrations, activities, and durable entities in Go, with Durable Task Scheduler
+    managing execution history and work dispatch. Customers can build workflows with retries,
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-163
+slug: in-preview-public-preview-azure-bastion-rdp-and-ssh-vision
+title: '[In preview] Public Preview: Azure Bastion RDP and SSH vision'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580699
+announcement_url: https://azure.microsoft.com/updates?id=580699
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:e0bff1572609dc5134fd8380eb47a0b9472357bc347c4350790cf3eee6e82899
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:d83c593f18173328bd3570b1cd0907e026dc951d3d4c06c11b2feb08a834f854
+  discovered_at: '2026-11-22T13:41:17.819914+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:d83c593f18173328bd3570b1cd0907e026dc951d3d4c06c11b2feb08a834f854
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:e0bff1572609dc5134fd8380eb47a0b9472357bc347c4350790cf3eee6e82899
+  title_snapshot: '[In preview] Public Preview: Azure Bastion RDP and SSH vision'
+  summary_snapshot: Azure Bastion RDP and SSH vision is now in public preview, bringing AI-assisted
+    review to recorded privileged sessions. Security and operations teams can use session
+    summaries and insights into noteworthy and risky activity to understand administrative
+    ac
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

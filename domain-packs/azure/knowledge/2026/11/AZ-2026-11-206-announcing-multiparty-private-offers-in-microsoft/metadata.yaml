@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-206
+slug: announcing-multiparty-private-offers-in-microsoft
+title: 'Announcing: Multiparty private offers in Microsoft Marketplace expands to Malaysia
+  and Saudi Arabia'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580700
+announcement_url: https://azure.microsoft.com/updates?id=580700
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-20
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:4f4addee1da913a7f6f51bf9117ce34df215a8d659644ef2a121ca04d3d1b132
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:dc5aa161cbc9d5de8ffa051954a236d99c1cac6fcba933df217d111500e54ff5
+  discovered_at: '2026-11-22T13:41:17.818473+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:dc5aa161cbc9d5de8ffa051954a236d99c1cac6fcba933df217d111500e54ff5
+tier: 2
+learning_priority: low
+category: null
+tags: []
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:4f4addee1da913a7f6f51bf9117ce34df215a8d659644ef2a121ca04d3d1b132
+  title_snapshot: 'Announcing: Multiparty private offers in Microsoft Marketplace expands
+    to Malaysia and Saudi Arabia'
+  summary_snapshot: Multiparty private offers give Microsoft partners a way to procure third-party
+    cloud and AI solutions for customers through Marketplace. Software companies can expand
+    into new markets by working with partners that bring established customer relationships,
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

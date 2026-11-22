@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-194
+slug: in-preview-public-preview-ai-powered-application-and
+title: '[In preview] Public Preview: AI-powered application and database modernization with
+  Modernize CLI'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579943
+announcement_url: https://azure.microsoft.com/updates?id=579943
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-18
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:39c7dc2cea9a4cd77b4e07fdcdf0998f1a161149317d60d530b5a59f63c8bd80
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:a531e783a5357eddc77176dba1c273d390d0937d183b57b21f7e79d7ccedc7aa
+  discovered_at: '2026-11-22T13:41:17.818793+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:a531e783a5357eddc77176dba1c273d390d0937d183b57b21f7e79d7ccedc7aa
+tier: 2
+learning_priority: low
+category: databases
+tags:
+- preview
+difficulty: intermediate
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:39c7dc2cea9a4cd77b4e07fdcdf0998f1a161149317d60d530b5a59f63c8bd80
+  title_snapshot: '[In preview] Public Preview: AI-powered application and database modernization
+    with Modernize CLI'
+  summary_snapshot: Modernize CLI brings application and database modernization together as
+    one connected, agentic journey. It assesses application architecture, dependencies, and
+    cloud readiness while discovering the databases the application relies on and invoking
+    speciali
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

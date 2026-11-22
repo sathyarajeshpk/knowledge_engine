@@ -1,0 +1,60 @@
+schema_version: 1
+id: MSF-2026-11-009
+slug: embed-power-bi-content-in-sharepoint-online
+title: Embed Power BI content in SharePoint Online
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/power-bi/collaborate-share/office-integration/service-embed-report-spo
+announcement_url: https://learn.microsoft.com/en-us/power-bi/collaborate-share/office-integration/service-embed-report-spo
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:8378610737023950df94590ff2be5343281718b276bd93281b83490a33b41c32
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:05c30a0af4918a43f860e4dde6c45a07ae727642c52ff9cb1af27f71d928d30f
+  discovered_at: '2026-11-22T13:41:22.022368+00:00'
+  source_role: primary
+  selector: h2[Embedded analytics] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:05c30a0af4918a43f860e4dde6c45a07ae727642c52ff9cb1af27f71d928d30f
+tier: 3
+learning_priority: low
+category: power-bi
+tags:
+- power-bi
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:8378610737023950df94590ff2be5343281718b276bd93281b83490a33b41c32
+  title_snapshot: Embed Power BI content in SharePoint Online
+  summary_snapshot: Embed workspace apps in SharePoint Online Embed an entire workspace app,
+    including its navigation, sections, and content, by using the app URL or workspace picker.
+    Existing Power BI permissions and audiences continue to apply. For more information, see
+    Embed Power BI content in SharePoint Online.
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

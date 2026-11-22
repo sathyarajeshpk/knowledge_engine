@@ -1,5 +1,5 @@
-# [In preview] Public Preview: MCP Server Knowledge Source in Microsoft Foundry IQ
+# [Launched] Generally Available: MCP server knowledge sources in Foundry IQ
 
-Microsoft Foundry IQ now supports external MCP servers as federated knowledge sources in public preview, expanding retrieval beyond data customers index themselves. Teams can register MCP servers from systems like Salesforce, Atlassian, Confluence, and Se
+Foundry IQ supported Model Context Protocol (MCP) servers as federated knowledge sources, is generally available. Customers register an MCP server as a read-only knowledge source in Foundry IQ. MCP knowledge sources participate in Foundry IQ cross-source
 
 Source: [azure-updates](https://azure.microsoft.com/updates?id=563411)

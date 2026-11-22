@@ -1,7 +1,7 @@
 schema_version: 1
 id: MSF-2026-08-032
 slug: simplified-title-spacing-for-visuals
-title: Customize visualization titles in Power BI reports
+title: Customize visualization titles, backgrounds, and legends
 source_name: powerbi-whats-new-markdown
 source_url: https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-customize-title-background-and-legend
 announcement_url: https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-customize-title-background-and-legend
@@ -11,7 +11,7 @@ published_date: null
 discovered_date: 2026-08-01
 date_confidence: inferred
 date_precision: day
-content_hash: sha256:7091c3a992129f09ab7ad98b346e1aaf0acea5df09cc38a32a37dddd0fa72309
+content_hash: sha256:8254eb33ab8e9ae26a0d57ac988701094567c1b81c54e849e4cceac5fadce10b
 provenance:
   source_name: powerbi-whats-new-markdown
   source_representation: markdown
@@ -25,7 +25,7 @@ provenance:
   selector: '## Reporting > table row (no date cell)'
   run_id: run-2026-08-01T06-14-25Z
 url_hash: sha256:4a1d1af024b9ce56bcea2652815baedf9f512b7f952642b2b8c3e4c022833cb9
-tier: 3
+tier: 1
 learning_priority: low
 category: power-bi
 tags:
@@ -70,4 +70,17 @@ revisions:
     below" settings. Existing reports and themes automatically adjust without appearance changes.
     For more information, see Customize visualization titles in Power BI reports.
   run_id: run-2026-08-02T08-00-14Z
+- revision: 3
+  date: 2026-11-22
+  changed_fields:
+  - content_hash
+  - title
+  summary: Source retitled and rewrote the summary
+  content_hash: sha256:8254eb33ab8e9ae26a0d57ac988701094567c1b81c54e849e4cceac5fadce10b
+  title_snapshot: Customize visualization titles, backgrounds, and legends
+  summary_snapshot: Plot area background color and transparency (Generally Available) Set
+    plot-area background color and transparency, and use conditional formatting or URLs for
+    plot-area background images. For more information, see Customize visualization titles,
+    backgrounds, and legends.
+  run_id: run-2026-11-22T13-41-17Z
 generation: {}

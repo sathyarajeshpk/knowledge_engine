@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-069
+slug: in-preview-public-preview-azure-ddos-protection-peacetime
+title: '[In preview] Public Preview: Azure DDoS Protection peacetime telemetry'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581175
+announcement_url: https://azure.microsoft.com/updates?id=581175
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:44b5a76f0a603b928c34eea41551eae24c33093dd61df19f9b0508eb29fc3d1a
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:41b319f370ff3a13f732a7da58984112fd658b7750a0a89a964f53f68c769521
+  discovered_at: '2026-11-22T13:41:17.820393+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:41b319f370ff3a13f732a7da58984112fd658b7750a0a89a964f53f68c769521
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:44b5a76f0a603b928c34eea41551eae24c33093dd61df19f9b0508eb29fc3d1a
+  title_snapshot: '[In preview] Public Preview: Azure DDoS Protection peacetime telemetry'
+  summary_snapshot: Azure DDoS Protection peacetime telemetry is now in public preview. Customers
+    can now see the traffic reaching their protected public IP addresses during normal operation,
+    not only while a DDoS mitigation is active. Previously, outside an active mitigatio
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

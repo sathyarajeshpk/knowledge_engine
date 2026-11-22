@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-037
+slug: in-preview-public-preview-task-queues-for-azure-functions
+title: '[In preview] Public Preview: Task Queues for Azure Functions durable task scheduler'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578989
+announcement_url: https://azure.microsoft.com/updates?id=578989
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:658b7b10b4c7003e8c55741d243537f5dcee76d17292dd70cdb08800ce103cfe
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:07c1bf77839772a0c8cc5b176dbabac93d8bd54a56bb47a9fccc6f1f5893c4b0
+  discovered_at: '2026-11-22T13:41:17.822561+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:07c1bf77839772a0c8cc5b176dbabac93d8bd54a56bb47a9fccc6f1f5893c4b0
+tier: 2
+learning_priority: medium
+category: compute
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:658b7b10b4c7003e8c55741d243537f5dcee76d17292dd70cdb08800ce103cfe
+  title_snapshot: '[In preview] Public Preview: Task Queues for Azure Functions durable task
+    scheduler'
+  summary_snapshot: Task Queues for Azure Functions durable task scheduler are now available
+    in public preview. Workloads sharing a task hub can have different throughput requirements
+    and downstream service limits. Create named queues within a task hub and configure a shared
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

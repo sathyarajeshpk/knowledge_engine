@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-061
+slug: in-preview-public-preview-native-aws-and-google-cloud
+title: '[In preview] Public Preview: Native AWS and Google Cloud support in Azure SRE Agent'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580975
+announcement_url: https://azure.microsoft.com/updates?id=580975
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:1ddfdf0e07aec2fa7fbb54e6281285fbd9b7123942ade7b73d7b688d91a8f2ed
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:3315c6562a3ec08f16a2543eefd42fd9c90818b30200cb26af05bf67757fcf4a
+  discovered_at: '2026-11-22T13:41:17.820628+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:3315c6562a3ec08f16a2543eefd42fd9c90818b30200cb26af05bf67757fcf4a
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:1ddfdf0e07aec2fa7fbb54e6281285fbd9b7123942ade7b73d7b688d91a8f2ed
+  title_snapshot: '[In preview] Public Preview: Native AWS and Google Cloud support in Azure
+    SRE Agent'
+  summary_snapshot: Azure SRE Agent now natively supports AWS and Google Cloud through built-in
+    connectors, available in public preview. Bring operational evidence together to investigate
+    applications and dependencies across Azure and your connected AWS or Google Cloud envir
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

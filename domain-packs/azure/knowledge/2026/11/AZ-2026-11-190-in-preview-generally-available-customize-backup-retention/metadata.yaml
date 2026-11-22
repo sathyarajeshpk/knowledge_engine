@@ -1,0 +1,63 @@
+schema_version: 1
+id: AZ-2026-11-190
+slug: in-preview-generally-available-customize-backup-retention
+title: '[In preview] Generally Available: Customize backup retention from 1 to 35 days in
+  Azure HorizonDB'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=574163
+announcement_url: https://azure.microsoft.com/updates?id=574163
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:d347c2e31866df9c468e5f66dc3b26d2dffdebd550e9543096ccdc8e216c3d58
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:ff014409ae11faee5f42c13ee89117c81da083c8bb8bdfe9908a804e201f2536
+  discovered_at: '2026-11-22T13:41:17.819044+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:ff014409ae11faee5f42c13ee89117c81da083c8bb8bdfe9908a804e201f2536
+tier: 2
+learning_priority: low
+category: databases
+tags:
+- ga
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:d347c2e31866df9c468e5f66dc3b26d2dffdebd550e9543096ccdc8e216c3d58
+  title_snapshot: '[In preview] Generally Available: Customize backup retention from 1 to
+    35 days in Azure HorizonDB'
+  summary_snapshot: You can now configure backup retention for your Azure HorizonDB deployments
+    from 1 to 35 days, giving you greater flexibility to align backup retention with your
+    application and data protection requirements. Choose the retention period that best fits
+    you
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

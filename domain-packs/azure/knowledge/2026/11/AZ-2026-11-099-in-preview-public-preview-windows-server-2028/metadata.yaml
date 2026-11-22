@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-099
+slug: in-preview-public-preview-windows-server-2028
+title: '[In preview] Public Preview: Windows Server 2028'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581135
+announcement_url: https://azure.microsoft.com/updates?id=581135
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:12bfe95c7579716df462f63586e57aec77d27942e5e0d4b5ba6d0606d7216ed2
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:6d4761e1ce99e7b8e4be8668246efaa4d0bd6bb744837b7ec6e1e8ce607f2e54
+  discovered_at: '2026-11-22T13:41:17.820596+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:6d4761e1ce99e7b8e4be8668246efaa4d0bd6bb744837b7ec6e1e8ce607f2e54
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:12bfe95c7579716df462f63586e57aec77d27942e5e0d4b5ba6d0606d7216ed2
+  title_snapshot: '[In preview] Public Preview: Windows Server 2028'
+  summary_snapshot: Windows Server 2028, the next Long-Term Servicing Channel (LTSC) release
+    of Windows Server, is now in public preview. It brings together security, virtualization,
+    hybrid cloud management, and hybrid intelligence investments to support mission-critical
+    wor
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

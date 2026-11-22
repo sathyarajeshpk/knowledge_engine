@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-042
+slug: in-preview-public-preview-session-based-authentication-for
+title: '[In preview] Public Preview: Session-based authentication for Azure Blob and Data
+  Lake Storage'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580306
+announcement_url: https://azure.microsoft.com/updates?id=580306
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:e8fa8950bbbee405f9f9dbfa096dffe836944104487c2748a5fcdac29cf36e0f
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:1b576874df783e6b540020020c99aca7a131e4954c54309d137dd35c05c5d12f
+  discovered_at: '2026-11-22T13:41:17.821215+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:1b576874df783e6b540020020c99aca7a131e4954c54309d137dd35c05c5d12f
+tier: 2
+learning_priority: medium
+category: storage
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:e8fa8950bbbee405f9f9dbfa096dffe836944104487c2748a5fcdac29cf36e0f
+  title_snapshot: '[In preview] Public Preview: Session-based authentication for Azure Blob
+    and Data Lake Storage'
+  summary_snapshot: Session-based authentication is now in public preview for Azure Blob and
+    Data Lake Storage.Session-based authentication reduces the per-request authentication
+    and authorization time for AI agents and applications while preserving the security controls
+    org
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

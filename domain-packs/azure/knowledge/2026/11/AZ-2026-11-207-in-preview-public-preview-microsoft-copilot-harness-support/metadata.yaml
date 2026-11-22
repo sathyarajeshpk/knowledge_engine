@@ -1,0 +1,63 @@
+schema_version: 1
+id: AZ-2026-11-207
+slug: in-preview-public-preview-microsoft-copilot-harness-support
+title: '[In preview] Public Preview: Microsoft Copilot harness support in Foundry Toolkit
+  for VS Code'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581468
+announcement_url: https://azure.microsoft.com/updates?id=581468
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-21
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:0d4902e1171772acd782298989f0ee44408afd1dedb6f72d732ccab559faf6df
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:2ff7bbd27b82daba7646f36fc2dd77e2c19689211cc590f3ab14e78aa09bc2e7
+  discovered_at: '2026-11-22T13:41:17.818090+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:2ff7bbd27b82daba7646f36fc2dd77e2c19689211cc590f3ab14e78aa09bc2e7
+tier: 2
+learning_priority: high
+category: ai-machine-learning
+tags:
+- ai
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:0d4902e1171772acd782298989f0ee44408afd1dedb6f72d732ccab559faf6df
+  title_snapshot: '[In preview] Public Preview: Microsoft Copilot harness support in Foundry
+    Toolkit for VS Code'
+  summary_snapshot: Agent Builder in Microsoft Foundry Toolkit for Visual Studio Code supports
+    prompt agents that use the Microsoft Copilot harness in public preview. Developers can
+    configure tools and skills, edit local YAML definitions, deploy changes to Foundry, and
+    run d
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

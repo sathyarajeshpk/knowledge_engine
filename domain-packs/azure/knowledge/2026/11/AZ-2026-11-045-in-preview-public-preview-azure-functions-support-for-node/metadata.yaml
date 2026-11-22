@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-045
+slug: in-preview-public-preview-azure-functions-support-for-node
+title: '[In preview] Public Preview: Azure Functions support for Node.js 26'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578807
+announcement_url: https://azure.microsoft.com/updates?id=578807
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:df0a62f0fa9cf15f75f794f8116cff2a56d45a27711ff1d61d6ed794466e5ff3
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:1dc81191f3b56fd13a1e9dcdbca34c236f853bc09560d5a2c18dc7c32b3e02bb
+  discovered_at: '2026-11-22T13:41:17.822910+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:1dc81191f3b56fd13a1e9dcdbca34c236f853bc09560d5a2c18dc7c32b3e02bb
+tier: 2
+learning_priority: medium
+category: ai-machine-learning
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:df0a62f0fa9cf15f75f794f8116cff2a56d45a27711ff1d61d6ed794466e5ff3
+  title_snapshot: '[In preview] Public Preview: Azure Functions support for Node.js 26'
+  summary_snapshot: Azure Functions support for Node.js 26 is now in public preview.Developers
+    can evaluate their JavaScript and TypeScript function apps on the new runtime while continuing
+    to use the Azure Functions programming model on Linux in the Flex Consumption, Elasti
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

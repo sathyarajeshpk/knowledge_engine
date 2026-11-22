@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-041
+slug: in-preview-public-preview-enhanced-developer-experience-in
+title: '[In preview] Public Preview: Enhanced developer experience in Azure Logic Apps Automation'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580559
+announcement_url: https://azure.microsoft.com/updates?id=580559
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:b7e50f9f67a02349e51c09b4cb5f21ed708abd1cdffa5ad169189e0f3d11ffc1
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:19ece4fa1aa1c19e4ae8b9eb2172c6c6ba4358e6314a1295a623943ef75853e7
+  discovered_at: '2026-11-22T13:41:17.820945+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:19ece4fa1aa1c19e4ae8b9eb2172c6c6ba4358e6314a1295a623943ef75853e7
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:b7e50f9f67a02349e51c09b4cb5f21ed708abd1cdffa5ad169189e0f3d11ffc1
+  title_snapshot: '[In preview] Public Preview: Enhanced developer experience in Azure Logic
+    Apps Automation'
+  summary_snapshot: Azure Logic Apps Automation introduces new developer experiences that
+    make it faster and easier to build, manage, and scale business process automation. Enhancements
+    include a refreshed workflow designer, reusable templates, faster environment and applica
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

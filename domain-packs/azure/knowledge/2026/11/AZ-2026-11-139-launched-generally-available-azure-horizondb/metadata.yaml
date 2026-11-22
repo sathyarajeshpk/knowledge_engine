@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-139
+slug: launched-generally-available-azure-horizondb
+title: '[Launched] Generally Available: Azure HorizonDB'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579388
+announcement_url: https://azure.microsoft.com/updates?id=579388
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:376308af38bf14f6cc0eaa24334fc0e2ce463f8bb1c7dcc727e2ce1dd9a50cbb
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:b12e3654d8476728ed23144c478b73a0a215f4ee1f6bb9b643b4b12812d26280
+  discovered_at: '2026-11-22T13:41:17.822010+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:b12e3654d8476728ed23144c478b73a0a215f4ee1f6bb9b643b4b12812d26280
+tier: 1
+learning_priority: high
+category: databases
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:376308af38bf14f6cc0eaa24334fc0e2ce463f8bb1c7dcc727e2ce1dd9a50cbb
+  title_snapshot: '[Launched] Generally Available: Azure HorizonDB'
+  summary_snapshot: Azure HorizonDB is Microsoft’s next-generation, fully-managed, cloud-native
+    PostgreSQL service designed for high-performance, AI-driven, and large-scale workloads.
+    Currently generally available, it targets scenarios that require ultra-low latency, high
+    sc
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

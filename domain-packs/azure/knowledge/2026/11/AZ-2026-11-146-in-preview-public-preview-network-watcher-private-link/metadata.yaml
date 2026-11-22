@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-146
+slug: in-preview-public-preview-network-watcher-private-link
+title: '[In preview] Public Preview: Network Watcher Private Link support'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578792
+announcement_url: https://azure.microsoft.com/updates?id=578792
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:72e1478e777e696f4ddd0d1ca2a22f94227e49e5585c9d0f729c9286e28896b6
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:c1b12063628de1bcae0a03bfbe8fe936c7a3498b5d3a400e618b75a2f6403dd0
+  discovered_at: '2026-11-22T13:41:17.823020+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:c1b12063628de1bcae0a03bfbe8fe936c7a3498b5d3a400e618b75a2f6403dd0
+tier: 2
+learning_priority: low
+category: networking
+tags:
+- preview
+difficulty: advanced
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:72e1478e777e696f4ddd0d1ca2a22f94227e49e5585c9d0f729c9286e28896b6
+  title_snapshot: '[In preview] Public Preview: Network Watcher Private Link support'
+  summary_snapshot: Azure Network Watcher VNet Flow Logs now supports flow log enrichment
+    for Azure Private Link Service, providing greater visibility into network traffic flowing
+    through Private Link Service. With this capability, Virtual Network Flow Logs retain backend
+    fl
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

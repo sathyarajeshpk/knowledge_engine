@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-169
+slug: in-preview-public-preview-ip-filtering-in-azure-managed
+title: '[In preview] Public Preview: IP filtering in Azure Managed Redis'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=577589
+announcement_url: https://azure.microsoft.com/updates?id=577589
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:2cb50c975fe6cb3aea4116891ad2c1d63a7a7be61748768e8da082abd9a43a5a
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e17f2b695f0dd115fac6600a0dc0d33a43e9803c6cdafcb9c18a6fd217dfb0d9
+  discovered_at: '2026-11-22T13:41:17.824135+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:e17f2b695f0dd115fac6600a0dc0d33a43e9803c6cdafcb9c18a6fd217dfb0d9
+tier: 2
+learning_priority: low
+category: databases
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:2cb50c975fe6cb3aea4116891ad2c1d63a7a7be61748768e8da082abd9a43a5a
+  title_snapshot: '[In preview] Public Preview: IP filtering in Azure Managed Redis'
+  summary_snapshot: Azure Managed Redis now supports adding firewall rules for accessing data,
+    and it gives you greater control over network access to your caches. You can restrict
+    connections to approved source IP addresses or Azure service tags, helping protect publicly
+    ac
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

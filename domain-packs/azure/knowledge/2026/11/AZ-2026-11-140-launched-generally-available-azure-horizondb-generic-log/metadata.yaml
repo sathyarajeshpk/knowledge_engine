@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-140
+slug: launched-generally-available-azure-horizondb-generic-log
+title: '[Launched] Generally Available: Azure HorizonDB Generic Log Analytics Integration'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579574
+announcement_url: https://azure.microsoft.com/updates?id=579574
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:2e3ed34228a4732bba3ccd85cc50a45aa9785e4f43df5d5ca789d4038bd63bd3
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:b2701c59394d912b9cc3e5b24daf5ce4b89c25b2743b430591e4b5ed66268f1a
+  discovered_at: '2026-11-22T13:41:17.821844+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:b2701c59394d912b9cc3e5b24daf5ce4b89c25b2743b430591e4b5ed66268f1a
+tier: 1
+learning_priority: high
+category: databases
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:2e3ed34228a4732bba3ccd85cc50a45aa9785e4f43df5d5ca789d4038bd63bd3
+  title_snapshot: '[Launched] Generally Available: Azure HorizonDB Generic Log Analytics Integration'
+  summary_snapshot: Azure HorizonDB now supports integration with Azure Monitor diagnostic
+    settings, enabling you to send database logs and diagnostic data to Azure Log Analytics.
+    This provides a centralized way to query and analyze database activity, troubleshoot issues,
+    an
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

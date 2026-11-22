@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-178
+slug: launched-generally-available-microsoft-entra-authentication
+title: '[Launched] Generally Available: Microsoft Entra authentication for Azure HorizonDB'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=575111
+announcement_url: https://azure.microsoft.com/updates?id=575111
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:69f405294eb6a6f78e922a0b1f222e135750e619152ba38bb77a5f46a2ade2a2
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:ea3b4dc4ed9d514c14864019ad9282f1d163c6fb3c3c02261ba2499566e79ae8
+  discovered_at: '2026-11-22T13:41:17.824388+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:ea3b4dc4ed9d514c14864019ad9282f1d163c6fb3c3c02261ba2499566e79ae8
+tier: 1
+learning_priority: high
+category: databases
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:69f405294eb6a6f78e922a0b1f222e135750e619152ba38bb77a5f46a2ade2a2
+  title_snapshot: '[Launched] Generally Available: Microsoft Entra authentication for Azure
+    HorizonDB'
+  summary_snapshot: Microsoft Entra authentication is now generally available for Azure HorizonDB,
+    providing a more secure, identity-based approach to database authentication. You can use
+    Microsoft Entra authentication to centrally manage identities and access instead of rel
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

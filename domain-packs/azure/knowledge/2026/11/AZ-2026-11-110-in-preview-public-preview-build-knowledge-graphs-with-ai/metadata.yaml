@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-110
+slug: in-preview-public-preview-build-knowledge-graphs-with-ai
+title: '[In preview] Public Preview: Build Knowledge Graphs with AI pipeline in Azure HorizonDB'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579602
+announcement_url: https://azure.microsoft.com/updates?id=579602
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:c804a03ca6fb17b39b5f695b52ab70e4048a6677c536256d5d135ccea1007476
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:7bf2fab1966fa0f142b76ea17d99ecda3ad4c2ce019faf302ae82a40bcf1e33f
+  discovered_at: '2026-11-22T13:41:17.821813+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:7bf2fab1966fa0f142b76ea17d99ecda3ad4c2ce019faf302ae82a40bcf1e33f
+tier: 2
+learning_priority: high
+category: databases
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:c804a03ca6fb17b39b5f695b52ab70e4048a6677c536256d5d135ccea1007476
+  title_snapshot: '[In preview] Public Preview: Build Knowledge Graphs with AI pipeline in
+    Azure HorizonDB'
+  summary_snapshot: Build connected, context-rich graph applications directly from your PostgreSQL
+    data with AI pipelines in Azure HorizonDB. The new knowledge graph capability uses AI
+    to identify entities, relationships, and properties from source data and construct a query
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

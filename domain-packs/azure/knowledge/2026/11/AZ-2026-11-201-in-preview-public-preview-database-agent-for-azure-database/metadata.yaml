@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-201
+slug: in-preview-public-preview-database-agent-for-azure-database
+title: '[In preview] Public Preview: Database Agent for Azure Database for PostgreSQL'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579579
+announcement_url: https://azure.microsoft.com/updates?id=579579
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-19
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:6185dcb1ab7e046ef96ae1b701f469fa256fe708b08e4a4aa6ba77074eec8bdb
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:c296d4e91f5d0c07be78262f6f42a100743228d9e59c26140b72c6349d1e6eaf
+  discovered_at: '2026-11-22T13:41:17.818643+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:c296d4e91f5d0c07be78262f6f42a100743228d9e59c26140b72c6349d1e6eaf
+tier: 2
+learning_priority: high
+category: databases
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:6185dcb1ab7e046ef96ae1b701f469fa256fe708b08e4a4aa6ba77074eec8bdb
+  title_snapshot: '[In preview] Public Preview: Database Agent for Azure Database for PostgreSQL'
+  summary_snapshot: Database Agent helps you detect, understand, and respond to database health
+    and performance issues more quickly in Azure Database for PostgreSQL. It proactively monitors
+    database health to identify issues, brings together database metrics, configuration,
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-137
+slug: in-preview-public-preview-documentdb-enabled-by-azure-arc
+title: '[In preview] Public Preview: DocumentDB enabled by Azure Arc'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578242
+announcement_url: https://azure.microsoft.com/updates?id=578242
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:c4cb7f83c918508e3d036100432a41ccadb7586581642827bb9f9485c2da5aa7
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:ae23c1808d27cd86141bd09b07324a12f592d715b8f1ef3e724e6a1169dcddaa
+  discovered_at: '2026-11-22T13:41:17.823730+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:ae23c1808d27cd86141bd09b07324a12f592d715b8f1ef3e724e6a1169dcddaa
+tier: 2
+learning_priority: high
+category: databases
+tags:
+- cosmos-db
+- kubernetes
+- preview
+difficulty: advanced
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:c4cb7f83c918508e3d036100432a41ccadb7586581642827bb9f9485c2da5aa7
+  title_snapshot: '[In preview] Public Preview: DocumentDB enabled by Azure Arc'
+  summary_snapshot: With the public preview of DocumentDB enabled by Azure Arc, you can deploy
+    DocumentDB on supported Azure Arc-enabled Kubernetes clusters across on-premises, edge,
+    and multicloud environments. Run MongoDB-compatible document workloads where applications
+    an
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

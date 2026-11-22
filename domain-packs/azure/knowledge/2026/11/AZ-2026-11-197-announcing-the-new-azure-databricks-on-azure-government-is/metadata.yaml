@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-197
+slug: announcing-the-new-azure-databricks-on-azure-government-is
+title: 'Announcing: The new Azure Databricks on Azure Government is now in Beta'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581645
+announcement_url: https://azure.microsoft.com/updates?id=581645
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-18
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:4edbf41fee43987da622aac1e622c4a8d9d8ed4e7c3e0b090f710c5419baf6f1
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:f98c454099838bcb3128e0427555f02ba60ab4f71f0a2789e624a6be610ecc6c
+  discovered_at: '2026-11-22T13:41:17.818721+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:f98c454099838bcb3128e0427555f02ba60ab4f71f0a2789e624a6be610ecc6c
+tier: 1
+learning_priority: low
+category: null
+tags: []
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:4edbf41fee43987da622aac1e622c4a8d9d8ed4e7c3e0b090f710c5419baf6f1
+  title_snapshot: 'Announcing: The new Azure Databricks on Azure Government is now in Beta'
+  summary_snapshot: A new Azure Databricks environment is now available in Beta on Microsoft
+    Azure Government. It brings the modern data and AI platform from global Azure to U.S.
+    public sector agencies and their partners, delivered as a first-party Azure service. The
+    Beta in
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

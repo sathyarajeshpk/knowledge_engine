@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-172
+slug: in-preview-public-preview-azure-application-gateway
+title: '[In preview] Public Preview: Azure Application Gateway confidential compute support'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579649
+announcement_url: https://azure.microsoft.com/updates?id=579649
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:85ece0095894b5812f1c9e58b5aecde65a5ca35924c81967df4a9408cb1ff2a9
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e4479787bdfce9b1fac4b65aa9f5eb61c42612d8009ba6578cb5b096befdea04
+  discovered_at: '2026-11-22T13:41:17.821739+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:e4479787bdfce9b1fac4b65aa9f5eb61c42612d8009ba6578cb5b096befdea04
+tier: 2
+learning_priority: low
+category: networking
+tags:
+- preview
+difficulty: advanced
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:85ece0095894b5812f1c9e58b5aecde65a5ca35924c81967df4a9408cb1ff2a9
+  title_snapshot: '[In preview] Public Preview: Azure Application Gateway confidential compute
+    support'
+  summary_snapshot: Azure Application Gateway confidential compute helps organizations protect
+    sensitive data not only in transit, but also while the gateway processes it. By running
+    the Application Gateway data plane in a confidential computing environment, decrypted
+    reques
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

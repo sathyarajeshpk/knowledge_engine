@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-171
+slug: in-preview-public-preview-azure-monitor-traces-and-trace
+title: '[In preview] Public Preview: Azure Monitor traces and Trace Analytics'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580184
+announcement_url: https://azure.microsoft.com/updates?id=580184
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:a4dd95fd129cd2ac83262340dfc6b890bbf47831e742dea21627806404ac6330
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e39b78c242f7e4c96f16ca37f490540ea0d4079bfec53ec59536858e5e0e282b
+  discovered_at: '2026-11-22T13:41:17.821279+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:e39b78c242f7e4c96f16ca37f490540ea0d4079bfec53ec59536858e5e0e282b
+tier: 2
+learning_priority: medium
+category: monitoring
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:a4dd95fd129cd2ac83262340dfc6b890bbf47831e742dea21627806404ac6330
+  title_snapshot: '[In preview] Public Preview: Azure Monitor traces and Trace Analytics'
+  summary_snapshot: You can now analyze and compare thousands of traces, isolate the transactions
+    that matter, and move from trends to root cause with advanced distributed tracing within
+    Azure Monitor Application Insights.Azure Monitor traces (preview) provides a dedicated
+    t
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

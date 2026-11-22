@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-138
+slug: in-preview-public-preview-azure-sql-database-container
+title: '[In preview] Public Preview: Azure SQL Database container provisioning in SQL Server
+  Management Studio'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579665
+announcement_url: https://azure.microsoft.com/updates?id=579665
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:6b662084007323e45f48118ce09461c5da5bbc448b9d67a6644d4316845b0ddb
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:afcd332058f55a187f642ffd9a6730a34f1f26194dcf3e3c43650a06ee66e038
+  discovered_at: '2026-11-22T13:41:17.821668+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:afcd332058f55a187f642ffd9a6730a34f1f26194dcf3e3c43650a06ee66e038
+tier: 2
+learning_priority: medium
+category: databases
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:6b662084007323e45f48118ce09461c5da5bbc448b9d67a6644d4316845b0ddb
+  title_snapshot: '[In preview] Public Preview: Azure SQL Database container provisioning
+    in SQL Server Management Studio'
+  summary_snapshot: Now in public preview, you can provision an Azure SQL Database development
+    environment in seconds directly from SQL Server Management Studio (SSMS), with no Azure
+    subscription, credit card, or existing database required.Azure SQL Database container
+    brings
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

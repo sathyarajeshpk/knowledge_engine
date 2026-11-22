@@ -19,10 +19,13 @@
 | [MSF-2026-02-002](../knowledge/2026/02/MSF-2026-02-002-top-sessions-you-won-t-want-to-miss-at-the-microsoft-fabric) | Top sessions you won’t want to miss at the Microsoft Fabric Community Conference 2026 | 2026-02-03 | fabric-blog |
 | [MSF-2025-12-001](../knowledge/2025/12/MSF-2025-12-001-fabcon-and-sqlcon-from-workshops-and-keynotes-to-demos-and) | FabCon and SQLCon: From workshops and keynotes to demos and deep dives | 2025-12-17 | fabric-blog |
 
-## fabric-whats-new (115)
+## fabric-whats-new (118)
 
 | ID | Title | Published | Source |
 |---|---|---|---|
+| [MSF-2026-10-005](../knowledge/2026/10/MSF-2026-10-005-database-hub-preview) | Database Hub | 2026-11-01 | fabric-whats-new |
+| [MSF-2026-11-007](../knowledge/2026/11/MSF-2026-11-007-microsoft-fabric-roadmap) | Microsoft Fabric roadmap | 2026-11-01 | fabric-whats-new |
+| [MSF-2026-11-008](../knowledge/2026/11/MSF-2026-11-008-publish-business-events-from-an-eventstream) | Publish business events from an eventstream | 2026-11-01 | fabric-whats-new |
 | [MSF-2026-09-002](../knowledge/2026/09/MSF-2026-09-002-fabric-data-warehouse-ai-functions-and-power-bi) | Fabric Data Warehouse AI functions and Power BI | 2026-09-01 | fabric-whats-new |
 | [MSF-2026-09-003](../knowledge/2026/09/MSF-2026-09-003-ci-cd-guidance-and-tutorials-for-microsoft-fabric) | CI/CD guidance and tutorials for Microsoft Fabric | 2026-09-01 | fabric-whats-new |
 | [MSF-2026-09-006](../knowledge/2026/09/MSF-2026-09-006-adbc-drivers-for-supported-power-bi-and-fabric-connectors) | ADBC drivers for supported Power BI and Fabric connectors | 2026-09-01 | fabric-whats-new |
@@ -124,7 +127,6 @@
 | [MSF-2026-10-002](../knowledge/2026/10/MSF-2026-10-002-refresh-sql-analytics-endpoint-activity-preview) | Refresh SQL analytics endpoint activity (Preview) | — | fabric-whats-new |
 | [MSF-2026-10-003](../knowledge/2026/10/MSF-2026-10-003-fabric-apps-functions-and-connectors-preview) | Fabric Apps functions and connectors (Preview) | — | fabric-whats-new |
 | [MSF-2026-10-004](../knowledge/2026/10/MSF-2026-10-004-ai-assisted-synapse-to-fabric-migration-skills-preview) | AI-assisted Synapse to Fabric migration skills (Preview) | — | fabric-whats-new |
-| [MSF-2026-10-005](../knowledge/2026/10/MSF-2026-10-005-database-hub-preview) | Database Hub (Preview) | — | fabric-whats-new |
 | [MSF-2026-10-006](../knowledge/2026/10/MSF-2026-10-006-native-planning-engine-preview) | Native Planning Engine (Preview) | — | fabric-whats-new |
 | [MSF-2026-10-007](../knowledge/2026/10/MSF-2026-10-007-data-security-posture-management-dspm-for-ai-for-fabric) | Data Security Posture Management (DSPM) for AI for Fabric (Preview) | — | fabric-whats-new |
 | [MSF-2026-10-008](../knowledge/2026/10/MSF-2026-10-008-overview-of-onelake-table-apis) | Overview of OneLake table APIs | — | fabric-whats-new |
@@ -138,11 +140,14 @@
 | [MSF-2026-10-016](../knowledge/2026/10/MSF-2026-10-016-onelake-catalog-table-discovery-preview) | OneLake Catalog table discovery (Preview) | — | fabric-whats-new |
 | [MSF-2026-10-017](../knowledge/2026/10/MSF-2026-10-017-manage-surge-protection-for-fabric-capacities) | Manage surge protection for Fabric capacities | — | fabric-whats-new |
 | [MSF-2026-10-018](../knowledge/2026/10/MSF-2026-10-018-native-execution-engine-json-acceleration-preview) | Native Execution Engine JSON acceleration (Preview) | — | fabric-whats-new |
+| [MSF-2026-11-020](../knowledge/2026/11/MSF-2026-11-020-fabric-horizondb-preview) | Fabric HorizonDB (Preview) | — | fabric-whats-new |
 
 ## fabric-whats-new-markdown (198)
 
 | ID | Title | Published | Source |
 |---|---|---|---|
+| [MSF-2026-05-009](../knowledge/2026/05/MSF-2026-05-009-new-sql-analytics-endpoint-metadata-sync-option-preview) | New metadata sync on SQL analytics endpoint | 2026-11-01 | fabric-whats-new-markdown |
+| [MSF-2026-05-016](../knowledge/2026/05/MSF-2026-05-016-mapping-data-flow-transforms-in-dataflow-gen2-preview) | Mapping data flow transforms in Dataflow Gen2 | 2026-11-01 | fabric-whats-new-markdown |
 | [MSF-2026-07-001](../knowledge/2026/07/MSF-2026-07-001-rayfin-ama-recap) | Rayfin AMA recap | 2026-07-01 | fabric-whats-new-markdown |
 | [MSF-2026-07-003](../knowledge/2026/07/MSF-2026-07-003-fabric-runtime-release-channels) | Fabric Runtime Release Channels | 2026-07-01 | fabric-whats-new-markdown |
 | [MSF-2026-07-004](../knowledge/2026/07/MSF-2026-07-004-dataverse-fabric-link-improvements) | Dataverse Fabric Link | 2026-07-01 | fabric-whats-new-markdown |
@@ -222,11 +227,9 @@
 | [MSF-2026-05-002](../knowledge/2026/05/MSF-2026-05-002-data-agent-support-for-eventhouse-functions-materialized) | Data Agent | — | fabric-whats-new-markdown |
 | [MSF-2026-05-006](../knowledge/2026/05/MSF-2026-05-006-eventstream-business-events-publisher-preview) | Eventstream now publishes Business Events | — | fabric-whats-new-markdown |
 | [MSF-2026-05-008](../knowledge/2026/05/MSF-2026-05-008-custom-authorization-for-api-for-graphql-preview) | Authorizer User Data Functions for API for GraphQL (Preview) | — | fabric-whats-new-markdown |
-| [MSF-2026-05-009](../knowledge/2026/05/MSF-2026-05-009-new-sql-analytics-endpoint-metadata-sync-option-preview) | new SQL analytics endpoint metadata sync option | — | fabric-whats-new-markdown |
 | [MSF-2026-05-011](../knowledge/2026/05/MSF-2026-05-011-configurable-data-retention-in-fabric-data-warehouse-preview) | Configurable data retention (Preview) in Fabric Data Warehouse | — | fabric-whats-new-markdown |
 | [MSF-2026-05-012](../knowledge/2026/05/MSF-2026-05-012-custom-live-pools-for-fabric-data-engineering-preview) | Custom Live Pools for Fabric Data Engineering (Preview) | — | fabric-whats-new-markdown |
 | [MSF-2026-05-015](../knowledge/2026/05/MSF-2026-05-015-refresh-materialized-lake-view-activity-in-data-factory) | Refresh Materialized Lake View activity in Fabric Data Factory pipelines | — | fabric-whats-new-markdown |
-| [MSF-2026-05-016](../knowledge/2026/05/MSF-2026-05-016-mapping-data-flow-transforms-in-dataflow-gen2-preview) | Mapping data flow transforms in Dataflow Gen2 (Preview) | — | fabric-whats-new-markdown |
 | [MSF-2026-05-021](../knowledge/2026/05/MSF-2026-05-021-resource-profiles-in-fabric-data-engineering-preview) | Resource Profiles in Fabric Data Engineering (Preview) | — | fabric-whats-new-markdown |
 | [MSF-2026-05-022](../knowledge/2026/05/MSF-2026-05-022-service-principal-support-for-fabric-data-agents-preview) | Fabric data agents now support service principal (SPN) authentication | — | fabric-whats-new-markdown |
 | [MSF-2026-05-023](../knowledge/2026/05/MSF-2026-05-023-my-queries-in-dataflow-gen2-preview) | My queries (Preview) | — | fabric-whats-new-markdown |
@@ -342,7 +345,7 @@
 | [MSF-2026-08-104](../knowledge/2026/08/MSF-2026-08-104-folder-rest-api-preview) | workspace folders | — | fabric-whats-new-markdown |
 | [MSF-2026-08-106](../knowledge/2026/08/MSF-2026-08-106-upsert-to-delta-table-with-lakehouse-connector-preview) | Configure Lakehouse in a copy activity | — | fabric-whats-new-markdown |
 
-## powerbi-whats-new (21)
+## powerbi-whats-new (41)
 
 | ID | Title | Published | Source |
 |---|---|---|---|
@@ -367,13 +370,33 @@
 | [MSF-2026-11-004](../knowledge/2026/11/MSF-2026-11-004-gantt-visual) | Gantt visual | — | powerbi-whats-new |
 | [MSF-2026-11-005](../knowledge/2026/11/MSF-2026-11-005-embed-power-bi-content-in-microsoft-teams) | Embed Power BI content in Microsoft Teams | — | powerbi-whats-new |
 | [MSF-2026-11-006](../knowledge/2026/11/MSF-2026-11-006-power-bi-report-skill) | Power BI Report skill | — | powerbi-whats-new |
+| [MSF-2026-11-009](../knowledge/2026/11/MSF-2026-11-009-embed-power-bi-content-in-sharepoint-online) | Embed Power BI content in SharePoint Online | — | powerbi-whats-new |
+| [MSF-2026-11-010](../knowledge/2026/11/MSF-2026-11-010-org-app-multitasking) | Org app multitasking | — | powerbi-whats-new |
+| [MSF-2026-11-011](../knowledge/2026/11/MSF-2026-11-011-view-power-bi-files-in-onedrive-and-sharepoint) | View Power BI files in OneDrive and SharePoint | — | powerbi-whats-new |
+| [MSF-2026-11-012](../knowledge/2026/11/MSF-2026-11-012-apps-page-updates) | Apps page updates | — | powerbi-whats-new |
+| [MSF-2026-11-013](../knowledge/2026/11/MSF-2026-11-013-visual-style-presets) | Visual style presets | — | powerbi-whats-new |
+| [MSF-2026-11-014](../knowledge/2026/11/MSF-2026-11-014-semantic-views) | Semantic views | — | powerbi-whats-new |
+| [MSF-2026-11-015](../knowledge/2026/11/MSF-2026-11-015-card-visuals) | Card visuals | — | powerbi-whats-new |
+| [MSF-2026-11-016](../knowledge/2026/11/MSF-2026-11-016-org-app-audience-conversion) | Org app audience conversion | — | powerbi-whats-new |
+| [MSF-2026-11-017](../knowledge/2026/11/MSF-2026-11-017-install-the-power-bi-add-in-for-powerpoint) | Install the Power BI add-in for PowerPoint | — | powerbi-whats-new |
+| [MSF-2026-11-018](../knowledge/2026/11/MSF-2026-11-018-visual-action-buttons) | Visual action buttons | — | powerbi-whats-new |
+| [MSF-2026-11-019](../knowledge/2026/11/MSF-2026-11-019-create-deployment-rules) | Create deployment rules | — | powerbi-whats-new |
+| [MSF-2026-11-021](../knowledge/2026/11/MSF-2026-11-021-copilot-for-power-bi-apps) | Copilot for Power BI apps | — | powerbi-whats-new |
+| [MSF-2026-11-022](../knowledge/2026/11/MSF-2026-11-022-interact-with-a-report-in-editing-view) | Interact with a report in editing view | — | powerbi-whats-new |
+| [MSF-2026-11-023](../knowledge/2026/11/MSF-2026-11-023-org-app-navigation-ordering) | Org app navigation ordering | — | powerbi-whats-new |
+| [MSF-2026-11-024](../knowledge/2026/11/MSF-2026-11-024-create-accessible-reports) | Create accessible reports | — | powerbi-whats-new |
+| [MSF-2026-11-025](../knowledge/2026/11/MSF-2026-11-025-create-custom-report-themes) | Create custom report themes | — | powerbi-whats-new |
+| [MSF-2026-11-026](../knowledge/2026/11/MSF-2026-11-026-get-started-with-azure-maps-in-power-bi) | Get started with Azure Maps in Power BI | — | powerbi-whats-new |
+| [MSF-2026-11-027](../knowledge/2026/11/MSF-2026-11-027-new-power-query-experience-limitations) | New Power Query experience limitations | — | powerbi-whats-new |
+| [MSF-2026-11-028](../knowledge/2026/11/MSF-2026-11-028-copilot-in-power-bi-and-fabric) | Copilot in Power BI and Fabric | — | powerbi-whats-new |
+| [MSF-2026-11-029](../knowledge/2026/11/MSF-2026-11-029-slicers-in-power-bi) | Slicers in Power BI | — | powerbi-whats-new |
 
 ## powerbi-whats-new-markdown (14)
 
 | ID | Title | Published | Source |
 |---|---|---|---|
 | [MSF-2026-08-004](../knowledge/2026/08/MSF-2026-08-004-visuals-calculations-lookup-function-now-supports-inferred) | Using visual calculations | — | powerbi-whats-new-markdown |
-| [MSF-2026-08-032](../knowledge/2026/08/MSF-2026-08-032-simplified-title-spacing-for-visuals) | Customize visualization titles in Power BI reports | — | powerbi-whats-new-markdown |
+| [MSF-2026-08-032](../knowledge/2026/08/MSF-2026-08-032-simplified-title-spacing-for-visuals) | Customize visualization titles, backgrounds, and legends | — | powerbi-whats-new-markdown |
 | [MSF-2026-08-034](../knowledge/2026/08/MSF-2026-08-034-conditional-formatting-for-line-charts-and-legends) | Conditional formatting in Power BI visuals | — | powerbi-whats-new-markdown |
 | [MSF-2026-08-037](../knowledge/2026/08/MSF-2026-08-037-report-page-tab-navigation-improvements-generally-available) | Report view in Power BI Desktop | — | powerbi-whats-new-markdown |
 | [MSF-2026-08-040](../knowledge/2026/08/MSF-2026-08-040-org-app-audiences-are-now-in-mobile-apps) | View org apps in the Power BI mobile apps | — | powerbi-whats-new-markdown |

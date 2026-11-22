@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-06-143
+slug: launched-generally-available-snapshot-backup-for-sql-server
+title: '[Launched] Generally Available: Snapshot backup for SQL Server in Azure VMs'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=564668
+announcement_url: https://azure.microsoft.com/updates?id=564668
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-06-02
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:bb9a22a6a02bb5784bd24a3b97675f56f41646fe3b2a13bfef85a1b97a4ffea3
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:40e56c2e79e4adf209a668e1d3da00586e0d5543994446e5953b0a584266a245
+  discovered_at: '2026-11-22T13:41:17.819622+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:40e56c2e79e4adf209a668e1d3da00586e0d5543994446e5953b0a584266a245
+tier: 1
+learning_priority: medium
+category: compute
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:bb9a22a6a02bb5784bd24a3b97675f56f41646fe3b2a13bfef85a1b97a4ffea3
+  title_snapshot: '[Launched] Generally Available: Snapshot backup for SQL Server in Azure
+    VMs'
+  summary_snapshot: Azure Backup now supports snapshot-based backup for SQL Server running
+    on Azure Virtual Machines. This new capability uses Azure disk snapshots combined with
+    native SQL transaction log backups to deliver near-instant, low-impact full backups for
+    large SQL
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

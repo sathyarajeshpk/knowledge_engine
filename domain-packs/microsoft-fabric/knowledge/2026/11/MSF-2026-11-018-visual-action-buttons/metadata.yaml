@@ -1,0 +1,60 @@
+schema_version: 1
+id: MSF-2026-11-018
+slug: visual-action-buttons
+title: Visual action buttons
+source_name: powerbi-whats-new
+source_url: https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualizations-action-buttons
+announcement_url: https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualizations-action-buttons
+identity_confidence: high
+source_authority: official-microsoft
+published_date: null
+discovered_date: 2026-11-22
+date_confidence: inferred
+date_precision: day
+content_hash: sha256:c01f19713cf1315f063cdfd2d2eafbdcbc9586f8a207deffb34b69cc5fb7900d
+provenance:
+  source_name: powerbi-whats-new
+  source_representation: html
+  adapter_type: html
+  parser_version: 1
+  extraction_method: html-table-row
+  identity_basis: canonical-url
+  identity_key: sha256:66c5e3cc3f81e181da6de47269ae78cad4c8c6cc2bce5a1d7e6cc21df0d9f53f
+  discovered_at: '2026-11-22T13:41:22.021757+00:00'
+  source_role: primary
+  selector: h2[Reporting] > table > tr (no date cell)
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:66c5e3cc3f81e181da6de47269ae78cad4c8c6cc2bce5a1d7e6cc21df0d9f53f
+tier: 2
+learning_priority: low
+category: power-bi
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:c01f19713cf1315f063cdfd2d2eafbdcbc9586f8a207deffb34b69cc5fb7900d
+  title_snapshot: Visual action buttons
+  summary_snapshot: Table and matrix filtering from visual action buttons (Preview) Use the
+    Filter action button on a table or matrix to adjust its visual-level filters directly
+    on the visual. Page and report filters remain in the Filters pane. For more information,
+    see Visual action buttons. ✔️
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-180
+slug: in-preview-public-preview-azure-network-watcher-packet
+title: '[In preview] Public Preview: Azure Network Watcher – Packet capture insights'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578172
+announcement_url: https://azure.microsoft.com/updates?id=578172
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:6453b5f1698b317bc1cb77a302b99966ae71a72d22aa6cb6ec7d78bdd80c4496
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:f1787a4bf8c9e7df142fa339c746346ccffca42cbf5e79967555737c2dbc3244
+  discovered_at: '2026-11-22T13:41:17.823837+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:f1787a4bf8c9e7df142fa339c746346ccffca42cbf5e79967555737c2dbc3244
+tier: 2
+learning_priority: low
+category: monitoring
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:6453b5f1698b317bc1cb77a302b99966ae71a72d22aa6cb6ec7d78bdd80c4496
+  title_snapshot: '[In preview] Public Preview: Azure Network Watcher – Packet capture insights'
+  summary_snapshot: Packet capture Insights uses AI-assisted analysis to surface key findings
+    from packet captures and can ingest structured protocol logs into log analytics ingestion
+    for deeper investigation. Packet capture insights help make capture data more accessible
+    by
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

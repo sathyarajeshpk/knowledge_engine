@@ -1,0 +1,63 @@
+schema_version: 1
+id: AZ-2026-11-051
+slug: launched-generally-available-microsoft-agent-365
+title: '[Launched] Generally Available: Microsoft Agent 365 integration with Azure API Management
+  and Azure AI Gateway'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580055
+announcement_url: https://azure.microsoft.com/updates?id=580055
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:ba841edf44831ad73ad37de3e770ed93a0f504439ced5210c4214bcbb8853c42
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:273f682ed84bd8588dfb21cb963605eb119ae9602464dd2f44f90c65e38c2a8c
+  discovered_at: '2026-11-22T13:41:17.821383+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:273f682ed84bd8588dfb21cb963605eb119ae9602464dd2f44f90c65e38c2a8c
+tier: 1
+learning_priority: high
+category: ai-machine-learning
+tags:
+- ai
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:ba841edf44831ad73ad37de3e770ed93a0f504439ced5210c4214bcbb8853c42
+  title_snapshot: '[Launched] Generally Available: Microsoft Agent 365 integration with Azure
+    API Management and Azure AI Gateway'
+  summary_snapshot: The integration between Microsoft Agent 365 and Azure API Management is
+    now generally available, enabling organizations to centrally govern AI agents and MCP
+    tools while enforcing security and access policies at runtime through Azure API Management
+    and Az
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

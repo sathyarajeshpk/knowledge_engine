@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-196
+slug: in-preview-public-preview-ai-bot-ruleset-for-azure-front
+title: '[In preview] Public Preview: AI bot ruleset for Azure Front Door Premium WAF'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581604
+announcement_url: https://azure.microsoft.com/updates?id=581604
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-18
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:dccbbc852eaffb55ef703d8f1c5d86072f13f2240b9b413df09b32351b36f5e8
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e01821427177b2cf4bb480ce6e87d0eb9cd4f0580090145f1e519c85bc39840c
+  discovered_at: '2026-11-22T13:41:17.818683+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:e01821427177b2cf4bb480ce6e87d0eb9cd4f0580090145f1e519c85bc39840c
+tier: 2
+learning_priority: low
+category: networking
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:dccbbc852eaffb55ef703d8f1c5d86072f13f2240b9b413df09b32351b36f5e8
+  title_snapshot: '[In preview] Public Preview: AI bot ruleset for Azure Front Door Premium
+    WAF'
+  summary_snapshot: Announcing the public preview of the AI bot ruleset for Azure Web Application
+    Firewall (WAF) on Azure Front Door Premium. AI crawlers and agents visit your site for
+    different reasons, and you may want to allow some but not others. Robots.txt only works
+    wh
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-095
+slug: launched-generally-available-azure-red-hat-openshift-with
+title: '[Launched] Generally Available: Azure Red Hat OpenShift with hosted control planes'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580136
+announcement_url: https://azure.microsoft.com/updates?id=580136
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:57ab3a378776eb9b4003d7b2e20c3cfca4bcf87166125fd522d13980eba18f74
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:66904dba5dba22edcd036d0944a76126d0405f12a952a4a22678d56151636551
+  discovered_at: '2026-11-22T13:41:17.821314+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:66904dba5dba22edcd036d0944a76126d0405f12a952a4a22678d56151636551
+tier: 1
+learning_priority: low
+category: null
+tags:
+- ga
+difficulty: beginner
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:57ab3a378776eb9b4003d7b2e20c3cfca4bcf87166125fd522d13980eba18f74
+  title_snapshot: '[Launched] Generally Available: Azure Red Hat OpenShift with hosted control
+    planes'
+  summary_snapshot: Today, we are excited to announce the general availability of Microsoft
+    Azure Red Hat OpenShift with hosted control planes. This new deployment option separates
+    the OpenShift control plane from the worker nodes running your applications. The control
+    plane
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

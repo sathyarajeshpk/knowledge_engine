@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-080
+slug: in-preview-public-preview-azure-sql-updates-for-mid
+title: '[In preview] Public Preview: Azure SQL updates for mid-November 2026'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=579359
+announcement_url: https://azure.microsoft.com/updates?id=579359
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-17
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:e70b8419507322d2c90a819b1d7c76f2349d81ee27c2169742355a4d9ac27470
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:500fc0464a2dde85b92cb0e5acbb39a0c2889f04cb21a0606e9fc1bc4a4770eb
+  discovered_at: '2026-11-22T13:41:17.822106+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:500fc0464a2dde85b92cb0e5acbb39a0c2889f04cb21a0606e9fc1bc4a4770eb
+tier: 2
+learning_priority: medium
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:e70b8419507322d2c90a819b1d7c76f2349d81ee27c2169742355a4d9ac27470
+  title_snapshot: '[In preview] Public Preview: Azure SQL updates for mid-November 2026'
+  summary_snapshot: 'In mid-November 2026, the following updates and enhancements were made
+    to Azure SQL: In SSMS, the new Create and Apply wizards make it simpler to create and
+    use .dacpac and .bacpac files. The new feature consolidates and replaces the var'
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}

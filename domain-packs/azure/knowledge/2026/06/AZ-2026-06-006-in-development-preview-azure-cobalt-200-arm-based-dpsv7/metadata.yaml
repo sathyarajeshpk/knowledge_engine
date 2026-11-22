@@ -1,7 +1,7 @@
 schema_version: 1
 id: AZ-2026-06-006
 slug: in-development-preview-azure-cobalt-200-arm-based-dpsv7
-title: '[In development] Preview: Azure Cobalt 200 Arm-based Dpsv7, Dplsv7, Epsv7, Mpsv4,
+title: '[Launched] Generally Available: Azure Cobalt 200 Arm-based Dpsv7, Dplsv7, Epsv7, Mpsv4,
   and Lpsv5-series Virtual Machines'
 source_name: azure-updates
 source_url: https://azure.microsoft.com/updates?id=564451
@@ -12,7 +12,7 @@ published_date: 2026-06-02
 discovered_date: 2026-08-01
 date_confidence: exact
 date_precision: day
-content_hash: sha256:be4e9c9ddce5e73bd27c16f3c0a69c998651a270998493255f7c5d9967325823
+content_hash: sha256:1529fdf3c9eef916eafddab3b681425fd052026d8a8dc57bb977c1301268a297
 provenance:
   source_name: azure-updates
   source_representation: rss
@@ -59,4 +59,18 @@ revisions:
     deliver significant enhancements over the previous generation Cobalt 100 VMs, offering
     improv
   run_id: run-2026-08-01T21-26-58Z
+- revision: 2
+  date: 2026-11-22
+  changed_fields:
+  - content_hash
+  - title
+  summary: Source retitled and rewrote the summary
+  content_hash: sha256:1529fdf3c9eef916eafddab3b681425fd052026d8a8dc57bb977c1301268a297
+  title_snapshot: '[Launched] Generally Available: Azure Cobalt 200 Arm-based Dpsv7, Dplsv7,
+    Epsv7, Mpsv4, and Lpsv5-series Virtual Machines'
+  summary_snapshot: The general purpose Dpsv7 and Dplsv7, memory-optimized Epsv7, high-memory
+    Mpsv4, and dense storage Lpsv5 VMs are now generally available. These virtual machines
+    deliver significant enhancements over the previous generation Cobalt 100 VMs, offering
+    improve
+  run_id: run-2026-11-22T13-41-17Z
 generation: {}

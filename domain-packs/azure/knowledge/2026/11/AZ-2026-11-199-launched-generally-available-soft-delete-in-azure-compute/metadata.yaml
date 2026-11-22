@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-199
+slug: launched-generally-available-soft-delete-in-azure-compute
+title: '[Launched] Generally Available: Soft delete in Azure Compute Gallery'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581907
+announcement_url: https://azure.microsoft.com/updates?id=581907
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-19
+discovered_date: 2026-11-22
+date_confidence: exact
+date_precision: day
+content_hash: sha256:60a1457e15bbe8fc945356640449e191b294685de8323f59a4694d1f42e6c4d6
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:5d453f693a6f3eb24236eff96c771f89c84ae587eea0e9e1e6465e45d8a5aaf4
+  discovered_at: '2026-11-22T13:41:17.818519+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-22T13-41-17Z
+url_hash: sha256:5d453f693a6f3eb24236eff96c771f89c84ae587eea0e9e1e6465e45d8a5aaf4
+tier: 1
+learning_priority: low
+category: null
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-22
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:60a1457e15bbe8fc945356640449e191b294685de8323f59a4694d1f42e6c4d6
+  title_snapshot: '[Launched] Generally Available: Soft delete in Azure Compute Gallery'
+  summary_snapshot: Soft delete in Azure Compute Gallery is now generally available, so you
+    can recover image versions that were deleted by accident. You can set a retention period
+    of 7 to 365 days. During retention, you can still deploy from soft-deleted images (API
+    version
+  run_id: run-2026-11-22T13-41-17Z
+generation: {}
