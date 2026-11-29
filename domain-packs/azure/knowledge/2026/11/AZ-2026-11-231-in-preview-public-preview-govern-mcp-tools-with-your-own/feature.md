@@ -1,0 +1,5 @@
+# [In preview] Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service
+
+In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that your organization manages. Configure the MCP route in the gateway first, then enter the gateway-routed en
+
+Source: [azure-updates](https://azure.microsoft.com/updates?id=581498)

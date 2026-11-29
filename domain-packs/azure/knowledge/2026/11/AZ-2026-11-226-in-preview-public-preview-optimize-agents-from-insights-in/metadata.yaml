@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-226
+slug: in-preview-public-preview-optimize-agents-from-insights-in
+title: '[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581483
+announcement_url: https://azure.microsoft.com/updates?id=581483
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-24
+discovered_date: 2026-11-29
+date_confidence: exact
+date_precision: day
+content_hash: sha256:d6244b9cb9d9514115ce22ea80d586436a292183d97d2c98a6a1162c678fc977
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:008719ce42e973c82d99e9494699ee9977d71eee9fbaeec07ec7e83f3077eab5
+  discovered_at: '2026-11-29T14:39:43.785987+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-29T14-39-43Z
+url_hash: sha256:008719ce42e973c82d99e9494699ee9977d71eee9fbaeec07ec7e83f3077eab5
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-29
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:d6244b9cb9d9514115ce22ea80d586436a292183d97d2c98a6a1162c678fc977
+  title_snapshot: '[In preview] Public Preview: Optimize agents from insights in Foundry Agent
+    Service'
+  summary_snapshot: Optimization from insights is in public preview in Foundry Agent Service.
+    In the Foundry portal, start from an eligible insight in a prompt-agent trace to generate
+    and evaluate candidate changes to the agent's instructions and function-calling tool descri
+  run_id: run-2026-11-29T14-39-43Z
+generation: {}

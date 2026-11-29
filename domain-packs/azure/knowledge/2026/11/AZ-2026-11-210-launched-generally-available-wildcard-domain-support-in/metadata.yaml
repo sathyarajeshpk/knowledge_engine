@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-210
+slug: launched-generally-available-wildcard-domain-support-in
+title: '[Launched] Generally Available: Wildcard domain support in Azure Firewall network
+  rules'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=582030
+announcement_url: https://azure.microsoft.com/updates?id=582030
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-23
+discovered_date: 2026-11-29
+date_confidence: exact
+date_precision: day
+content_hash: sha256:295ad6a30661b52b0e9b2f0320c875d3c2daa54c2f94c7345ae6c0a125641f41
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:32c345a6b7325790dc81270c98a49048dc4b10f9c99b98573bbbb6acd0106ee9
+  discovered_at: '2026-11-29T14:39:43.786604+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-29T14-39-43Z
+url_hash: sha256:32c345a6b7325790dc81270c98a49048dc4b10f9c99b98573bbbb6acd0106ee9
+tier: 1
+learning_priority: low
+category: networking
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-29
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:295ad6a30661b52b0e9b2f0320c875d3c2daa54c2f94c7345ae6c0a125641f41
+  title_snapshot: '[Launched] Generally Available: Wildcard domain support in Azure Firewall
+    network rules'
+  summary_snapshot: Wildcard domain support in Azure Firewall network rules is now generally
+    available. This capability enables customers to use wildcard patterns, such as *.contoso.com,
+    when defining FQDN-based network rules. Wildcard support makes it easier to secure desti
+  run_id: run-2026-11-29T14-39-43Z
+generation: {}

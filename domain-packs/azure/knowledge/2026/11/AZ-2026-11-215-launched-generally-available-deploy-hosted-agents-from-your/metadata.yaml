@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-215
+slug: launched-generally-available-deploy-hosted-agents-from-your
+title: '[Launched] Generally Available: Deploy hosted agents from your own container registry
+  in Foundry Toolkit for VS Code'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581478
+announcement_url: https://azure.microsoft.com/updates?id=581478
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-23
+discovered_date: 2026-11-29
+date_confidence: exact
+date_precision: day
+content_hash: sha256:a783c42fd364a78553a0c4f4fd47c3b6e6fc93998340011f1461997f1af50a19
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:705c7e7b27336fbf19af1a02c36465466e8b2524e917f809524b4e3471e41a7a
+  discovered_at: '2026-11-29T14:39:43.786579+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-29T14-39-43Z
+url_hash: sha256:705c7e7b27336fbf19af1a02c36465466e8b2524e917f809524b4e3471e41a7a
+tier: 1
+learning_priority: medium
+category: null
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-29
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:a783c42fd364a78553a0c4f4fd47c3b6e6fc93998340011f1461997f1af50a19
+  title_snapshot: '[Launched] Generally Available: Deploy hosted agents from your own container
+    registry in Foundry Toolkit for VS Code'
+  summary_snapshot: Foundry Toolkit for Visual Studio Code now deploys hosted agents from
+    prebuilt images in customer-managed container registries, including registries other than
+    Azure Container Registry. Choose the matching registry connection in your Foundry project;
+    the
+  run_id: run-2026-11-29T14-39-43Z
+generation: {}

@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-227
+slug: in-preview-public-preview-native-a2a-passthrough-for-hosted
+title: '[In preview] Public Preview: Native A2A passthrough for hosted agents in Foundry Agent
+  Service'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581313
+announcement_url: https://azure.microsoft.com/updates?id=581313
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-24
+discovered_date: 2026-11-29
+date_confidence: exact
+date_precision: day
+content_hash: sha256:f9da9321b00f05ce3508cdcd1e747dc7a56a7659de04cbaa391c12887a53a849
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:01d4e0260a03c9d0e61c89e0054aabd0cc226020ac3bce19d804f3afabcb73d6
+  discovered_at: '2026-11-29T14:39:43.786091+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-29T14-39-43Z
+url_hash: sha256:01d4e0260a03c9d0e61c89e0054aabd0cc226020ac3bce19d804f3afabcb73d6
+tier: 2
+learning_priority: low
+category: null
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-29
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:f9da9321b00f05ce3508cdcd1e747dc7a56a7659de04cbaa391c12887a53a849
+  title_snapshot: '[In preview] Public Preview: Native A2A passthrough for hosted agents in
+    Foundry Agent Service'
+  summary_snapshot: Bring your existing Agent2Agent (A2A) agents to Agent Service without
+    a protocol conversion layer.Previously, Agent Service converted incoming A2A requests
+    to the Responses protocol. With A2A passthrough, Agent Service forwards native A2A requests
+    directl
+  run_id: run-2026-11-29T14-39-43Z
+generation: {}

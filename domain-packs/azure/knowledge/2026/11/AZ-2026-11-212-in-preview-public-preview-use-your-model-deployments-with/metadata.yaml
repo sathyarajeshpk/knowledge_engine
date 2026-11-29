@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-212
+slug: in-preview-public-preview-use-your-model-deployments-with
+title: '[In preview] Public Preview: Use your model deployments with model router in Microsoft
+  Foundry'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581388
+announcement_url: https://azure.microsoft.com/updates?id=581388
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-23
+discovered_date: 2026-11-29
+date_confidence: exact
+date_precision: day
+content_hash: sha256:d0250ea4f577dc9b88050908f3626fa79b7beaba791c0858637806addef84b3f
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:4b6c84541c738b8745dce1f1fadee6fb2b9fb76636b5f4086fcb84e5e08b961e
+  discovered_at: '2026-11-29T14:39:43.786492+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-29T14-39-43Z
+url_hash: sha256:4b6c84541c738b8745dce1f1fadee6fb2b9fb76636b5f4086fcb84e5e08b961e
+tier: 2
+learning_priority: low
+category: ai-machine-learning
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-29
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:d0250ea4f577dc9b88050908f3626fa79b7beaba791c0858637806addef84b3f
+  title_snapshot: '[In preview] Public Preview: Use your model deployments with model router
+    in Microsoft Foundry'
+  summary_snapshot: Model router in Microsoft Foundry can use your existing model deployments
+    to serve routed requests, in public preview. This helps you use capacity you already have
+    while model router selects a model for each request.After selecting a model, model router
+    f
+  run_id: run-2026-11-29T14-39-43Z
+generation: {}

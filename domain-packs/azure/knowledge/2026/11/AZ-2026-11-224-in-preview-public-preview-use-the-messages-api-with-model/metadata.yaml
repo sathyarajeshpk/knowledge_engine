@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-224
+slug: in-preview-public-preview-use-the-messages-api-with-model
+title: '[In preview] Public Preview: Use the Messages API with model router in Microsoft Foundry'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581383
+announcement_url: https://azure.microsoft.com/updates?id=581383
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-23
+discovered_date: 2026-11-29
+date_confidence: exact
+date_precision: day
+content_hash: sha256:7b348d0dc19542a1f7ac94e5500ddf3c7c0e706771312990c71f6783a5693aae
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e04ef3a43c23732eba264f401c5212c948ec37d8217e6f55b219dc1fb1058c9b
+  discovered_at: '2026-11-29T14:39:43.786463+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-29T14-39-43Z
+url_hash: sha256:e04ef3a43c23732eba264f401c5212c948ec37d8217e6f55b219dc1fb1058c9b
+tier: 2
+learning_priority: low
+category: ai-machine-learning
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-29
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:7b348d0dc19542a1f7ac94e5500ddf3c7c0e706771312990c71f6783a5693aae
+  title_snapshot: '[In preview] Public Preview: Use the Messages API with model router in
+    Microsoft Foundry'
+  summary_snapshot: Model router in Microsoft Foundry supports the Messages API in public
+    preview. Messages-based applications and coding tools can use automatic model selection
+    while keeping the Anthropic request and response format.Messages requests route only to
+    supported
+  run_id: run-2026-11-29T14-39-43Z
+generation: {}

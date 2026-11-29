@@ -1,0 +1,5 @@
+# [In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry
+
+Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to
+
+Source: [azure-updates](https://azure.microsoft.com/updates?id=581323)

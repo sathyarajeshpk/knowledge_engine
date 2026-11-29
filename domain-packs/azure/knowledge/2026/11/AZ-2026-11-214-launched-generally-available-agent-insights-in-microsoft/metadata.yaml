@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-214
+slug: launched-generally-available-agent-insights-in-microsoft
+title: '[Launched] Generally Available: Agent insights in Microsoft Foundry'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581363
+announcement_url: https://azure.microsoft.com/updates?id=581363
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-23
+discovered_date: 2026-11-29
+date_confidence: exact
+date_precision: day
+content_hash: sha256:0dd61f2d3f3e10408a5289213a2bf8179258f6a6eb79a121e2d181a2f2c544e9
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:51cf70c18b6b06d538809158e1319d9c9a2d29668a82f650ea342a3ec482fc7a
+  discovered_at: '2026-11-29T14:39:43.786383+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-29T14-39-43Z
+url_hash: sha256:51cf70c18b6b06d538809158e1319d9c9a2d29668a82f650ea342a3ec482fc7a
+tier: 1
+learning_priority: low
+category: null
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-29
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:0dd61f2d3f3e10408a5289213a2bf8179258f6a6eb79a121e2d181a2f2c544e9
+  title_snapshot: '[Launched] Generally Available: Agent insights in Microsoft Foundry'
+  summary_snapshot: In Microsoft Foundry, insights analyze agent traces to surface recurring
+    patterns and group related issues.Review an insight and its supporting traces to investigate
+    common failures and decide what to improve first.Use agent optimizer to test potential
+    fi
+  run_id: run-2026-11-29T14-39-43Z
+generation: {}

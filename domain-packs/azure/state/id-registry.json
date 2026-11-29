@@ -12,7 +12,7 @@
     "2026-08": 53,
     "2026-09": 83,
     "2026-10": 50,
-    "2026-11": 208
+    "2026-11": 235
   },
   "paths": {
     "AZ-2023-05-001": "2023/05/AZ-2023-05-001-retirement-transition-to-entra-id-formerly-known-as-azure",
@@ -614,6 +614,33 @@
     "AZ-2026-11-205": "2026/11/AZ-2026-11-205-retirement-support-for-azure-functions-openai-extension",
     "AZ-2026-11-206": "2026/11/AZ-2026-11-206-announcing-multiparty-private-offers-in-microsoft",
     "AZ-2026-11-207": "2026/11/AZ-2026-11-207-in-preview-public-preview-microsoft-copilot-harness-support",
-    "AZ-2026-11-208": "2026/11/AZ-2026-11-208-launched-generally-available-governance-policy-guidance-in"
+    "AZ-2026-11-208": "2026/11/AZ-2026-11-208-launched-generally-available-governance-policy-guidance-in",
+    "AZ-2026-11-209": "2026/11/AZ-2026-11-209-launched-generally-available-model-router-now-supports-the",
+    "AZ-2026-11-210": "2026/11/AZ-2026-11-210-launched-generally-available-wildcard-domain-support-in",
+    "AZ-2026-11-211": "2026/11/AZ-2026-11-211-in-preview-public-preview-updated-guardrails-experience-in",
+    "AZ-2026-11-212": "2026/11/AZ-2026-11-212-in-preview-public-preview-use-your-model-deployments-with",
+    "AZ-2026-11-213": "2026/11/AZ-2026-11-213-launched-generally-available-files-knowledge-source-for",
+    "AZ-2026-11-214": "2026/11/AZ-2026-11-214-launched-generally-available-agent-insights-in-microsoft",
+    "AZ-2026-11-215": "2026/11/AZ-2026-11-215-launched-generally-available-deploy-hosted-agents-from-your",
+    "AZ-2026-11-216": "2026/11/AZ-2026-11-216-in-preview-public-preview-enterprise-knowledge-graph-in",
+    "AZ-2026-11-217": "2026/11/AZ-2026-11-217-in-preview-public-preview-iq-retriever-zero-in-foundry-iq",
+    "AZ-2026-11-218": "2026/11/AZ-2026-11-218-in-preview-public-preview-call-model-router-without-a",
+    "AZ-2026-11-219": "2026/11/AZ-2026-11-219-in-preview-public-preview-human-annotation-for-agent",
+    "AZ-2026-11-220": "2026/11/AZ-2026-11-220-launched-generally-available-waf-insights-for-azure-front",
+    "AZ-2026-11-221": "2026/11/AZ-2026-11-221-in-preview-public-preview-use-model-router-with-ai-gateway",
+    "AZ-2026-11-222": "2026/11/AZ-2026-11-222-retirement-azure-ai-content-safety-selected-features-will",
+    "AZ-2026-11-223": "2026/11/AZ-2026-11-223-launched-public-preview-style-and-instruction-control-for",
+    "AZ-2026-11-224": "2026/11/AZ-2026-11-224-in-preview-public-preview-use-the-messages-api-with-model",
+    "AZ-2026-11-225": "2026/11/AZ-2026-11-225-in-preview-public-preview-azure-database-for-postgresql",
+    "AZ-2026-11-226": "2026/11/AZ-2026-11-226-in-preview-public-preview-optimize-agents-from-insights-in",
+    "AZ-2026-11-227": "2026/11/AZ-2026-11-227-in-preview-public-preview-native-a2a-passthrough-for-hosted",
+    "AZ-2026-11-228": "2026/11/AZ-2026-11-228-launched-generally-available-azure-site-recovery-support",
+    "AZ-2026-11-229": "2026/11/AZ-2026-11-229-launched-generally-available-use-azure-storage-permissions",
+    "AZ-2026-11-230": "2026/11/AZ-2026-11-230-in-preview-public-preview-azure-developer-cli-extension-for",
+    "AZ-2026-11-231": "2026/11/AZ-2026-11-231-in-preview-public-preview-govern-mcp-tools-with-your-own",
+    "AZ-2026-11-232": "2026/11/AZ-2026-11-232-in-preview-public-preview-central-governance-of-hosted",
+    "AZ-2026-11-233": "2026/11/AZ-2026-11-233-in-preview-public-preview-cost-controls-for-model-and-agent",
+    "AZ-2026-11-234": "2026/11/AZ-2026-11-234-in-preview-public-preview-ecmp-nexthop",
+    "AZ-2026-11-235": "2026/11/AZ-2026-11-235-retirement-support-for-java-8-11-and-17-in-azure-functions"
   }
 }

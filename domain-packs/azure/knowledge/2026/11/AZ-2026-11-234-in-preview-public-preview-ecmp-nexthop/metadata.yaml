@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-234
+slug: in-preview-public-preview-ecmp-nexthop
+title: '[In preview] Public Preview: ECMP Nexthop'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=582326
+announcement_url: https://azure.microsoft.com/updates?id=582326
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-25
+discovered_date: 2026-11-29
+date_confidence: exact
+date_precision: day
+content_hash: sha256:92ad6bda2be35ddbbde4d3f7327514ce8122cd4a51a8fb0ecb8e1861f8d8a94f
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:5fc03924c4947cbfa0d9f0f212cdb62979c8f7a23f83496d0040b3b71f64b0dd
+  discovered_at: '2026-11-29T14:39:43.785835+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-29T14-39-43Z
+url_hash: sha256:5fc03924c4947cbfa0d9f0f212cdb62979c8f7a23f83496d0040b3b71f64b0dd
+tier: 2
+learning_priority: low
+category: networking
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-29
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:92ad6bda2be35ddbbde4d3f7327514ce8122cd4a51a8fb0ecb8e1861f8d8a94f
+  title_snapshot: '[In preview] Public Preview: ECMP Nexthop'
+  summary_snapshot: Equal-Cost Multi-Path (ECMP) routing for Azure Virtual Network is now
+    available in public preview, enabling customers to distribute traffic across multiple
+    network appliances using a single user-defined route (UDR). Customers can configure 2
+    to 16 next-h
+  run_id: run-2026-11-29T14-39-43Z
+generation: {}

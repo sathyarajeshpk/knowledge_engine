@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-217
+slug: in-preview-public-preview-iq-retriever-zero-in-foundry-iq
+title: '[In preview] Public Preview: IQ Retriever Zero in Foundry IQ'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581343
+announcement_url: https://azure.microsoft.com/updates?id=581343
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-23
+discovered_date: 2026-11-29
+date_confidence: exact
+date_precision: day
+content_hash: sha256:5a415e97683ae397c9418b98a3a4140154718960ebf1d87be33c806e32256dbb
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:a065813faa422cba43365af3865f79e2e9f37cc2fd5931bedcbc98eba9bf103c
+  discovered_at: '2026-11-29T14:39:43.786304+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-29T14-39-43Z
+url_hash: sha256:a065813faa422cba43365af3865f79e2e9f37cc2fd5931bedcbc98eba9bf103c
+tier: 2
+learning_priority: low
+category: ai-machine-learning
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-29
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:5a415e97683ae397c9418b98a3a4140154718960ebf1d87be33c806e32256dbb
+  title_snapshot: '[In preview] Public Preview: IQ Retriever Zero in Foundry IQ'
+  summary_snapshot: Foundry IQ can use an iterative retrieval model to break complex questions
+    into focused searches. The model reviews search results and searches again when needed,
+    within a configured budget, then passes the retrieved evidence to the model that answers
+    the
+  run_id: run-2026-11-29T14-39-43Z
+generation: {}

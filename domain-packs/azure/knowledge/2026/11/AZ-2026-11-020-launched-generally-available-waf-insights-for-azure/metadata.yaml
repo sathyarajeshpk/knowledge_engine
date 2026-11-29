@@ -7,7 +7,7 @@ source_url: https://azure.microsoft.com/updates?id=579280
 announcement_url: https://azure.microsoft.com/updates?id=579280
 identity_confidence: high
 source_authority: official-microsoft
-published_date: 2026-11-05
+published_date: 2026-11-23
 discovered_date: 2026-11-08
 date_confidence: exact
 date_precision: day
@@ -57,4 +57,16 @@ revisions:
     brings WAF logs and metrics together in interactive dashboards, so you can investigate
     block
   run_id: run-2026-11-08T12-19-36Z
+- revision: 2
+  date: 2026-11-29
+  changed_fields:
+  - published_date
+  summary: Source corrected the publication date
+  content_hash: sha256:fa3d618bd286c05e480ea2f5723106d2501adfedceecfca0a7ee6db21932e011
+  title_snapshot: '[Launched] Generally Available: WAF Insights for Azure Application Gateway'
+  summary_snapshot: WAF Insights for Azure Application Gateway Web Application Firewall (WAF)
+    is now generally available. WAF Insights is a built-in experience in the WAF policy that
+    brings WAF logs and metrics together in interactive dashboards, so you can investigate
+    block
+  run_id: run-2026-11-29T14-39-43Z
 generation: {}

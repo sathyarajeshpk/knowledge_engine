@@ -11,7 +11,7 @@ published_date: null
 discovered_date: 2026-11-22
 date_confidence: inferred
 date_precision: day
-content_hash: sha256:20127f60a3cb0b2fe77e65e3e2a544a08249073a97707b5360cbcd313a709d8a
+content_hash: sha256:d5df2cef8f1e1e8d7e2acb901bb0155323e58f7e619b541b5f2ba8e10c7a0451
 provenance:
   source_name: powerbi-whats-new
   source_representation: html
@@ -30,7 +30,7 @@ learning_priority: low
 category: power-bi
 tags:
 - preview
-difficulty: intermediate
+difficulty: advanced
 workload: light
 version: null
 reading_time: 1
@@ -56,4 +56,17 @@ revisions:
     to cards, with formatting for labels, markers, axes, legends, and tooltips. For more information,
     see Card visuals. ✔️
   run_id: run-2026-11-22T13-41-17Z
+- revision: 2
+  date: 2026-11-29
+  changed_fields:
+  - content_hash
+  summary: Source rewrote the summary
+  content_hash: sha256:d5df2cef8f1e1e8d7e2acb901bb0155323e58f7e619b541b5f2ba8e10c7a0451
+  title_snapshot: Card visuals
+  summary_snapshot: Card visual trend charts Add a field to Trend axis (Preview) to show trends
+    or regional patterns directly in a card. Choose a line, bar, or column chart, or a shape
+    map; add measures for comparison and a legend to identify them. Customize labels, markers,
+    axes, and other formatting in Trend chart (Preview). For more information, see Card visuals.
+    ✔️
+  run_id: run-2026-11-29T14-39-43Z
 generation: {}

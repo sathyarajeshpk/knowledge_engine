@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-11-213
+slug: launched-generally-available-files-knowledge-source-for
+title: '[Launched] Generally Available: Files knowledge source for Foundry IQ'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=581368
+announcement_url: https://azure.microsoft.com/updates?id=581368
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-23
+discovered_date: 2026-11-29
+date_confidence: exact
+date_precision: day
+content_hash: sha256:0af1fa680f1141564c997f40b3b99a05fd79ac4e74cd06101e230dc125dcf1a2
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:50b28e012aa315703eb0f420c893015a51583c0a3c556fe1a9ace9b206d31537
+  discovered_at: '2026-11-29T14:39:43.786409+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-11-29T14-39-43Z
+url_hash: sha256:50b28e012aa315703eb0f420c893015a51583c0a3c556fe1a9ace9b206d31537
+tier: 1
+learning_priority: medium
+category: storage
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-11-29
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:0af1fa680f1141564c997f40b3b99a05fd79ac4e74cd06101e230dc125dcf1a2
+  title_snapshot: '[Launched] Generally Available: Files knowledge source for Foundry IQ'
+  summary_snapshot: Upload files directly to a managed knowledge source in Foundry IQ. Foundry
+    IQ processes and indexes the files for retrieval through a knowledge base, so you don't
+    need to provision a storage account or scheduled indexer.Learn more.
+  run_id: run-2026-11-29T14-39-43Z
+generation: {}
