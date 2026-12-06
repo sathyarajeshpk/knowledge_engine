@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-12-004
+slug: launched-generally-available-configure-server-information
+title: '[Launched] Generally Available: Configure server information exposure in Azure Application
+  Gateway'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=582734
+announcement_url: https://azure.microsoft.com/updates?id=582734
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-12-03
+discovered_date: 2026-12-06
+date_confidence: exact
+date_precision: day
+content_hash: sha256:46fe834e2c020ab728fca24322dc207648982c477f8ea48c7294ed387d925aeb
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:9e0f1553313f7f9784eeab43e47772c04ff3d963d6e96a726cb32d72f5350f6b
+  discovered_at: '2026-12-06T14:46:57.474485+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-12-06T14-46-56Z
+url_hash: sha256:9e0f1553313f7f9784eeab43e47772c04ff3d963d6e96a726cb32d72f5350f6b
+tier: 1
+learning_priority: low
+category: networking
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-12-06
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:46fe834e2c020ab728fca24322dc207648982c477f8ea48c7294ed387d925aeb
+  title_snapshot: '[Launched] Generally Available: Configure server information exposure in
+    Azure Application Gateway'
+  summary_snapshot: Azure Application Gateway now lets you disable gateway-identifying information
+    in the Server HTTP response header and default error pages. This capability gives customers
+    greater control over the infrastructure details exposed to clients, helping align Ap
+  run_id: run-2026-12-06T14-46-56Z
+generation: {}

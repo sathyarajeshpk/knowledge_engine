@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-11-236
+slug: launched-generally-available-major-version-upgrade
+title: '[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 –
+  Azure Database for MySQL'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=582067
+announcement_url: https://azure.microsoft.com/updates?id=582067
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-30
+discovered_date: 2026-12-06
+date_confidence: exact
+date_precision: day
+content_hash: sha256:11a8c013dc1f1b37766b59fc08199715ffc1f7c2a9c6ca36331d5d76a463271f
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:032534792d06e5c5ef5e257bf0e4047a410b3d3d7c8fe50895aaee9d520d52ac
+  discovered_at: '2026-12-06T14:46:57.474791+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-12-06T14-46-56Z
+url_hash: sha256:032534792d06e5c5ef5e257bf0e4047a410b3d3d7c8fe50895aaee9d520d52ac
+tier: 1
+learning_priority: medium
+category: databases
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-12-06
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:11a8c013dc1f1b37766b59fc08199715ffc1f7c2a9c6ca36331d5d76a463271f
+  title_snapshot: '[Launched] Generally Available: Major Version Upgrade Validation for 8.0
+    to 8.4 – Azure Database for MySQL'
+  summary_snapshot: Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems
+    are caught before the upgrade starts, not during it. The checks look for things 8.4 no
+    longer supports, such as removed or changed server parameters, the mysql_native_password
+    aut
+  run_id: run-2026-12-06T14-46-56Z
+generation: {}

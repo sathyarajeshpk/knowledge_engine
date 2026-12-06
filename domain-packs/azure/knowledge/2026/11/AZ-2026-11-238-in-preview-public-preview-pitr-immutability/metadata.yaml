@@ -1,0 +1,60 @@
+schema_version: 1
+id: AZ-2026-11-238
+slug: in-preview-public-preview-pitr-immutability
+title: '[In preview] Public Preview: PITR Immutability'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=582185
+announcement_url: https://azure.microsoft.com/updates?id=582185
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-30
+discovered_date: 2026-12-06
+date_confidence: exact
+date_precision: day
+content_hash: sha256:ff3d407edfa9869f868ce4778ce245a1d948ff809de7f51d6741f832dcdaba5b
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:70e28e4e922e8e46ec6626a2521ea5e9e7dd76c98efb521f30e6d9ddc5ade8cc
+  discovered_at: '2026-12-06T14:46:57.474710+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-12-06T14-46-56Z
+url_hash: sha256:70e28e4e922e8e46ec6626a2521ea5e9e7dd76c98efb521f30e6d9ddc5ade8cc
+tier: 2
+learning_priority: high
+category: databases
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-12-06
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:ff3d407edfa9869f868ce4778ce245a1d948ff809de7f51d6741f832dcdaba5b
+  title_snapshot: '[In preview] Public Preview: PITR Immutability'
+  summary_snapshot: PITR Immutability enhances data protection in Azure Database for PostgreSQL
+    by preventing point-in-time recovery backups from being deleted or modified during the
+    configured retention period, helping ensure your backups remain available when you need
+    them
+  run_id: run-2026-12-06T14-46-56Z
+generation: {}

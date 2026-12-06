@@ -1,0 +1,65 @@
+schema_version: 1
+id: MSF-2026-10-019
+slug: highlights-from-fabcon-and-sqlcon-europe-2026-unlocking
+title: 'Highlights from FabCon and SQLCon Europe 2026: Unlocking what only your business knows'
+source_name: fabric-blog
+source_url: https://www.microsoft.com/en-us/microsoft-fabric/blog/2026/10/08/highlights-from-fabcon-and-sqlcon-europe-2026-unlocking-what-only-your-business-knows
+announcement_url: https://www.microsoft.com/en-us/microsoft-fabric/blog/2026/10/08/highlights-from-fabcon-and-sqlcon-europe-2026-unlocking-what-only-your-business-knows
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-10-08
+discovered_date: 2026-12-06
+date_confidence: exact
+date_precision: day
+content_hash: sha256:6a612c140634fa6e28daa5c85cc9c6b90bd6a775fcc040d952d73e0c9b6610e4
+provenance:
+  source_name: fabric-blog
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:7b697e9b297f3cafa546d930216f6bff034e1d7293e9928c7e092bac3913785a
+  discovered_at: '2026-12-06T14:47:00.269613+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-12-06T14-46-56Z
+url_hash: sha256:7b697e9b297f3cafa546d930216f6bff034e1d7293e9928c7e092bac3913785a
+tier: 3
+learning_priority: medium
+category: null
+tags: []
+difficulty: advanced
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: true
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-12-06
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:6a612c140634fa6e28daa5c85cc9c6b90bd6a775fcc040d952d73e0c9b6610e4
+  title_snapshot: 'Highlights from FabCon and SQLCon Europe 2026: Unlocking what only your
+    business knows'
+  summary_snapshot: FabCon and SQLCon Barcelona has officially come to a close, and what a
+    week it was! Nearly 5,000 data professionals came together for more than 130 sessions,
+    10 full-day tutorials, community meetups, roundtables, executive sessions, media and analyst
+    briefings, and countless conversations in the hallways and across the Expo Hall. It was
+    our biggest European FabCon event and the first SQLCon on the continent, but what made
+    the week meaningful was not simply its scale. It was the openness, curiosity, and generosity
+    of this community. People shared what they are building, what is working, and what they
+    are still trying to solve. They challenged ideas, learned from one another, and brought
+    real customer and business needs into every conversation. That…
+  run_id: run-2026-12-06T14-46-56Z
+generation: {}

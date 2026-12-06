@@ -12,7 +12,8 @@
     "2026-08": 53,
     "2026-09": 83,
     "2026-10": 50,
-    "2026-11": 235
+    "2026-11": 240,
+    "2026-12": 4
   },
   "paths": {
     "AZ-2023-05-001": "2023/05/AZ-2023-05-001-retirement-transition-to-entra-id-formerly-known-as-azure",
@@ -641,6 +642,15 @@
     "AZ-2026-11-232": "2026/11/AZ-2026-11-232-in-preview-public-preview-central-governance-of-hosted",
     "AZ-2026-11-233": "2026/11/AZ-2026-11-233-in-preview-public-preview-cost-controls-for-model-and-agent",
     "AZ-2026-11-234": "2026/11/AZ-2026-11-234-in-preview-public-preview-ecmp-nexthop",
-    "AZ-2026-11-235": "2026/11/AZ-2026-11-235-retirement-support-for-java-8-11-and-17-in-azure-functions"
+    "AZ-2026-11-235": "2026/11/AZ-2026-11-235-retirement-support-for-java-8-11-and-17-in-azure-functions",
+    "AZ-2026-11-236": "2026/11/AZ-2026-11-236-launched-generally-available-major-version-upgrade",
+    "AZ-2026-11-237": "2026/11/AZ-2026-11-237-in-preview-public-preview-ipv6-support-for-azure-storage",
+    "AZ-2026-11-238": "2026/11/AZ-2026-11-238-in-preview-public-preview-pitr-immutability",
+    "AZ-2026-11-239": "2026/11/AZ-2026-11-239-announcing-azure-file-sync-in-australia-central-australia",
+    "AZ-2026-11-240": "2026/11/AZ-2026-11-240-launched-generally-available-support-for-up-to-four-geo",
+    "AZ-2026-12-001": "2026/12/AZ-2026-12-001-launched-generally-available-azure-database-for-mysql",
+    "AZ-2026-12-002": "2026/12/AZ-2026-12-002-in-preview-public-preview-shared-capacity-in-azure-virtual",
+    "AZ-2026-12-003": "2026/12/AZ-2026-12-003-in-preview-public-preview-managed-at-scale-opentelemetry",
+    "AZ-2026-12-004": "2026/12/AZ-2026-12-004-launched-generally-available-configure-server-information"
   }
 }

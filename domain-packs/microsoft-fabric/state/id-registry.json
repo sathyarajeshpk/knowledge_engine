@@ -10,8 +10,8 @@
     "2026-07": 48,
     "2026-08": 166,
     "2026-09": 20,
-    "2026-10": 18,
-    "2026-11": 29
+    "2026-10": 19,
+    "2026-11": 30
   },
   "paths": {
     "MSF-2025-11-001": "2025/11/MSF-2025-11-001-cosmos-db-in-microsoft-fabric-ga",
@@ -368,6 +368,7 @@
     "MSF-2026-10-016": "2026/10/MSF-2026-10-016-onelake-catalog-table-discovery-preview",
     "MSF-2026-10-017": "2026/10/MSF-2026-10-017-manage-surge-protection-for-fabric-capacities",
     "MSF-2026-10-018": "2026/10/MSF-2026-10-018-native-execution-engine-json-acceleration-preview",
+    "MSF-2026-10-019": "2026/10/MSF-2026-10-019-highlights-from-fabcon-and-sqlcon-europe-2026-unlocking",
     "MSF-2026-11-001": "2026/11/MSF-2026-11-001-format-report-visualizations",
     "MSF-2026-11-002": "2026/11/MSF-2026-11-002-create-and-use-a-list-slicer",
     "MSF-2026-11-003": "2026/11/MSF-2026-11-003-identify-report-pages-that-have-a-mobile-layout",
@@ -396,6 +397,7 @@
     "MSF-2026-11-026": "2026/11/MSF-2026-11-026-get-started-with-azure-maps-in-power-bi",
     "MSF-2026-11-027": "2026/11/MSF-2026-11-027-new-power-query-experience-limitations",
     "MSF-2026-11-028": "2026/11/MSF-2026-11-028-copilot-in-power-bi-and-fabric",
-    "MSF-2026-11-029": "2026/11/MSF-2026-11-029-slicers-in-power-bi"
+    "MSF-2026-11-029": "2026/11/MSF-2026-11-029-slicers-in-power-bi",
+    "MSF-2026-11-030": "2026/11/MSF-2026-11-030-microsoft-ignite-2026-what-s-new-in-azure-the-platform"
   }
 }

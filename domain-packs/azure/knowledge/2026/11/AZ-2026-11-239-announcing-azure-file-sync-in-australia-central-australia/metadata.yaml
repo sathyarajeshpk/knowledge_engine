@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-11-239
+slug: announcing-azure-file-sync-in-australia-central-australia
+title: 'Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East,
+  Chile Central, Denmark East and Mexico Central'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=582307
+announcement_url: https://azure.microsoft.com/updates?id=582307
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-11-30
+discovered_date: 2026-12-06
+date_confidence: exact
+date_precision: day
+content_hash: sha256:ecb2c6008c968d97a6ae6d3cd5e7bc6407556b7676434a24a1bf3873241a3386
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:75e689c90696d2aea6cd7fdb144f803b1c600f50cdece0a3817d711e0264e25d
+  discovered_at: '2026-12-06T14:46:57.474894+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-12-06T14-46-56Z
+url_hash: sha256:75e689c90696d2aea6cd7fdb144f803b1c600f50cdece0a3817d711e0264e25d
+tier: 2
+learning_priority: high
+category: storage
+tags: []
+difficulty: advanced
+workload: heavy
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-12-06
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:ecb2c6008c968d97a6ae6d3cd5e7bc6407556b7676434a24a1bf3873241a3386
+  title_snapshot: 'Announcing: Azure File Sync in Australia Central, Australia Central 2,
+    Austria East, Chile Central, Denmark East and Mexico Central'
+  summary_snapshot: Azure File Sync enables seamless tiering of data from on-premises Windows
+    Servers to Azure Files for hybrid use cases and simplified migration. It also enables
+    you to leverage the performance, flexibility and compatibility of your on-premises Windows
+    file
+  run_id: run-2026-12-06T14-46-56Z
+generation: {}
