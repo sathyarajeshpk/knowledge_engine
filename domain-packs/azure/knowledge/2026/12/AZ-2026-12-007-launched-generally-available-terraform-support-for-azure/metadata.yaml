@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-12-007
+slug: launched-generally-available-terraform-support-for-azure
+title: '[Launched] Generally Available: Terraform support for Azure HorizonDB'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=578291
+announcement_url: https://azure.microsoft.com/updates?id=578291
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-12-07
+discovered_date: 2026-12-13
+date_confidence: exact
+date_precision: day
+content_hash: sha256:270140732f1dbc57ed549498dfb11c204dd93885cf85176994a96ec2edc83198
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:745795c678e76e7d775f7dec3535fb25c3ddb4adbf009f2d093bac7702d1d4e0
+  discovered_at: '2026-12-13T20:30:18.659755+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-12-13T20-30-18Z
+url_hash: sha256:745795c678e76e7d775f7dec3535fb25c3ddb4adbf009f2d093bac7702d1d4e0
+tier: 1
+learning_priority: low
+category: databases
+tags:
+- ga
+difficulty: advanced
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-12-13
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:270140732f1dbc57ed549498dfb11c204dd93885cf85176994a96ec2edc83198
+  title_snapshot: '[Launched] Generally Available: Terraform support for Azure HorizonDB'
+  summary_snapshot: 'Azure HorizonDB adds native support in the Azure Provider for Terraform,
+    enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code
+    workflows. With this support, you can: Define supported Azure HorizonDB resources'
+  run_id: run-2026-12-13T20-30-18Z
+generation: {}

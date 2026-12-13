@@ -21,13 +21,14 @@
 | [MSF-2026-02-002](../knowledge/2026/02/MSF-2026-02-002-top-sessions-you-won-t-want-to-miss-at-the-microsoft-fabric) | Top sessions you won’t want to miss at the Microsoft Fabric Community Conference 2026 | 2026-02-03 | fabric-blog |
 | [MSF-2025-12-001](../knowledge/2025/12/MSF-2025-12-001-fabcon-and-sqlcon-from-workshops-and-keynotes-to-demos-and) | FabCon and SQLCon: From workshops and keynotes to demos and deep dives | 2025-12-17 | fabric-blog |
 
-## fabric-whats-new (118)
+## fabric-whats-new (119)
 
 | ID | Title | Published | Source |
 |---|---|---|---|
 | [MSF-2026-10-005](../knowledge/2026/10/MSF-2026-10-005-database-hub-preview) | Database Hub | 2026-11-01 | fabric-whats-new |
 | [MSF-2026-11-007](../knowledge/2026/11/MSF-2026-11-007-microsoft-fabric-roadmap) | Microsoft Fabric roadmap | 2026-11-01 | fabric-whats-new |
 | [MSF-2026-11-008](../knowledge/2026/11/MSF-2026-11-008-publish-business-events-from-an-eventstream) | Publish business events from an eventstream | 2026-11-01 | fabric-whats-new |
+| [MSF-2026-11-031](../knowledge/2026/11/MSF-2026-11-031-advanced-dax-generation-for-fabric-data-agents) | Advanced DAX generation for Fabric data agents | 2026-11-01 | fabric-whats-new |
 | [MSF-2026-09-002](../knowledge/2026/09/MSF-2026-09-002-fabric-data-warehouse-ai-functions-and-power-bi) | Fabric Data Warehouse AI functions and Power BI | 2026-09-01 | fabric-whats-new |
 | [MSF-2026-09-003](../knowledge/2026/09/MSF-2026-09-003-ci-cd-guidance-and-tutorials-for-microsoft-fabric) | CI/CD guidance and tutorials for Microsoft Fabric | 2026-09-01 | fabric-whats-new |
 | [MSF-2026-09-006](../knowledge/2026/09/MSF-2026-09-006-adbc-drivers-for-supported-power-bi-and-fabric-connectors) | ADBC drivers for supported Power BI and Fabric connectors | 2026-09-01 | fabric-whats-new |

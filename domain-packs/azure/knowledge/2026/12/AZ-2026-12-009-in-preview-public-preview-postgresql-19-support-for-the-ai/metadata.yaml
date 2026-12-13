@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-12-009
+slug: in-preview-public-preview-postgresql-19-support-for-the-ai
+title: '[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure
+  Database for PostgreSQL'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=582477
+announcement_url: https://azure.microsoft.com/updates?id=582477
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-12-09
+discovered_date: 2026-12-13
+date_confidence: exact
+date_precision: day
+content_hash: sha256:d49bd299dcb0f6000ddda1b5557862a30490e23a27b06452019b9725db5b42d6
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:e61d8c2326a3d114652603372aad9f407649bb9b4d7ce5b24ec82195295c18e3
+  discovered_at: '2026-12-13T20:30:18.659553+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-12-13T20-30-18Z
+url_hash: sha256:e61d8c2326a3d114652603372aad9f407649bb9b4d7ce5b24ec82195295c18e3
+tier: 2
+learning_priority: high
+category: ai-machine-learning
+tags:
+- preview
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-12-13
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:d49bd299dcb0f6000ddda1b5557862a30490e23a27b06452019b9725db5b42d6
+  title_snapshot: '[In preview] Public Preview: PostgreSQL 19 support for the AI extension
+    stack on Azure Database for PostgreSQL'
+  summary_snapshot: 'We’re excited to announce PostgreSQL 19 support for the AI extension
+    stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE,
+    and pgvector. Together, these extensions help you connect to AI models, generate and work
+    with e'
+  run_id: run-2026-12-13T20-30-18Z
+generation: {}

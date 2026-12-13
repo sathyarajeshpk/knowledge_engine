@@ -11,7 +11,7 @@
     "2026-08": 166,
     "2026-09": 20,
     "2026-10": 19,
-    "2026-11": 30
+    "2026-11": 31
   },
   "paths": {
     "MSF-2025-11-001": "2025/11/MSF-2025-11-001-cosmos-db-in-microsoft-fabric-ga",
@@ -398,6 +398,7 @@
     "MSF-2026-11-027": "2026/11/MSF-2026-11-027-new-power-query-experience-limitations",
     "MSF-2026-11-028": "2026/11/MSF-2026-11-028-copilot-in-power-bi-and-fabric",
     "MSF-2026-11-029": "2026/11/MSF-2026-11-029-slicers-in-power-bi",
-    "MSF-2026-11-030": "2026/11/MSF-2026-11-030-microsoft-ignite-2026-what-s-new-in-azure-the-platform"
+    "MSF-2026-11-030": "2026/11/MSF-2026-11-030-microsoft-ignite-2026-what-s-new-in-azure-the-platform",
+    "MSF-2026-11-031": "2026/11/MSF-2026-11-031-advanced-dax-generation-for-fabric-data-agents"
   }
 }

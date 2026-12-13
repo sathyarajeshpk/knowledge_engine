@@ -13,7 +13,7 @@
     "2026-09": 83,
     "2026-10": 50,
     "2026-11": 240,
-    "2026-12": 4
+    "2026-12": 9
   },
   "paths": {
     "AZ-2023-05-001": "2023/05/AZ-2023-05-001-retirement-transition-to-entra-id-formerly-known-as-azure",
@@ -651,6 +651,11 @@
     "AZ-2026-12-001": "2026/12/AZ-2026-12-001-launched-generally-available-azure-database-for-mysql",
     "AZ-2026-12-002": "2026/12/AZ-2026-12-002-in-preview-public-preview-shared-capacity-in-azure-virtual",
     "AZ-2026-12-003": "2026/12/AZ-2026-12-003-in-preview-public-preview-managed-at-scale-opentelemetry",
-    "AZ-2026-12-004": "2026/12/AZ-2026-12-004-launched-generally-available-configure-server-information"
+    "AZ-2026-12-004": "2026/12/AZ-2026-12-004-launched-generally-available-configure-server-information",
+    "AZ-2026-12-005": "2026/12/AZ-2026-12-005-in-preview-public-preview-submit-databricks-support-cases",
+    "AZ-2026-12-006": "2026/12/AZ-2026-12-006-launched-generally-available-post-quantum-tls-key-exchange",
+    "AZ-2026-12-007": "2026/12/AZ-2026-12-007-launched-generally-available-terraform-support-for-azure",
+    "AZ-2026-12-008": "2026/12/AZ-2026-12-008-launched-generally-available-microsoft-azure-now-available",
+    "AZ-2026-12-009": "2026/12/AZ-2026-12-009-in-preview-public-preview-postgresql-19-support-for-the-ai"
   }
 }
