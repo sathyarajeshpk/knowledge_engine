@@ -1,0 +1,62 @@
+schema_version: 1
+id: AZ-2026-12-010
+slug: launched-generally-available-azure-database-for-postgresql
+title: '[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for
+  Premium SSD v2'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=580100
+announcement_url: https://azure.microsoft.com/updates?id=580100
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-12-14
+discovered_date: 2026-12-20
+date_confidence: exact
+date_precision: day
+content_hash: sha256:96446cd1245d94a5467cc16e81a4df9f53516489e81b7643a2fc140fbc517bce
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:4933b5b605dcfa5f043bd40b0c7a48abf78e74f2fe64355214ea0eefe5466e50
+  discovered_at: '2026-12-20T11:17:25.073757+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-12-20T11-17-24Z
+url_hash: sha256:4933b5b605dcfa5f043bd40b0c7a48abf78e74f2fe64355214ea0eefe5466e50
+tier: 1
+learning_priority: high
+category: databases
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-12-20
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:96446cd1245d94a5467cc16e81a4df9f53516489e81b7643a2fc140fbc517bce
+  title_snapshot: '[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow
+    for Premium SSD v2'
+  summary_snapshot: Azure Database for PostgreSQL now offers storage autogrow for Premium
+    SSD v2, helping you accommodate growing data volumes without manually resizing storage
+    or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with
+    each automa
+  run_id: run-2026-12-20T11-17-24Z
+generation: {}

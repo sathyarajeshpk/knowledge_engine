@@ -13,7 +13,7 @@
     "2026-09": 83,
     "2026-10": 50,
     "2026-11": 240,
-    "2026-12": 9
+    "2026-12": 15
   },
   "paths": {
     "AZ-2023-05-001": "2023/05/AZ-2023-05-001-retirement-transition-to-entra-id-formerly-known-as-azure",
@@ -656,6 +656,12 @@
     "AZ-2026-12-006": "2026/12/AZ-2026-12-006-launched-generally-available-post-quantum-tls-key-exchange",
     "AZ-2026-12-007": "2026/12/AZ-2026-12-007-launched-generally-available-terraform-support-for-azure",
     "AZ-2026-12-008": "2026/12/AZ-2026-12-008-launched-generally-available-microsoft-azure-now-available",
-    "AZ-2026-12-009": "2026/12/AZ-2026-12-009-in-preview-public-preview-postgresql-19-support-for-the-ai"
+    "AZ-2026-12-009": "2026/12/AZ-2026-12-009-in-preview-public-preview-postgresql-19-support-for-the-ai",
+    "AZ-2026-12-010": "2026/12/AZ-2026-12-010-launched-generally-available-azure-database-for-postgresql",
+    "AZ-2026-12-011": "2026/12/AZ-2026-12-011-launched-generally-available-measure-synchronization-lag",
+    "AZ-2026-12-012": "2026/12/AZ-2026-12-012-launched-generally-available-service-tags-for-inbound",
+    "AZ-2026-12-013": "2026/12/AZ-2026-12-013-launched-generally-available-sqlclient-ai-skill-for-sds-to",
+    "AZ-2026-12-014": "2026/12/AZ-2026-12-014-in-preview-public-preview-change-data-capture-cdc-for-azure",
+    "AZ-2026-12-015": "2026/12/AZ-2026-12-015-launched-generally-available-azure-databricks-private"
   }
 }

@@ -1,0 +1,59 @@
+schema_version: 1
+id: AZ-2026-12-015
+slug: launched-generally-available-azure-databricks-private
+title: '[Launched] Generally Available: Azure Databricks Private network gateway'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=583590
+announcement_url: https://azure.microsoft.com/updates?id=583590
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-12-18
+discovered_date: 2026-12-20
+date_confidence: exact
+date_precision: day
+content_hash: sha256:e86f5fff04a59e79eb69c9a6f44652b7efc7f866790b43e3f2f1c283ff2e9656
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:143705c127d8191fa18d9b594363c15cdf539e8712c85e8041482c7aa9b77642
+  discovered_at: '2026-12-20T11:17:25.073418+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-12-20T11-17-24Z
+url_hash: sha256:143705c127d8191fa18d9b594363c15cdf539e8712c85e8041482c7aa9b77642
+tier: 1
+learning_priority: low
+category: networking
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-12-20
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:e86f5fff04a59e79eb69c9a6f44652b7efc7f866790b43e3f2f1c283ff2e9656
+  title_snapshot: '[Launched] Generally Available: Azure Databricks Private network gateway'
+  summary_snapshot: Private network gateway for Azure Databricks is now generally available.
+    It connects Azure Databricks serverless compute to resources in a customer's virtual network
+    (VNet), and to networks connected to it, through a single managed gateway. Customers can
+  run_id: run-2026-12-20T11-17-24Z
+generation: {}
