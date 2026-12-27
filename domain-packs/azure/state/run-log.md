@@ -26,3 +26,4 @@ Append-only. One line per harvest, including runs that found nothing.
 | run-2026-12-06T14-46-56Z | 200 | 9 | 0 | 0 | 191 |
 | run-2026-12-13T20-30-18Z | 200 | 5 | 0 | 0 | 195 |
 | run-2026-12-20T11-17-24Z | 200 | 6 | 0 | 0 | 194 |
+| run-2026-12-27T12-14-55Z | 200 | 2 | 0 | 0 | 198 |

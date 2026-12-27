@@ -21,10 +21,11 @@
 | [MSF-2026-02-002](../knowledge/2026/02/MSF-2026-02-002-top-sessions-you-won-t-want-to-miss-at-the-microsoft-fabric) | Top sessions you won’t want to miss at the Microsoft Fabric Community Conference 2026 | 2026-02-03 | fabric-blog |
 | [MSF-2025-12-001](../knowledge/2025/12/MSF-2025-12-001-fabcon-and-sqlcon-from-workshops-and-keynotes-to-demos-and) | FabCon and SQLCon: From workshops and keynotes to demos and deep dives | 2025-12-17 | fabric-blog |
 
-## fabric-whats-new (119)
+## fabric-whats-new (120)
 
 | ID | Title | Published | Source |
 |---|---|---|---|
+| [MSF-2026-12-001](../knowledge/2026/12/MSF-2026-12-001-time-series-visualization) | Time Series visualization | 2026-12-01 | fabric-whats-new |
 | [MSF-2026-10-005](../knowledge/2026/10/MSF-2026-10-005-database-hub-preview) | Database Hub | 2026-11-01 | fabric-whats-new |
 | [MSF-2026-11-007](../knowledge/2026/11/MSF-2026-11-007-microsoft-fabric-roadmap) | Microsoft Fabric roadmap | 2026-11-01 | fabric-whats-new |
 | [MSF-2026-11-008](../knowledge/2026/11/MSF-2026-11-008-publish-business-events-from-an-eventstream) | Publish business events from an eventstream | 2026-11-01 | fabric-whats-new |

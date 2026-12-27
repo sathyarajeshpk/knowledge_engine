@@ -1,0 +1,61 @@
+schema_version: 1
+id: AZ-2026-12-016
+slug: launched-generally-available-vector-data-type-support-in
+title: '[Launched] Generally Available: Vector data type support in tedious for Node.js'
+source_name: azure-updates
+source_url: https://azure.microsoft.com/updates?id=583702
+announcement_url: https://azure.microsoft.com/updates?id=583702
+identity_confidence: high
+source_authority: official-microsoft
+published_date: 2026-12-21
+discovered_date: 2026-12-27
+date_confidence: exact
+date_precision: day
+content_hash: sha256:8d38247dbb3891b79532619d7b3247a8af0c1895717dc67d191e374e68793fe0
+provenance:
+  source_name: azure-updates
+  source_representation: rss
+  adapter_type: rss
+  parser_version: 1
+  extraction_method: feed-entry
+  identity_basis: canonical-url
+  identity_key: sha256:b15561ad87fcb7ccd5a71298ac93cba1739f334b6b9bde10cfeb0bb584dd48ca
+  discovered_at: '2026-12-27T12:14:55.597853+00:00'
+  source_role: primary
+  selector: entry
+  run_id: run-2026-12-27T12-14-55Z
+url_hash: sha256:b15561ad87fcb7ccd5a71298ac93cba1739f334b6b9bde10cfeb0bb584dd48ca
+tier: 1
+learning_priority: medium
+category: databases
+tags:
+- ga
+difficulty: intermediate
+workload: light
+version: null
+reading_time: 1
+learning_status: not-started
+notes: null
+prerequisites: []
+builds_on: []
+related_topics: []
+replaced_by: null
+replaces: null
+lifecycle: minted
+status: active
+needs_review: false
+overrides: []
+revisions:
+- revision: 1
+  date: 2026-12-27
+  changed_fields: []
+  summary: Initial ingestion
+  content_hash: sha256:8d38247dbb3891b79532619d7b3247a8af0c1895717dc67d191e374e68793fe0
+  title_snapshot: '[Launched] Generally Available: Vector data type support in tedious for
+    Node.js'
+  summary_snapshot: The tedious driver for Node.js now supports the SQL Server vector data
+    type. Applications can send vector parameters and read vector columns natively, giving
+    Node.js and TypeScript libraries the foundation to support vector search on Azure SQL
+    Database an
+  run_id: run-2026-12-27T12-14-55Z
+generation: {}
